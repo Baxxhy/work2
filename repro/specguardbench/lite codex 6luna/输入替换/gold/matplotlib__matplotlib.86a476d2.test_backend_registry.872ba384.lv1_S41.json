@@ -1,0 +1,77 @@
+{
+  "key": "matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1_S41",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "c7454e14a99172c3a1646a1ef789edc0c826e3274011f732f07b38e9d9dccf56",
+  "factory_sha256": "cdafeb1e1484bf380db7203ad77249699e7089453c953d47b698aa486c0161b4",
+  "observer_sha256": "0eebc209b9cf3baae84f3539af83b916a1558e1de71cc49b575cbd980bf80c2d",
+  "gold": {
+    "image": "sha256:19d971e05308a948ef37c8b6976bffaeda3e46da50ddd29a5d47b2a779395133",
+    "binding": {
+      "agent": [
+        "matplotlib.backends.registry",
+        "BackendRegistry.resolve_gui_or_backend",
+        "instance",
+        "BackendRegistry"
+      ],
+      "witness": [
+        "matplotlib.backends.registry",
+        "BackendRegistry.resolve_gui_or_backend",
+        "instance",
+        "BackendRegistry"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 2,
+      "cases_seen": 2,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 63.52,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "\rGenerating targets:   0%|          | 0/12 eta ?\rGenerating targets:   8%|▊         | 1/12 eta 00:47\rGenerating targets:  17%|█▋        | 2/12 eta 00:25\r                                                   \r\rWriting build.ninja:   0%|          | 0/125 eta ?\r                                                 \r__SG_BINDING__{\"agent\": [\"matplotlib.backends.registry\", \"BackendRegistry.resolve_gui_or_backend\", \"instance\", \"BackendRegistry\"], \"witness\": [\"matplotlib.backends.registry\", \"BackendRegistry.resolve_gui_or_backend\", \"instance\", \"BackendRegistry\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 2, \"cases_seen\": 2, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 63.52, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:19d971e05308a948ef37c8b6976bffaeda3e46da50ddd29a5d47b2a779395133",
+    "binding": {
+      "agent": [
+        "matplotlib.backends.registry",
+        "BackendRegistry.resolve_gui_or_backend",
+        "instance",
+        "BackendRegistry"
+      ],
+      "witness": [
+        "matplotlib.backends.registry",
+        "BackendRegistry.resolve_gui_or_backend",
+        "instance",
+        "BackendRegistry"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 27.05,
+      "error": "assertion_failed: unrecognized GUI loop/backend name did not raise RuntimeError"
+    },
+    "exit_code": 1,
+    "log": "\rGenerating targets:   0%|          | 0/12 eta ?\r                                               \r\rWriting build.ninja:   0%|          | 0/125 eta ?\r                                                 \r__SG_BINDING__{\"agent\": [\"matplotlib.backends.registry\", \"BackendRegistry.resolve_gui_or_backend\", \"instance\", \"BackendRegistry\"], \"witness\": [\"matplotlib.backends.registry\", \"BackendRegistry.resolve_gui_or_backend\", \"instance\", \"BackendRegistry\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 27.05, \"error\": \"assertion_failed: unrecognized GUI loop/backend name did not raise RuntimeError\"}\n"
+  },
+  "outcome": "rescued_assertion"
+}

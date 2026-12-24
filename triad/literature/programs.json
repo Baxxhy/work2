@@ -1,0 +1,16 @@
+{
+  "MICRO": "https://microarch.org/micro59/program/",
+  "SC": "https://sc26.supercomputing.org/proceedings/papers/index.html",
+  "MobiCom": "https://github.com/RealZST/csconf-papers/blob/main/papers/2026/MobiCom.md",
+  "CCS": "https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html",
+  "ASE": "https://conf.researchr.org/track/ase-2026/ase-2026-research-track",
+  "ISSTA": "https://conf.researchr.org/track/issta-2026/issta-2026-research-papers",
+  "FOCS": "https://focs.computer.org/2026/accepted-papers/",
+  "MM": "https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf",
+  "NeurIPS": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+  "ICML": "https://icml.cc/static/virtual/data/icml-2026-orals-posters.json",
+  "CSCW": "https://programs.sigchi.org/cscw/2026/program",
+  "RTSS": "https://2026.rtss.org/program/program/",
+  "ATC": "https://www.usenix.org/blog/usenix-atc-announcement",
+  "ICCV": "https://iccv.thecvf.com/Conferences/2027"
+}

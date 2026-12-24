@@ -1,0 +1,11 @@
+{
+  "reference": "gold",
+  "run": "2026-12-08__14-05-15__visible-matched-lite100",
+  "total_misses": 42,
+  "outcomes": {
+    "incompatible": 21,
+    "rescued_assertion": 12,
+    "still_missed": 7,
+    "gold_rejected": 2
+  }
+}

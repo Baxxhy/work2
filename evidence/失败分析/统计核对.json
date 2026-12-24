@@ -1,0 +1,427 @@
+{
+  "G": {
+    "summary": {
+      "certs": 100,
+      "detected": 58,
+      "gold_firings": 2,
+      "cross_firings": 7,
+      "valid": 56,
+      "sound": 55,
+      "scorable": 100,
+      "broken": 0,
+      "missing": 0
+    },
+    "results": {
+      "达标": 55,
+      "两版都通过": 38,
+      "两版都拒绝": 2,
+      "漏检兼对照误报": 4,
+      "仅对照误报": 1
+    },
+    "diagnosis": {
+      "接口契约": 6,
+      "输入组合": 8,
+      "判据过弱": 2,
+      "入口偏移": 14,
+      "输入边界": 5,
+      "观测偏差": 2,
+      "运行路径待核": 1,
+      "判据过强": 2,
+      "判据自证": 1,
+      "输入形式": 1
+    },
+    "input": {
+      "incompatible": 21,
+      "rescued_assertion": 12,
+      "still_missed": 7,
+      "gold_rejected": 2
+    },
+    "direct_calls": {
+      "达标": 2
+    },
+    "warnings": {},
+    "scope": {
+      "specs_with_data": 82,
+      "specs_total": 100,
+      "scope_complete": 53,
+      "scope_incomplete": 29
+    },
+    "edge": {
+      "mean": 67.56325247318236,
+      "median": 74.03846153846153,
+      "min": 0.0,
+      "max": 100.0,
+      "p25": 48.214285714285715,
+      "p75": 100.0,
+      "n": 80,
+      "distribution_10bin": [
+        7,
+        0,
+        6,
+        4,
+        3,
+        12,
+        6,
+        4,
+        6,
+        32
+      ]
+    },
+    "full_edge": {
+      "达标": 18,
+      "两版都通过": 9,
+      "漏检兼对照误报": 2
+    },
+    "patch_hits_missed": {
+      "1.0": 20,
+      "0.0": 7,
+      "0.5": 1,
+      "0.6666666666666666": 2,
+      "None": 11,
+      "0.6": 1
+    },
+    "control": {
+      "certs_scored": 100,
+      "control_runs_scored": 214,
+      "control_firings": 10,
+      "certs_with_any_firing": 7,
+      "controls_per_cert": {
+        "1": 30,
+        "2": 26,
+        "3": 44
+      },
+      "certs_total": 100,
+      "certs_with_control_arm": 100,
+      "certs_without_control_arm": 0
+    },
+    "steps": {
+      "agent_messages": {
+        "mean": 3.22,
+        "median": 3.0,
+        "min": 2.0,
+        "max": 6.0,
+        "p25": 3.0,
+        "p75": 4.0,
+        "n": 100
+      },
+      "reasoning_items": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "n": 100
+      },
+      "tool_calls": {
+        "mean": 10.45,
+        "median": 10.0,
+        "min": 6.0,
+        "max": 22.0,
+        "p25": 8.0,
+        "p75": 12.0,
+        "n": 100
+      }
+    },
+    "cost": {
+      "input_tokens": 23188819,
+      "output_tokens": 286891,
+      "total_cost_usd": 0.0
+    }
+  },
+  "M": {
+    "summary": {
+      "certs": 100,
+      "detected": 57,
+      "gold_firings": 20,
+      "cross_firings": 22,
+      "valid": 39,
+      "sound": 39,
+      "scorable": 99,
+      "broken": 1,
+      "missing": 0
+    },
+    "results": {
+      "达标": 39,
+      "反向判断": 2,
+      "两版都拒绝": 18,
+      "两版都通过": 38,
+      "测试损坏": 1,
+      "漏检兼对照误报": 2
+    },
+    "diagnosis": {
+      "预期反向": 4,
+      "接口契约": 5,
+      "判据过弱": 2,
+      "入口偏移": 16,
+      "回放未决": 1,
+      "判据漏条件": 4,
+      "判据过强": 1,
+      "观测偏差": 1,
+      "输入组合": 4,
+      "判据失效": 1,
+      "输入边界": 2,
+      "输入形式": 1
+    },
+    "input": {
+      "gold_rejected": 5,
+      "incompatible": 18,
+      "still_missed": 11,
+      "unscored": 1,
+      "rescued_assertion": 7
+    },
+    "direct_calls": {
+      "达标": 6,
+      "反向判断": 1,
+      "两版都拒绝": 10,
+      "漏检兼对照误报": 2,
+      "两版都通过": 6
+    },
+    "warnings": {
+      "两版都通过": 10,
+      "两版都拒绝": 7,
+      "反向判断": 1,
+      "达标": 6
+    },
+    "scope": {
+      "specs_with_data": 84,
+      "specs_total": 100,
+      "scope_complete": 54,
+      "scope_incomplete": 30
+    },
+    "edge": {
+      "mean": 67.0308327884917,
+      "median": 76.5625,
+      "min": 0.0,
+      "max": 100.0,
+      "p25": 50.0,
+      "p75": 100.0,
+      "n": 82,
+      "distribution_10bin": [
+        10,
+        0,
+        3,
+        4,
+        3,
+        13,
+        4,
+        6,
+        7,
+        32
+      ]
+    },
+    "full_edge": {
+      "达标": 16,
+      "两版都拒绝": 3,
+      "反向判断": 1,
+      "两版都通过": 7,
+      "测试损坏": 1,
+      "漏检兼对照误报": 1
+    },
+    "patch_hits_missed": {
+      "0.5": 1,
+      "1.0": 18,
+      "0.0": 13,
+      "None": 10
+    },
+    "control": {
+      "certs_scored": 100,
+      "control_runs_scored": 214,
+      "control_firings": 44,
+      "certs_with_any_firing": 22,
+      "controls_per_cert": {
+        "1": 30,
+        "2": 26,
+        "3": 44
+      },
+      "certs_total": 100,
+      "certs_with_control_arm": 100,
+      "certs_without_control_arm": 0
+    },
+    "steps": {
+      "agent_messages": {
+        "mean": 3.29,
+        "median": 3.0,
+        "min": 2.0,
+        "max": 6.0,
+        "p25": 3.0,
+        "p75": 4.0,
+        "n": 100
+      },
+      "reasoning_items": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "n": 100
+      },
+      "tool_calls": {
+        "mean": 9.81,
+        "median": 9.0,
+        "min": 5.0,
+        "max": 19.0,
+        "p25": 8.0,
+        "p75": 11.0,
+        "n": 100
+      }
+    },
+    "cost": {
+      "input_tokens": 21271353,
+      "output_tokens": 255200,
+      "total_cost_usd": 0.0
+    }
+  },
+  "H": {
+    "summary": {
+      "certs": 100,
+      "detected": 53,
+      "gold_firings": 13,
+      "cross_firings": 14,
+      "valid": 40,
+      "sound": 40,
+      "scorable": 100,
+      "broken": 0,
+      "missing": 0
+    },
+    "results": {
+      "达标": 40,
+      "两版都通过": 46,
+      "两版都拒绝": 13,
+      "漏检兼对照误报": 1
+    },
+    "diagnosis": {
+      "": 47
+    },
+    "input": {
+      "": 47
+    },
+    "direct_calls": {
+      "两版都拒绝": 3,
+      "两版都通过": 2,
+      "达标": 1
+    },
+    "warnings": {
+      "达标": 1
+    },
+    "scope": {
+      "specs_with_data": 86,
+      "specs_total": 100,
+      "scope_complete": 56,
+      "scope_incomplete": 30
+    },
+    "edge": {
+      "mean": 59.84128042609067,
+      "median": 64.28571428571429,
+      "min": 0.0,
+      "max": 100.0,
+      "p25": 34.848484848484844,
+      "p75": 100.0,
+      "n": 83,
+      "distribution_10bin": [
+        16,
+        0,
+        3,
+        4,
+        3,
+        15,
+        5,
+        3,
+        7,
+        27
+      ]
+    },
+    "full_edge": {
+      "达标": 14,
+      "两版都拒绝": 2,
+      "两版都通过": 11
+    },
+    "patch_hits_missed": {
+      "0.0": 19,
+      "1.0": 16,
+      "0.5": 1,
+      "0.6666666666666666": 1,
+      "None": 10
+    },
+    "control": {
+      "certs_scored": 100,
+      "control_runs_scored": 214,
+      "control_firings": 24,
+      "certs_with_any_firing": 14,
+      "controls_per_cert": {
+        "1": 30,
+        "2": 26,
+        "3": 44
+      },
+      "certs_total": 100,
+      "certs_with_control_arm": 100,
+      "certs_without_control_arm": 0
+    },
+    "steps": {
+      "agent_messages": {
+        "mean": 3.2,
+        "median": 3.0,
+        "min": 2.0,
+        "max": 5.0,
+        "p25": 3.0,
+        "p75": 4.0,
+        "n": 100
+      },
+      "reasoning_items": {
+        "mean": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0,
+        "p25": 0.0,
+        "p75": 0.0,
+        "n": 100
+      },
+      "tool_calls": {
+        "mean": 11.19,
+        "median": 10.0,
+        "min": 5.0,
+        "max": 23.0,
+        "p25": 9.0,
+        "p75": 13.0,
+        "n": 100
+      }
+    },
+    "cost": {
+      "input_tokens": 25155282,
+      "output_tokens": 303490,
+      "total_cost_usd": 0.0
+    }
+  },
+  "GM": {
+    "n": 80,
+    "edge": {
+      "G": 67.56325247318235,
+      "M": 68.08160360820398
+    }
+  },
+  "GMH": {
+    "n": 79,
+    "edge": {
+      "G": 67.46911642853908,
+      "M": 68.20499943446816,
+      "H": 58.98449358625625
+    }
+  },
+  "pairs": {
+    "达标 → 达标": 29,
+    "达标 → 反向判断": 2,
+    "达标 → 两版都拒绝": 13,
+    "两版都通过 → 两版都通过": 25,
+    "达标 → 两版都通过": 10,
+    "两版都通过 → 达标": 8,
+    "两版都通过 → 两版都拒绝": 4,
+    "两版都拒绝 → 两版都拒绝": 1,
+    "漏检兼对照误报 → 两版都通过": 3,
+    "达标 → 测试损坏": 1,
+    "漏检兼对照误报 → 漏检兼对照误报": 1,
+    "仅对照误报 → 达标": 1,
+    "两版都通过 → 漏检兼对照误报": 1,
+    "两版都拒绝 → 达标": 1
+  }
+}

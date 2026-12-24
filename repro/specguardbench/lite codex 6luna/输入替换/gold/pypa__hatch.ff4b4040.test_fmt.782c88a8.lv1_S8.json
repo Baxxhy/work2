@@ -1,0 +1,43 @@
+{
+  "key": "pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1_S8",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "f0320efac8937c3ffa537f03e3cbf67002a5a8eff046684b152684a51aac6b04",
+  "factory_sha256": "82a11c7faa159145eb5c24b7813e16c62a8fb0322617dd91cd3aaf3ed6bff76c",
+  "observer_sha256": "df47e1569feb51287e57ebae2c836266fecfc39315f9ab6a2f5fc3e1c35c1280",
+  "gold": {
+    "image": "sha256:f205cd379edfada5909f8bf7a1a9ce256efdd4d1132de0ef8802ef58c19f955a",
+    "binding": {
+      "agent": [
+        "hatch.project.config",
+        "BuildTargetConfig.__init__",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "hatch.project.config",
+        "BuildTargetConfig",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.4,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "__SG_BINDING__{\"agent\": [\"hatch.project.config\", \"BuildTargetConfig.__init__\", \"plain\", \"NoneType\"], \"witness\": [\"hatch.project.config\", \"BuildTargetConfig\", \"plain\", \"NoneType\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.4, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

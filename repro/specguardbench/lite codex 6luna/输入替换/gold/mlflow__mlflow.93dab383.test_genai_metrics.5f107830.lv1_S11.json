@@ -1,0 +1,77 @@
+{
+  "key": "mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1_S11",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "fe1808a3722eb510be59b8cba0af259ec64bb7ea4c4409dbd68818a0d57dd3a9",
+  "factory_sha256": "a32c29b3ae494e7344884abbb33eb9a20eb1810a8fc4f699dbfc4af68c1fc30e",
+  "observer_sha256": "351f7efa2444ea6e9dc0c2585fabcbb312dd6788917e2961cbd76b2b72027a46",
+  "gold": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 2.42,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric\", \"plain\", \"NoneType\"], \"compatible\": true}\n/tmp/_sg_agent.py:23: FutureWarning: ``mlflow.metrics.genai.genai_metric.make_genai_metric`` is deprecated since 3.4.0. Use the new GenAI evaluation functionality instead. See https://mlflow.org/docs/latest/genai/eval-monitor/legacy-llm-evaluation/ for the migration guide.\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 2.42, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 2.29,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric\", \"plain\", \"NoneType\"], \"compatible\": true}\n/tmp/_sg_agent.py:23: FutureWarning: ``mlflow.metrics.genai.genai_metric.make_genai_metric`` is deprecated since 3.4.0. Use the new GenAI evaluation functionality instead. See https://mlflow.org/docs/latest/genai/eval-monitor/legacy-llm-evaluation/ for the migration guide.\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 2.29, \"error\": null}\n"
+  },
+  "outcome": "still_missed"
+}

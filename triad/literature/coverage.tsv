@@ -1,0 +1,59 @@
+venue_family	screened	hits	coverage	index
+PPoPP	52	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+FAST	45	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+DAC	594	4	DBLP 2026 相关题录流	https://dblp.org/xml/
+HPCA	123	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+MICRO			网页筛查程序或录用表 1482/1482 行，未见直接命中	https://microarch.org/micro59/program/
+SC			网页筛查程序或录用表 187/187 行，未见直接命中	https://sc26.supercomputing.org/proceedings/papers/index.html
+ASPLOS	157	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+ISCA	173	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+ATC			2025 为最后一届	https://www.usenix.org/blog/usenix-atc-announcement
+EuroSys	139	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+HPDC	95	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+SIGCOMM	201	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+MobiCom	87	0	第三方题录，存在漏收	https://github.com/RealZST/csconf-papers/blob/main/papers/2026/MobiCom.md
+INFOCOM	608	1	DBLP 2026 相关题录流	https://dblp.org/xml/
+NSDI	151	1	DBLP 2026 相关题录流	https://dblp.org/xml/
+CCS			网页筛查程序或录用表 2563/2563 行，未见直接命中	https://www.sigsac.org/ccs/CCS2026/program/accepted-papers.html
+EUROCRYPT	149	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+S&P	300	2	DBLP 2026 相关题录流	https://dblp.org/xml/
+CRYPTO	199	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+USENIX-Security	363	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+NDSS	266	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+PLDI	108	1	DBLP 2026 相关题录流	https://dblp.org/xml/
+POPL	92	1	DBLP 2026 相关题录流	https://dblp.org/xml/
+FSE	495	39	DBLP 2026 相关题录流	https://dblp.org/xml/
+SOSP	63	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+OOPSLA	75	3	DBLP 2026 相关题录流	https://dblp.org/xml/
+ASE	239	22	会议公开程序或研究轨	https://conf.researchr.org/track/ase-2026/ase-2026-research-track
+ICSE	396	27	DBLP 2026 相关题录流	https://dblp.org/xml/
+ISSTA	191	39	会议公开程序或研究轨	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers
+OSDI	137	1	DBLP 2026 相关题录流	https://dblp.org/xml/
+FM	70	2	DBLP 2026 相关题录流	https://dblp.org/xml/
+SIGMOD	349	3	DBLP 2026 相关题录流	https://dblp.org/xml/
+KDD	1477	4	DBLP 2026 相关题录流	https://dblp.org/xml/
+ICDE	395	2	DBLP 2026 相关题录流	https://dblp.org/xml/
+SIGIR	686	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+VLDB	516	1	DBLP 2026 相关题录流	https://dblp.org/xml/
+STOC	212	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+SODA	244	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+CAV	85	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+FOCS			网页筛查程序或录用表 221/221 行，未见直接命中	https://focs.computer.org/2026/accepted-papers/
+LICS	86	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+MM			大会 PDF 定向检索八个短语，发现 VISTA（第 31 页），仅作跨域归因线索	https://2026.acmmm.org/site/ACMMM2026_Full_Programme.pdf
+SIGGRAPH	542	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+VR	475	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+VIS	671	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+AAAI	4921	7	DBLP 2026 相关题录流	https://dblp.org/xml/
+NeurIPS	9110	10	会议公开程序或研究轨	https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json
+ACL	4822	19	DBLP 2026 相关题录流	https://dblp.org/xml/
+CVPR	4044	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+ICCV			非举办年	https://iccv.thecvf.com/Conferences/2027
+ICML	6644	9	会议公开程序或研究轨	https://icml.cc/static/virtual/data/icml-2026-orals-posters.json
+ICLR	5352	4	DBLP 2026 相关题录流	https://dblp.org/xml/
+CSCW			主程序需 JavaScript，另查 PACMHCI 全卷作为宽口径补充，不能视作 CSCW 正式名单	https://programs.sigchi.org/cscw/2026/program
+CHI	2709	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+UbiComp	199	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+UIST	252	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+WWW	1193	0	DBLP 2026 相关题录流	https://dblp.org/xml/
+RTSS	64	0	会议公开程序或研究轨	https://2026.rtss.org/program/program/

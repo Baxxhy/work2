@@ -1,0 +1,43 @@
+{
+  "key": "astropy__astropy.b0db0daa.test_tilde_path.383d7c0c.lv1_S29",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "785aa1c9e4c550ac7ec39a005d86c2639cd4588c9d946263a2e150c9afc28899",
+  "factory_sha256": "566df056efb0fd42bbfe5ffc0ad3b1f65c5aa518964979e3bf86e0a3b27a55af",
+  "observer_sha256": "4f3188b9192b789830e7ac250d489d0572437798a08ef302e982cced61853ea5",
+  "gold": {
+    "image": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "binding": {
+      "agent": [
+        "astropy.wcs.wcs",
+        "WCS",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "astropy.io.fits.scripts.fitsheader",
+        "HeaderFormatter",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 1.51,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "__SG_BINDING__{\"agent\": [\"astropy.wcs.wcs\", \"WCS\", \"plain\", \"NoneType\"], \"witness\": [\"astropy.io.fits.scripts.fitsheader\", \"HeaderFormatter\", \"plain\", \"NoneType\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 1.51, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

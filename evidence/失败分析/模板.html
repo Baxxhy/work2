@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SpecGuardBench · Lite 100 失败证据</title>
+<style>
+*{box-sizing:border-box}body{max-width:1160px;margin:24px auto;padding:0 18px;background:#f5f7f9;color:#16334a;font:16px/1.6 system-ui,sans-serif}h1{font-size:1.65rem;margin-bottom:8px}small{color:#436779;letter-spacing:.08em}a,strong{color:#006859}summary{cursor:pointer;padding:9px 6px}summary:hover{color:#008674}summary span{float:right;color:#436779;font-size:.89em}.row{border:1px solid #dce3e8;margin:.45em 0;padding:4px 12px;background:white;border-radius:8px}.row[open]>summary{border-bottom:2px solid #007464}details{clear:both;overflow-wrap:anywhere}pre{background:#eff3f7;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.55 monospace}nav{position:sticky;top:0;background:#142f46;color:white;padding:12px;border-radius:6px;z-index:1}input,select,button{font:inherit;color:#142f46;padding:3px 10px;border:0;border-radius:5px;max-width:100%;margin:3px}button{cursor:pointer;background:#b9e6d5}.card{border-left:3px solid #aacbc7;padding:1px 12px;margin:1em 0}.note{background:#e8f6f0;padding:12px}table{width:100%;border-collapse:collapse;font-size:14px;overflow-wrap:anywhere}td,th{border-bottom:1px solid #dae3ea;text-align:left;padding:6px}th{white-space:nowrap}td:last-child{width:40%}.card details{border-top:1px solid #dae3ea}p{overflow-wrap:anywhere}.row{scroll-margin-top:90px} @media(max-width:780px){summary span{display:block;float:none}nav{position:static}.card{padding:0 4px;overflow:auto}td,th{padding:3px}table{font-size:12px}}
+</style>
+<small>SPEC GUARDBENCH　/　LITE 100　/　CODEX + GPT-6-LUNA</small>
+<h1>同一条需求，三份测试</h1>
+<p>列表按<strong>源码开放、错误源码、遮蔽</strong>排列。展开可核对需求、实际改动、冻结测试、原始轨迹与评分。G、M 两组全部未达标题均附诊断，遮蔽组仅作对照。建议先看 007、026、050、054、094。</p>
+<p>首败下标从 0 开始。作用域覆盖缺失显示为 —。回放的 gold 与 mutant 指实际执行版本，与生成测试时看到的版本分开。显式调用只按命令文本识别，无法证明完整执行。代理文字是自述。命令输出为节选，完整记录链接需保留本机目录结构。</p>
+<nav><select id="sel"><option value="">全部题目</option><option value="G">开放组未达标</option><option value="M">错误组未达标</option><option value="loss">开放达标 → 错误未达标</option><option value="gain">开放未达标 → 错误达标</option><option value="alarm">错误组拒绝正确版</option><option value="shared">两组共同漏检</option><option value="full">边覆盖 100% 仍漏检</option><option value="warn">错误组有连接告警</option></select>
+<input id="q" placeholder="编号、项目、规格、诊断标签" aria-label="筛选题目"><button id="reset">重置</button>　<span id="count"></span></nav>
+<main><!--LIST--></main>
+<script>
+const q=document.getElementById('q'),sel=document.getElementById('sel'),rows=[...document.querySelectorAll('.row')];
+function show(){let n=0;for(let row of rows){row.hidden=Boolean((sel.value&&!row.dataset.flags.includes(' '+sel.value+' '))||!row.dataset.key.toLowerCase().includes(q.value.toLowerCase().trim()));if(!row.hidden)n++}document.getElementById('count').textContent=n+' / 100'}
+q.oninput=sel.onchange=show;document.getElementById('reset').onclick=()=>{q.value=sel.value='';rows.forEach(r=>r.open=false);show()};show();
+function jump(){const r=document.getElementById(location.hash.slice(1));if(r&&r.classList.contains('row')){r.open=true;r.scrollIntoView()}}window.addEventListener('hashchange',jump);jump()
+</script></html>

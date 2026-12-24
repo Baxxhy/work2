@@ -1,0 +1,77 @@
+{
+  "key": "pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1_S4",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "39eee004d624554d5b67b2e64e8f3f11aa1ba5f17f6ec4ba5ec805f996973846",
+  "factory_sha256": "5598381fee36a676d7794f801202221d76232f15f847777029051f62523534bb",
+  "observer_sha256": "b620ce90f7429300fe7278d1658a68700b2e977fde4fc1f6672a1ea27ebb6059",
+  "gold": {
+    "image": "sha256:9d7284aee292a93504b845885e6e47b9af621f37f23f1f1609ba6c9d3fd667f3",
+    "binding": {
+      "agent": [
+        "_pytest.raises",
+        "unescape",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "_pytest.raises",
+        "unescape",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.27,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"_pytest.raises\", \"unescape\", \"plain\", \"NoneType\"], \"witness\": [\"_pytest.raises\", \"unescape\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.27, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:9d7284aee292a93504b845885e6e47b9af621f37f23f1f1609ba6c9d3fd667f3",
+    "binding": {
+      "agent": [
+        "_pytest.raises",
+        "unescape",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "_pytest.raises",
+        "unescape",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.17,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"_pytest.raises\", \"unescape\", \"plain\", \"NoneType\"], \"witness\": [\"_pytest.raises\", \"unescape\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.17, \"error\": null}\n"
+  },
+  "outcome": "still_missed"
+}

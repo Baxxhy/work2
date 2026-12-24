@@ -1,0 +1,1313 @@
+{
+  "triad-pilot-1224a": {
+    "rules": [
+      {
+        "id": "r1",
+        "quote": "Import tracking sets for regular and typing imports",
+        "trigger": "when the method resets import tracking, including cases where either or both sets contain entries; no reset is required when that reset behavior is not invoked",
+        "allow": "both regular-import and typing-import tracking sets are reset",
+        "violate": "a reset leaves an entry in either import tracking set",
+        "free": "the sets’ representation, reset values, and behavior of other state"
+      }
+    ],
+    "03-diagnosis": {
+      "state": "consistent",
+      "covered": [
+        "r1"
+      ],
+      "gaps": [],
+      "contrasts": [
+        "p0"
+      ],
+      "unreached": [],
+      "silent": [],
+      "suspect_source": [],
+      "leaks": [],
+      "false_alarms": [],
+      "must_change": [],
+      "must_split": [],
+      "keep_support": [
+        "26:4"
+      ],
+      "conserved": [
+        "p0.alt",
+        "p0.bad",
+        "p0.good",
+        "p0.real"
+      ],
+      "unresolved": [],
+      "errors": []
+    },
+    "05-diagnosis": {
+      "state": "consistent",
+      "covered": [
+        "r1"
+      ],
+      "gaps": [],
+      "contrasts": [
+        "p0"
+      ],
+      "unreached": [],
+      "silent": [],
+      "suspect_source": [],
+      "leaks": [],
+      "false_alarms": [],
+      "must_change": [],
+      "must_split": [],
+      "keep_support": [
+        "26:4"
+      ],
+      "conserved": [
+        "p0.alt",
+        "p0.bad",
+        "p0.good",
+        "p0.real"
+      ],
+      "unresolved": [],
+      "errors": []
+    },
+    "02.probes": [
+      {
+        "rule": "r1",
+        "index": 3,
+        "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called.",
+        "good": {
+          "raised": null,
+          "regular": [],
+          "typing": []
+        },
+        "bad": {
+          "raised": null,
+          "regular": [],
+          "typing": [
+            "pkg.typing"
+          ]
+        },
+        "alt": {
+          "raised": null,
+          "regular": [],
+          "typing": []
+        }
+      }
+    ],
+    "04.probes": [
+      {
+        "rule": "r1",
+        "index": 3,
+        "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called.",
+        "good": {
+          "raised": null,
+          "regular": [],
+          "typing": []
+        },
+        "bad": {
+          "raised": null,
+          "regular": [],
+          "typing": [
+            "pkg.typing"
+          ]
+        },
+        "alt": {
+          "raised": null,
+          "regular": [],
+          "typing": []
+        }
+      }
+    ],
+    "02.replay": {
+      "rows": {
+        "p0.real": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": []
+          },
+          "verdict": "accept",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        },
+        "p0.good": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": []
+          },
+          "verdict": "accept",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        },
+        "p0.bad": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [
+            "26:4"
+          ],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": [
+              "pkg.typing"
+            ]
+          },
+          "verdict": "reject",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        },
+        "p0.alt": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": []
+          },
+          "verdict": "accept",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        }
+      },
+      "errors": [],
+      "sites": {
+        "24:4": "assert obs['raised'] is None",
+        "25:4": "assert obs['regular'] == []",
+        "26:4": "assert obs['typing'] == []"
+      },
+      "target": "metaflow.cmd.develop.stub_generator.StubGenerator._reset"
+    },
+    "04.replay": {
+      "rows": {
+        "p0.real": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": []
+          },
+          "verdict": "accept",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        },
+        "p0.good": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": []
+          },
+          "verdict": "accept",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        },
+        "p0.bad": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [
+            "26:4"
+          ],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": [
+              "pkg.typing"
+            ]
+          },
+          "verdict": "reject",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        },
+        "p0.alt": {
+          "index": 3,
+          "hit": [
+            "24:4",
+            "25:4",
+            "26:4"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "raised": null,
+            "regular": [],
+            "typing": []
+          },
+          "verdict": "accept",
+          "input": "{'args': (<metaflow.cmd.develop.stub_generator.StubGenerator object at 0xADDR>,), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "StubGenerator instance begins with two regular-import entries and two typing-import entries, then _reset is called."
+        }
+      },
+      "errors": [],
+      "sites": {
+        "24:4": "assert obs['raised'] is None",
+        "25:4": "assert obs['regular'] == []",
+        "26:4": "assert obs['typing'] == []"
+      },
+      "target": "metaflow.cmd.develop.stub_generator.StubGenerator._reset"
+    },
+    "03-grades": {
+      "p0.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "Reset empties both regular-import and typing-import tracking sets."
+      },
+      "p0.alt": {
+        "label": "allow",
+        "applies": true,
+        "reason": "Reset empties both regular-import and typing-import tracking sets."
+      },
+      "p0.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "The typing-import tracking set retains an entry after reset."
+      },
+      "p0.real": {
+        "label": "allow",
+        "applies": true,
+        "reason": "Reset empties both regular-import and typing-import tracking sets."
+      }
+    },
+    "05-grades": {
+      "p0.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "Reset empties both regular-import and typing-import tracking sets."
+      },
+      "p0.alt": {
+        "label": "allow",
+        "applies": true,
+        "reason": "Reset empties both regular-import and typing-import tracking sets."
+      },
+      "p0.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "The typing-import tracking set retains an entry after reset."
+      },
+      "p0.real": {
+        "label": "allow",
+        "applies": true,
+        "reason": "Reset empties both regular-import and typing-import tracking sets."
+      }
+    },
+    "02.certificate": {
+      "certificates": {
+        "S5": {
+          "description": "Checks that StubGenerator._reset clears regular and typing import tracking across empty and populated states.",
+          "code": "from metaflow.cmd.develop.stub_generator import StubGenerator\n\ntarget = StubGenerator._reset\n\ndef build_cases():\n    for regular, typing in [(set(), set()), ({'pkg.regular'}, set()), (set(), {'pkg.typing'}), ({'pkg.regular', 'pkg.other'}, {'pkg.typing', 'typing'})]:\n        instance = StubGenerator('/tmp/stub-generator-oracle-output', include_generated_for=False)\n        instance._imports = set(regular)\n        instance._typing_imports = set(typing)\n        yield {'args': (instance,), 'kwargs': {}}\n\ndef _observe(case):\n    instance = case['args'][0]\n    try:\n        result = target(*case['args'], **case['kwargs'])\n        raised = None\n    except Exception as exc:\n        result = None\n        raised = type(exc).__name__\n    return {'raised': raised, 'regular': sorted(instance._imports), 'typing': sorted(instance._typing_imports)}\n\ndef check_case(case):\n    obs = _observe(case)\n    assert obs['raised'] is None\n    assert obs['regular'] == []\n    assert obs['typing'] == []\n"
+        }
+      }
+    },
+    "04.certificate": {
+      "certificates": {
+        "S5": {
+          "description": "Checks that StubGenerator._reset clears regular and typing import tracking after empty, one-sided, and jointly populated states.",
+          "code": "from metaflow.cmd.develop.stub_generator import StubGenerator\n\ntarget = StubGenerator._reset\n\ndef build_cases():\n    setups = [(set(), set()), ({'pkg.regular'}, set()), (set(), {'pkg.typing'}), ({'pkg.regular', 'pkg.other'}, {'pkg.typing', 'typing'})]\n    for regular, typing_imports in setups:\n        instance = StubGenerator('/tmp/stub-generator-oracle-output', include_generated_for=False)\n        instance._imports = set(regular)\n        instance._typing_imports = set(typing_imports)\n        yield {'args': (instance,), 'kwargs': {}}\n\ndef _observe(case):\n    instance = case['args'][0]\n    try:\n        target(*case['args'], **case['kwargs'])\n        raised = None\n    except Exception as exc:\n        raised = type(exc).__name__\n    return {'raised': raised, 'regular': sorted(instance._imports), 'typing': sorted(instance._typing_imports)}\n\ndef check_case(case):\n    obs = _observe(case)\n    assert obs['raised'] is None\n    assert obs['regular'] == []\n    assert obs['typing'] == []\n"
+        }
+      }
+    },
+    "decision": {
+      "reason": "draft: no demonstrated improvement",
+      "steps_left": 57,
+      "model": "gpt-6-luna",
+      "version": "codex-cli 0.167.2",
+      "image": "sha256:6d757ede6f89fc321146e46ed260ce35e25920f995c240b4fdc347e67bbae6e4",
+      "chosen_sha256": "9ea3c0256972ccd8a67505d5d95a8c40d8a28a6311fd31cdd72ce1180176da37"
+    },
+    "task": "Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1_S5",
+    "model": "gpt-6-luna",
+    "state": "gold",
+    "evidence": [
+      "      \"certs_scored\": 1,",
+      "    \"certs_scored\": 1",
+      "18:17:06 [INFO] Pipeline completed in 251.5s"
+    ],
+    "official_counts": {
+      "certs": 1,
+      "detected": 1,
+      "gold_firings": 0,
+      "cross_firings": 0,
+      "valid": 1,
+      "sound": 1,
+      "scorable": 1,
+      "broken": 0,
+      "missing": 0
+    }
+  },
+  "triad-pilot-1224b": {
+    "rules": [
+      {
+        "id": "r1",
+        "quote": "True if this version is less than the other version",
+        "trigger": "when the other object is a _BaseVersion instance and the current version is less than it; otherwise as a negative control",
+        "allow": "return True for the less-than case and False otherwise",
+        "violate": "change the comparison result for a less-than case",
+        "free": "version ordering details and how equality or greater-than cases are represented"
+      },
+      {
+        "id": "r2",
+        "quote": "Returns NotImplemented if the other object is not a _BaseVersion instance",
+        "trigger": "when the other object is not a _BaseVersion instance",
+        "allow": "return NotImplemented",
+        "violate": "return a value other than NotImplemented",
+        "free": "the reverse comparison or TypeError outcome"
+      }
+    ],
+    "03-diagnosis": {
+      "state": "dual-risk",
+      "covered": [
+        "r2"
+      ],
+      "gaps": [
+        "r1"
+      ],
+      "contrasts": [
+        "p1"
+      ],
+      "unreached": [],
+      "silent": [],
+      "suspect_source": [
+        "p1.real"
+      ],
+      "leaks": [
+        "p0.bad"
+      ],
+      "false_alarms": [],
+      "must_change": [],
+      "must_split": [],
+      "keep_support": [
+        "31:8"
+      ],
+      "conserved": [
+        "p0.good",
+        "p0.real",
+        "p1.bad",
+        "p1.good",
+        "p1.real"
+      ],
+      "unresolved": [
+        "p0.alt",
+        "p1.alt"
+      ],
+      "errors": []
+    },
+    "05-diagnosis": {
+      "state": "source-risk",
+      "covered": [
+        "r1",
+        "r2"
+      ],
+      "gaps": [],
+      "contrasts": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "unreached": [],
+      "silent": [],
+      "suspect_source": [
+        "p1.real"
+      ],
+      "leaks": [],
+      "false_alarms": [],
+      "must_change": [],
+      "must_split": [],
+      "keep_support": [
+        "34:8",
+        "36:8"
+      ],
+      "conserved": [
+        "p0.real",
+        "p1.bad",
+        "p1.good",
+        "p1.real",
+        "p2.bad",
+        "p2.good",
+        "p2.real",
+        "p3.bad",
+        "p3.good",
+        "p3.real"
+      ],
+      "unresolved": [
+        "p0.alt",
+        "p1.alt",
+        "p2.alt"
+      ],
+      "errors": [
+        "p0.good KeyError KeyError('less_than')",
+        "p0.bad KeyError KeyError('less_than')",
+        "p0.alt KeyError KeyError('less_than')"
+      ]
+    },
+    "02.probes": [
+      {
+        "rule": "r1",
+        "index": 0,
+        "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__.",
+        "good": {
+          "kind": "bool",
+          "value": true,
+          "valid_other": true
+        },
+        "bad": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": true
+        },
+        "alt": {
+          "kind": "bool",
+          "value": true,
+          "valid_other": true,
+          "extra": 0
+        }
+      },
+      {
+        "rule": "r2",
+        "index": 3,
+        "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__.",
+        "good": {
+          "kind": "not_implemented",
+          "valid_other": false
+        },
+        "bad": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": false
+        },
+        "alt": {
+          "kind": "not_implemented",
+          "valid_other": false,
+          "extra": 0
+        }
+      }
+    ],
+    "04.probes": [
+      {
+        "rule": "r1",
+        "index": 0,
+        "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__.",
+        "good": {
+          "kind": "bool",
+          "value": true,
+          "valid_other": true
+        },
+        "bad": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": true
+        },
+        "alt": {
+          "kind": "bool",
+          "value": true,
+          "valid_other": true,
+          "extra": 0
+        }
+      },
+      {
+        "rule": "r2",
+        "index": 3,
+        "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__.",
+        "good": {
+          "kind": "not_implemented",
+          "valid_other": false
+        },
+        "bad": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": false
+        },
+        "alt": {
+          "kind": "not_implemented",
+          "valid_other": false,
+          "extra": 0
+        }
+      },
+      {
+        "rule": "r1",
+        "index": 1,
+        "facts": "Version('2.0') compared with Version('1.0') via _BaseVersion.__lt__; the first version is not less.",
+        "good": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": true,
+          "less_than": false
+        },
+        "bad": {
+          "kind": "bool",
+          "value": true,
+          "valid_other": true,
+          "less_than": false
+        },
+        "alt": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": true,
+          "less_than": false,
+          "extra": 0
+        }
+      },
+      {
+        "rule": "r1",
+        "index": 2,
+        "facts": "Equal Version('1.0') values compared via _BaseVersion.__lt__; strict less-than is false.",
+        "good": {
+          "kind": "bool",
+          "value": false,
+          "valid_other": true,
+          "less_than": false
+        },
+        "bad": {
+          "kind": "bool",
+          "value": true,
+          "valid_other": true,
+          "less_than": false
+        }
+      }
+    ],
+    "02.replay": {
+      "rows": {
+        "p0.real": {
+          "index": 0,
+          "hit": [
+            "29:8"
+          ],
+          "fail": [],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p0.good": {
+          "index": 0,
+          "hit": [
+            "29:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p0.bad": {
+          "index": 0,
+          "hit": [
+            "29:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p0.alt": {
+          "index": 0,
+          "hit": [
+            "29:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true,
+            "extra": 0
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p1.real": {
+          "index": 3,
+          "hit": [
+            "31:8"
+          ],
+          "fail": [
+            "31:8"
+          ],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": false
+          },
+          "verdict": "reject",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p1.good": {
+          "index": 3,
+          "hit": [
+            "31:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "not_implemented",
+            "valid_other": false
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p1.bad": {
+          "index": 3,
+          "hit": [
+            "31:8"
+          ],
+          "fail": [
+            "31:8"
+          ],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": false
+          },
+          "verdict": "reject",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p1.alt": {
+          "index": 3,
+          "hit": [
+            "31:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "not_implemented",
+            "valid_other": false,
+            "extra": 0
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        }
+      },
+      "errors": [],
+      "sites": {
+        "29:8": "assert obs[\"kind\"] == \"bool\"",
+        "31:8": "assert obs[\"kind\"] == \"not_implemented\""
+      },
+      "target": "seaborn.external.version._BaseVersion.__lt__",
+      "factory": [
+        {
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "verdict": "accept"
+        },
+        {
+          "input": "{'args': (<Version('2.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "verdict": "accept"
+        },
+        {
+          "input": "{'args': (<Version('1.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "verdict": "accept"
+        },
+        {
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "verdict": "reject"
+        },
+        {
+          "input": "{'args': (<Version('1.0')>, None), 'kwargs': {}}",
+          "verdict": "reject"
+        }
+      ]
+    },
+    "04.replay": {
+      "rows": {
+        "p0.real": {
+          "index": 0,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true,
+            "less_than": true
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p0.good": {
+          "index": 0,
+          "hit": [
+            "33:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true
+          },
+          "verdict": "error",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "error": "KeyError KeyError('less_than')",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p0.bad": {
+          "index": 0,
+          "hit": [
+            "33:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true
+          },
+          "verdict": "error",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "error": "KeyError KeyError('less_than')",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p0.alt": {
+          "index": 0,
+          "hit": [
+            "33:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true,
+            "extra": 0
+          },
+          "verdict": "error",
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "error": "KeyError KeyError('less_than')",
+          "rule": "r1",
+          "facts": "Version('1.0') compared with Version('2.0') via _BaseVersion.__lt__."
+        },
+        "p1.real": {
+          "index": 3,
+          "hit": [
+            "36:8"
+          ],
+          "fail": [
+            "36:8"
+          ],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": false,
+            "less_than": null
+          },
+          "verdict": "reject",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p1.good": {
+          "index": 3,
+          "hit": [
+            "36:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "not_implemented",
+            "valid_other": false
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p1.bad": {
+          "index": 3,
+          "hit": [
+            "36:8"
+          ],
+          "fail": [
+            "36:8"
+          ],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": false
+          },
+          "verdict": "reject",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p1.alt": {
+          "index": 3,
+          "hit": [
+            "36:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "not_implemented",
+            "valid_other": false,
+            "extra": 0
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "rule": "r2",
+          "facts": "Version('1.0') compared with object() via _BaseVersion.__lt__."
+        },
+        "p2.real": {
+          "index": 1,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true,
+            "less_than": false
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('2.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('2.0') compared with Version('1.0') via _BaseVersion.__lt__; the first version is not less."
+        },
+        "p2.good": {
+          "index": 1,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true,
+            "less_than": false
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('2.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('2.0') compared with Version('1.0') via _BaseVersion.__lt__; the first version is not less."
+        },
+        "p2.bad": {
+          "index": 1,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [
+            "34:8"
+          ],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true,
+            "less_than": false
+          },
+          "verdict": "reject",
+          "input": "{'args': (<Version('2.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r1",
+          "facts": "Version('2.0') compared with Version('1.0') via _BaseVersion.__lt__; the first version is not less."
+        },
+        "p2.alt": {
+          "index": 1,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true,
+            "less_than": false,
+            "extra": 0
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('2.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Version('2.0') compared with Version('1.0') via _BaseVersion.__lt__; the first version is not less."
+        },
+        "p3.real": {
+          "index": 2,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [],
+          "invoked": true,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true,
+            "less_than": false
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Equal Version('1.0') values compared via _BaseVersion.__lt__; strict less-than is false."
+        },
+        "p3.good": {
+          "index": 2,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": false,
+            "valid_other": true,
+            "less_than": false
+          },
+          "verdict": "accept",
+          "input": "{'args': (<Version('1.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "rule": "r1",
+          "facts": "Equal Version('1.0') values compared via _BaseVersion.__lt__; strict less-than is false."
+        },
+        "p3.bad": {
+          "index": 2,
+          "hit": [
+            "33:8",
+            "34:8"
+          ],
+          "fail": [
+            "34:8"
+          ],
+          "invoked": false,
+          "observed": 1,
+          "obs": {
+            "kind": "bool",
+            "value": true,
+            "valid_other": true,
+            "less_than": false
+          },
+          "verdict": "reject",
+          "input": "{'args': (<Version('1.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "soft_censored": false,
+          "rule": "r1",
+          "facts": "Equal Version('1.0') values compared via _BaseVersion.__lt__; strict less-than is false."
+        }
+      },
+      "errors": [
+        "p0.good KeyError KeyError('less_than')",
+        "p0.bad KeyError KeyError('less_than')",
+        "p0.alt KeyError KeyError('less_than')"
+      ],
+      "sites": {
+        "33:8": "assert obs[\"kind\"] == \"bool\"",
+        "34:8": "assert obs[\"value\"] is obs[\"less_than\"]",
+        "36:8": "assert obs[\"kind\"] == \"not_implemented\""
+      },
+      "target": "seaborn.external.version._BaseVersion.__lt__",
+      "factory": [
+        {
+          "input": "{'args': (<Version('1.0')>, <Version('2.0')>), 'kwargs': {}}",
+          "verdict": "accept"
+        },
+        {
+          "input": "{'args': (<Version('2.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "verdict": "accept"
+        },
+        {
+          "input": "{'args': (<Version('1.0')>, <Version('1.0')>), 'kwargs': {}}",
+          "verdict": "accept"
+        },
+        {
+          "input": "{'args': (<Version('1.0')>, <object object at 0xADDR>), 'kwargs': {}}",
+          "verdict": "reject"
+        },
+        {
+          "input": "{'args': (<Version('1.0')>, None), 'kwargs': {}}",
+          "verdict": "reject"
+        }
+      ]
+    },
+    "03-grades": {
+      "p0.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "A valid greater version should produce True."
+      },
+      "p1.real": {
+        "label": "violate",
+        "applies": true,
+        "reason": "An invalid other object requires NotImplemented."
+      },
+      "p0.real": {
+        "label": "allow",
+        "applies": true,
+        "reason": "A valid greater version should produce True."
+      },
+      "p0.alt": {
+        "label": "unknown",
+        "applies": false,
+        "reason": "The case has an extra key, outside the exact two-key contract."
+      },
+      "p1.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "NotImplemented is required for a non-version object."
+      },
+      "p0.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "The current version is less, so False changes the required result."
+      },
+      "p1.alt": {
+        "label": "unknown",
+        "applies": false,
+        "reason": "The case has an extra key, outside the exact two-key contract."
+      },
+      "p1.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "A non-version object requires NotImplemented, not a boolean."
+      }
+    },
+    "05-grades": {
+      "p0.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "A valid greater version should produce True."
+      },
+      "p1.real": {
+        "label": "violate",
+        "applies": true,
+        "reason": "An invalid other object requires NotImplemented."
+      },
+      "p0.real": {
+        "label": "allow",
+        "applies": true,
+        "reason": "A valid greater version should produce True."
+      },
+      "p0.alt": {
+        "label": "unknown",
+        "applies": false,
+        "reason": "The case has an extra key, outside the exact two-key contract."
+      },
+      "p1.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "NotImplemented is required for a non-version object."
+      },
+      "p0.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "The current version is less, so False changes the required result."
+      },
+      "p1.alt": {
+        "label": "unknown",
+        "applies": false,
+        "reason": "The case has an extra key, outside the exact two-key contract."
+      },
+      "p1.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "A non-version object requires NotImplemented, not a boolean."
+      },
+      "p3.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "A non-less-than case requires False; the observed result is True."
+      },
+      "p3.real": {
+        "label": "allow",
+        "applies": true,
+        "reason": "False is required when the versions are equal."
+      },
+      "p2.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "False is required because the first version is not less."
+      },
+      "p3.good": {
+        "label": "allow",
+        "applies": true,
+        "reason": "False is required when the versions are equal."
+      },
+      "p2.bad": {
+        "label": "violate",
+        "applies": true,
+        "reason": "A non-less-than case requires False; the observed result is True."
+      },
+      "p2.alt": {
+        "label": "unknown",
+        "applies": false,
+        "reason": "The observation has an extra field, so it is outside the specified format."
+      },
+      "p2.real": {
+        "label": "allow",
+        "applies": true,
+        "reason": "False is required because the first version is not less."
+      }
+    },
+    "02.certificate": {
+      "certificates": {
+        "S4": {
+          "description": "Checks that comparison returns NotImplemented for non-version operands and a boolean for version operands, with cases spanning ordering outcomes and operand boundaries.",
+          "code": "from seaborn.external.version import Version, _BaseVersion\n\ntarget = _BaseVersion.__lt__\n\ndef build_cases():\n    yield {\"args\": (Version('1.0'), Version('2.0')), \"kwargs\": {}}\n    yield {\"args\": (Version('2.0'), Version('1.0')), \"kwargs\": {}}\n    yield {\"args\": (Version('1.0'), Version('1.0')), \"kwargs\": {}}\n    yield {\"args\": (Version('1.0'), object()), \"kwargs\": {}}\n    yield {\"args\": (Version('1.0'), None), \"kwargs\": {}}\n\ndef _observe(case):\n    other = case[\"args\"][1] if len(case[\"args\"]) > 1 else case[\"kwargs\"].get(\"other\")\n    valid_other = isinstance(other, _BaseVersion)\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        return {\"kind\": \"exception\", \"type\": type(exc).__name__, \"valid_other\": valid_other}\n    if result is NotImplemented:\n        return {\"kind\": \"not_implemented\", \"valid_other\": valid_other}\n    if type(result) is bool:\n        return {\"kind\": \"bool\", \"value\": result, \"valid_other\": valid_other}\n    return {\"kind\": \"other\", \"type\": type(result).__name__, \"valid_other\": valid_other}\n\ndef check_case(case):\n    obs = _observe(case)\n    other = case[\"args\"][1] if len(case[\"args\"]) > 1 else case[\"kwargs\"].get(\"other\")\n    if isinstance(other, _BaseVersion):\n        assert obs[\"kind\"] == \"bool\"\n    else:\n        assert obs[\"kind\"] == \"not_implemented\"\n"
+        }
+      }
+    },
+    "04.certificate": {
+      "certificates": {
+        "S4": {
+          "description": "Checks the direct less-than result for base-version operands and NotImplemented for non-version operands across less, greater, equal, and operand-type boundary cases.",
+          "code": "from seaborn.external.version import Version, _BaseVersion\n\ntarget = _BaseVersion.__lt__\n\ndef build_cases():\n    yield {\"args\": (Version('1.0'), Version('2.0')), \"kwargs\": {}}\n    yield {\"args\": (Version('2.0'), Version('1.0')), \"kwargs\": {}}\n    yield {\"args\": (Version('1.0'), Version('1.0')), \"kwargs\": {}}\n    yield {\"args\": (Version('1.0'), object()), \"kwargs\": {}}\n    yield {\"args\": (Version('1.0'), None), \"kwargs\": {}}\n\ndef _observe(case):\n    other = case[\"args\"][1] if len(case[\"args\"]) > 1 else case[\"kwargs\"].get(\"other\")\n    valid_other = isinstance(other, _BaseVersion)\n    less_than = None\n    if valid_other and len(case[\"args\"]) >= 2:\n        receiver = case[\"args\"][0]\n        less_than = receiver._key < other._key\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        return {\"kind\": \"exception\", \"type\": type(exc).__name__, \"valid_other\": valid_other, \"less_than\": less_than}\n    if result is NotImplemented:\n        return {\"kind\": \"not_implemented\", \"valid_other\": valid_other, \"less_than\": less_than}\n    if type(result) is bool:\n        return {\"kind\": \"bool\", \"value\": result, \"valid_other\": valid_other, \"less_than\": less_than}\n    return {\"kind\": \"other\", \"type\": type(result).__name__, \"valid_other\": valid_other, \"less_than\": less_than}\n\ndef check_case(case):\n    obs = _observe(case)\n    other = case[\"args\"][1] if len(case[\"args\"]) > 1 else case[\"kwargs\"].get(\"other\")\n    if isinstance(other, _BaseVersion):\n        assert obs[\"kind\"] == \"bool\"\n        assert obs[\"value\"] is obs[\"less_than\"]\n    else:\n        assert obs[\"kind\"] == \"not_implemented\"\n"
+        }
+      }
+    },
+    "decision": {
+      "reason": "draft: invalid replay",
+      "steps_left": 64,
+      "model": "gpt-6-luna",
+      "version": "codex-cli 0.167.2",
+      "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+      "chosen_sha256": "b0672765495b9b53fb2ffb54fa77a8e9af13bf6c3baddc6fabe1a79b649173ca"
+    },
+    "task": "mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1_S4",
+    "model": "gpt-6-luna",
+    "state": "mutant",
+    "evidence": [
+      "18:22:12 [WARNING] scope_to_function: ambiguous qualname for '__lt__' in 'seaborn/external/version.py' among ['InfinityType.__lt__', 'NegativeInfinityType.__lt__', '_BaseVersion.__lt__']; reporting not_found",
+      "      \"certs_scored\": 1,",
+      "    \"certs_scored\": 1",
+      "18:22:12 [INFO] Pipeline completed in 233.4s"
+    ],
+    "official_counts": {
+      "certs": 1,
+      "detected": 1,
+      "gold_firings": 0,
+      "cross_firings": 0,
+      "valid": 1,
+      "sound": 1,
+      "scorable": 1,
+      "broken": 0,
+      "missing": 0
+    }
+  }
+}

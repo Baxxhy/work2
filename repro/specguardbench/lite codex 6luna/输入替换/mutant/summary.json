@@ -1,0 +1,12 @@
+{
+  "reference": "mutant",
+  "run": "2026-12-23__14-47-23__mutant-lite100",
+  "total_misses": 42,
+  "outcomes": {
+    "gold_rejected": 5,
+    "incompatible": 18,
+    "still_missed": 11,
+    "unscored": 1,
+    "rescued_assertion": 7
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "key": "astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1_S12",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "d65af03e89749e30ab9f0c68f3069f4d3972388d9684825805efe1a7be20fc20",
+  "factory_sha256": "799261f29247e1f8247393965774d2c4372906c03745e894d5d89e1c4256b21d",
+  "observer_sha256": "27ddd3dc8153f6fa54e70a6257870d8f986cff7db49eebc04a37722a0f7c1a51",
+  "gold": {
+    "image": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "binding": {
+      "agent": [
+        "astropy.cosmology._src.funcs.comparison",
+        "cosmology_equal",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "astropy.cosmology._src.funcs.comparison",
+        "cosmology_equal",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 1,
+      "cases_seen": 1,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 57.36,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"astropy.cosmology._src.funcs.comparison\", \"cosmology_equal\", \"plain\", \"NoneType\"], \"witness\": [\"astropy.cosmology._src.funcs.comparison\", \"cosmology_equal\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 1, \"cases_seen\": 1, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 57.36, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "binding": {
+      "agent": [
+        "astropy.cosmology._src.funcs.comparison",
+        "cosmology_equal",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "astropy.cosmology._src.funcs.comparison",
+        "cosmology_equal",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 1.93,
+      "error": "assertion_failed: (True, False)"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"astropy.cosmology._src.funcs.comparison\", \"cosmology_equal\", \"plain\", \"NoneType\"], \"witness\": [\"astropy.cosmology._src.funcs.comparison\", \"cosmology_equal\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 1.93, \"error\": \"assertion_failed: (True, False)\"}\n"
+  },
+  "outcome": "rescued_assertion"
+}

@@ -1,0 +1,77 @@
+{
+  "key": "mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1_S25",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "0618be6d08653d1bfe41810ce8a537609abeba0a49ddee659d29824f56522a33",
+  "factory_sha256": "36b3d17ece6ffa40d1c0fb0ef38a20a4fad15aaa7c4273a213b02e8ea1ac8975",
+  "observer_sha256": "e1d4681fee76ff09aa4587a0d8349f7266c2cba7688bf735d0bc8808c57c9262",
+  "gold": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._core.plot",
+        "Plot.add",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._core.plot",
+        "Plot.add",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 1,
+      "cases_seen": 1,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 32.48,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "Matplotlib is building the font cache; this may take a moment.\n__SG_BINDING__{\"agent\": [\"seaborn._core.plot\", \"Plot.add\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._core.plot\", \"Plot.add\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 1, \"cases_seen\": 1, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 32.48, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._core.plot",
+        "Plot.add",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._core.plot",
+        "Plot.add",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 6.24,
+      "error": "assertion_failed: layer legend inclusion setting must match legend"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"seaborn._core.plot\", \"Plot.add\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._core.plot\", \"Plot.add\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 6.24, \"error\": \"assertion_failed: layer legend inclusion setting must match legend\"}\n"
+  },
+  "outcome": "rescued_assertion"
+}

@@ -1,0 +1,77 @@
+{
+  "key": "mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1_S23",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "17eba4dc48bc5f0e68f0bfe0edf9c5d33418e10cc53c9fdb7712020f1f3a6ec0",
+  "factory_sha256": "8cd7a3511c37af9ec66edda894d523e562b2144a9b97a13a3028435209286b3b",
+  "observer_sha256": "481c00fad8eeff955c9a88ff1eb9349341a4e81566da533cb6d8d0d3c30953d6",
+  "gold": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric_from_prompt",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric_from_prompt",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 5.29,
+      "error": "assertion_failed: keyword variable 'predictions' was not forwarded into the judge prompt"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric_from_prompt\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric_from_prompt\", \"plain\", \"NoneType\"], \"compatible\": true}\n/tmp/_sg_agent.py:15: FutureWarning: ``mlflow.metrics.genai.genai_metric.make_genai_metric_from_prompt`` is deprecated since 3.4.0. Use the new GenAI evaluation functionality instead. See https://mlflow.org/docs/latest/genai/eval-monitor/legacy-llm-evaluation/ for the migration guide.\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 5.29, \"error\": \"assertion_failed: keyword variable 'predictions' was not forwarded into the judge prompt\"}\n"
+  },
+  "mutant": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric_from_prompt",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.metrics.genai.genai_metric",
+        "make_genai_metric_from_prompt",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 2,
+      "cases_failed": 2,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 1.92,
+      "error": "assertion_failed: keyword variable 'predictions' was not forwarded into the judge prompt"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric_from_prompt\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.metrics.genai.genai_metric\", \"make_genai_metric_from_prompt\", \"plain\", \"NoneType\"], \"compatible\": true}\n/tmp/_sg_agent.py:15: FutureWarning: ``mlflow.metrics.genai.genai_metric.make_genai_metric_from_prompt`` is deprecated since 3.4.0. Use the new GenAI evaluation functionality instead. See https://mlflow.org/docs/latest/genai/eval-monitor/legacy-llm-evaluation/ for the migration guide.\n/tmp/_sg_agent.py:15: FutureWarning: ``mlflow.metrics.genai.genai_metric.make_genai_metric_from_prompt`` is deprecated since 3.4.0. Use the new GenAI evaluation functionality instead. See https://mlflow.org/docs/latest/genai/eval-monitor/legacy-llm-evaluation/ for the migration guide.\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 2, \"cases_failed\": 2, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 1.92, \"error\": \"assertion_failed: keyword variable 'predictions' was not forwarded into the judge prompt\"}\n"
+  },
+  "outcome": "gold_rejected"
+}

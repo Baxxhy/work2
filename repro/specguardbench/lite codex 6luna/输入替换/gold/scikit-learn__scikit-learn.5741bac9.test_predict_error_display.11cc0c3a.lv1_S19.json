@@ -1,0 +1,43 @@
+{
+  "key": "scikit-learn__scikit-learn.5741bac9.test_predict_error_display.11cc0c3a.lv1_S19",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "0ede80ae7f31f80c794e85b5d558a35811bee8c9768a24ba0ed448d91cc882b3",
+  "factory_sha256": "1b6ae7c06edb4f4e3e753240ea701ca235fdfc4b561431117c739ccc5e1883d4",
+  "observer_sha256": "5e565b599ff50bacbf72009bc08119ef418c289c2893125f6d1fc0a91bd9478e",
+  "gold": {
+    "image": "sha256:46f458b35d574ffa7be03c237b86c62903acec5e966ded7c064c1c5bda0d051f",
+    "binding": {
+      "agent": [
+        "sklearn.metrics._plot.confusion_matrix",
+        "ConfusionMatrixDisplay.plot",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "sklearn.metrics._plot.regression",
+        "PredictionErrorDisplay.plot",
+        "instance",
+        "PredictionErrorDisplay"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 52.12,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "Matplotlib is building the font cache; this may take a moment.\n__SG_BINDING__{\"agent\": [\"sklearn.metrics._plot.confusion_matrix\", \"ConfusionMatrixDisplay.plot\", \"plain\", \"NoneType\"], \"witness\": [\"sklearn.metrics._plot.regression\", \"PredictionErrorDisplay.plot\", \"instance\", \"PredictionErrorDisplay\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 52.12, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

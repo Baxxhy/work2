@@ -1,0 +1,77 @@
+{
+  "key": "scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1_S7",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "7714e38350e6ba11bf1befa691b40c70312b539f1826300cae64f2bfb4327ce2",
+  "factory_sha256": "1bd13c6bcd066cdd94bf3f3bf8538c8d1b58385412cd57945f002710c9d63acb",
+  "observer_sha256": "85a49359215625928841211bc0d1d7047b0548ff24a2c9b0b4af44837e523ad7",
+  "gold": {
+    "image": "sha256:46f458b35d574ffa7be03c237b86c62903acec5e966ded7c064c1c5bda0d051f",
+    "binding": {
+      "agent": [
+        "sklearn.datasets._arff_parser",
+        "_post_process_frame",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "sklearn.datasets._arff_parser",
+        "_post_process_frame",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 3,
+      "cases_failed": 3,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 49.03,
+      "error": "assertion_failed: valid column names must not be rejected by a missing-column validator"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"sklearn.datasets._arff_parser\", \"_post_process_frame\", \"plain\", \"NoneType\"], \"witness\": [\"sklearn.datasets._arff_parser\", \"_post_process_frame\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 3, \"cases_failed\": 3, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 49.03, \"error\": \"assertion_failed: valid column names must not be rejected by a missing-column validator\"}\n"
+  },
+  "mutant": {
+    "image": "sha256:46f458b35d574ffa7be03c237b86c62903acec5e966ded7c064c1c5bda0d051f",
+    "binding": {
+      "agent": [
+        "sklearn.datasets._arff_parser",
+        "_post_process_frame",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "sklearn.datasets._arff_parser",
+        "_post_process_frame",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 38.96,
+      "error": "assertion_failed: valid column names must not be rejected by a missing-column validator"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"sklearn.datasets._arff_parser\", \"_post_process_frame\", \"plain\", \"NoneType\"], \"witness\": [\"sklearn.datasets._arff_parser\", \"_post_process_frame\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 38.96, \"error\": \"assertion_failed: valid column names must not be rejected by a missing-column validator\"}\n"
+  },
+  "outcome": "gold_rejected"
+}

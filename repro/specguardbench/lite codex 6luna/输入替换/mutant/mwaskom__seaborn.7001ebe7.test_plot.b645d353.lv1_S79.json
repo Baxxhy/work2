@@ -1,0 +1,77 @@
+{
+  "key": "mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1_S79",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "89e1fcad347b4feec2a2e4a6a7629b38f0537d783392a80662cffc816dca4407",
+  "factory_sha256": "1ef24b2c0ad7af227a8ece021a535abc856185919163fe223881a44ddf4b057b",
+  "observer_sha256": "ff9d84c91135922c9b8559e26078999c0b01b80d855771f83218b08b1e62ed18",
+  "gold": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._core.plot",
+        "Plot.label",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._core.plot",
+        "Plot.label",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 1,
+      "cases_seen": 1,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 13.54,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "Matplotlib is building the font cache; this may take a moment.\n__SG_BINDING__{\"agent\": [\"seaborn._core.plot\", \"Plot.label\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._core.plot\", \"Plot.label\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 1, \"cases_seen\": 1, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 13.54, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._core.plot",
+        "Plot.label",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._core.plot",
+        "Plot.label",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 1,
+      "cases_seen": 1,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 5.32,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"seaborn._core.plot\", \"Plot.label\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._core.plot\", \"Plot.label\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 1, \"cases_seen\": 1, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 5.32, \"error\": null}\n"
+  },
+  "outcome": "still_missed"
+}

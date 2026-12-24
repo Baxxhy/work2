@@ -1,0 +1,77 @@
+{
+  "key": "mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1_S87",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "ae60db95444b81979c96723499fde9909a363561cb42620b54d1257cbb6199ed",
+  "factory_sha256": "dd159aff412a9d4bcde27b8ea2bbcc6cf7c3145b2a97abb1c27414da50835e00",
+  "observer_sha256": "98e54b27b1fc7ee4c49f8deeaca60053d0c84e86209b9141b5d11f55c24ae0a4",
+  "gold": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._core.plot",
+        "Plot.layout",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._core.plot",
+        "Plot.layout",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 5.4,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"seaborn._core.plot\", \"Plot.layout\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._core.plot\", \"Plot.layout\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 5.4, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._core.plot",
+        "Plot.layout",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._core.plot",
+        "Plot.layout",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 5.55,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"seaborn._core.plot\", \"Plot.layout\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._core.plot\", \"Plot.layout\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 5.55, \"error\": null}\n"
+  },
+  "outcome": "still_missed"
+}

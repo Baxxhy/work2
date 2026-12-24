@@ -1,0 +1,43 @@
+{
+  "key": "mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1_S21",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "5f2b409a37ea8aad9bd4e7880d4a07d162c95d4e44b4a5cb130a5ed4bc315a4b",
+  "factory_sha256": "213a6a1c0f525739157fd8c5b7f1e2869636a20d0fde7c64741ccdbd1530c3f4",
+  "observer_sha256": "a45b2baf07eafb945119f6ee14dff4b3f6526f9b62dc621b14dc0fc1484cf390",
+  "gold": {
+    "image": "sha256:7e784ba1565a6df3e15f0c47b26629e1f2654ef9fa5f7a7a023039c993fca670",
+    "binding": {
+      "agent": [
+        "seaborn._stats.counting",
+        "Hist._define_bin_edges",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "seaborn._statistics",
+        "Histogram._define_bin_edges",
+        "instance",
+        "Histogram"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 5.59,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "__SG_BINDING__{\"agent\": [\"seaborn._stats.counting\", \"Hist._define_bin_edges\", \"plain\", \"NoneType\"], \"witness\": [\"seaborn._statistics\", \"Histogram._define_bin_edges\", \"instance\", \"Histogram\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 5.59, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

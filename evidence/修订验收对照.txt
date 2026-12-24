@@ -1,0 +1,5 @@
+合成单元对照，非基准成绩。P 为通过，F 为断言失败。合规实现始终 PPP。
+情形	候选实现	旧版采纳	旧版标为已修	逐例达标
+修对第0例	PPF→FPF	True	C_cert_0	True
+只改第1例	PPF→PFF	True	C_cert_0	False
+新增两处失败却漏掉第2例	PPF→FFP	True	C_cert_0	False

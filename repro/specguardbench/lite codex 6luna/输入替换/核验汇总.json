@@ -1,0 +1,77 @@
+{
+  "gold": {
+    "metrics": {
+      "one_attempt": 100,
+      "completed_normally": 100,
+      "llm_warnings": 0,
+      "prompts_verified": 100,
+      "submitted": 100,
+      "scorable": 100,
+      "broken": 0,
+      "valid": 56,
+      "detected": 58,
+      "false_alarm": 7,
+      "gold_firings": 2,
+      "cross_firings": 7,
+      "sound": 55,
+      "missed": 42,
+      "assertion_sound": 55
+    },
+    "swap": {
+      "incompatible": 21,
+      "rescued_assertion": 12,
+      "still_missed": 7,
+      "gold_rejected": 2
+    },
+    "proofs": 414,
+    "edge": 67.56325247318236
+  },
+  "mutant": {
+    "metrics": {
+      "one_attempt": 100,
+      "completed_normally": 100,
+      "llm_warnings": 24,
+      "prompts_verified": 100,
+      "target_file_changed": 99,
+      "submitted": 100,
+      "scorable": 99,
+      "broken": 1,
+      "valid": 39,
+      "detected": 57,
+      "false_alarm": 22,
+      "gold_firings": 20,
+      "cross_firings": 22,
+      "sound": 39,
+      "missed": 42,
+      "assertion_sound": 39
+    },
+    "swap": {
+      "gold_rejected": 5,
+      "incompatible": 18,
+      "still_missed": 11,
+      "unscored": 1,
+      "rescued_assertion": 7
+    },
+    "proofs": 414,
+    "edge": 67.0308327884917
+  },
+  "paired_sound": {
+    "11": 29,
+    "10": 26,
+    "00": 35,
+    "01": 10
+  },
+  "shared_misses": 30,
+  "paired_swaps": {
+    "incompatible / incompatible": 13,
+    "rescued_assertion / gold_rejected": 1,
+    "still_missed / still_missed": 3,
+    "incompatible / unscored": 1,
+    "rescued_assertion / still_missed": 3,
+    "still_missed / gold_rejected": 1,
+    "incompatible / still_missed": 1,
+    "rescued_assertion / rescued_assertion": 5,
+    "gold_rejected / still_missed": 1,
+    "still_missed / rescued_assertion": 1
+  }
+}

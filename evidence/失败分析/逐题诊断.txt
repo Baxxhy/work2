@@ -1,0 +1,87 @@
+# 第一列为组别和 Lite 顺序号。GM 表示两组均有这个现象。人工诊断用于解释行为，不用于改变评分。证据等级由生成脚本另列。
+GM5 接口契约 变异把 sign 的列表类型改成单个签名。实际调用或检查生成的桩文本不能区分声明。相同方法的实例绑定与未绑定形式也阻断了输入替换。
+G7 输入组合 14 例没有构造双方 __equiv__ 都返回 NotImplemented 的类型。原断言已正确回退 False，换入官方对象对即捕获。
+GM10 判据过弱 用 dict 类型代表可序列化的状态，删除 _long_names 后仍是字典。换输入无效。需核实要保存的状态，不能把所有私有字段都当成需求。
+GM16 入口偏移 需求只有 header 缺少关键字应抛 KeyError。两组均检查 Header.__getitem__，变异位于 Header.count。实际未命中计入统计的变异行。
+G18 输入边界 测过多种后端名，遗漏空字符串的特殊返回路径。官方空字符串立即将两版区分。
+G20 入口偏移 绑定了 SqlAlchemyStore.update_webhook。目标改动在 MlflowClient.update_webhook，绕过客户端对未指定状态的处理。
+G21 入口偏移 用存储层验证异常，未经过客户端将事件字符串转换为 WebhookEvent 的逻辑。
+GM26 规格与基准冲突 需求明确写 None 或空列表应返回空串。两组都用 None 作为首例。Gold 代码先遍历 grading_context_columns，None 不能迭代。官方见证集中在空列表。保留官方误报标签，单列人工核查。
+G27 接口契约 greater_is_better 默认值由 True 变 False，测试只验证返回 EvaluationMetric 对象。换入见证输入也没有检查默认值或派生属性。
+G28 输入边界 空版本字符串和普通无效版本不同。变异对假值回退到最新版，官方输入在空串处触发。
+G30 观测偏差 测试比较完整 prompt，又以少传一个变量时有无 MlflowException 为依据。官方输入仍不能区分空 kwargs 的变异，S20 改动模板时反而报错。仅从异常类型不能证明缺参检查发生。
+G34 运行路径待核 测试显式把 /testbed/libs/tracing 放在导入路径首位，检查 NoOpSpan.span_id.fget 返回 None。补丁在 mlflow/entities/span.py，记录的作用域覆盖为 0。疑似导入了另一副本，需记录运行时文件路径确认。
+G37 输入组合 未同时验证设置 label 且 legend=False。变异在有 label 时强制打开图例。换输入后原判据有效。
+G38 输入组合 检查 cross=False 时的不等长，但不等长例只差 1，变异恰好保留这一分支。建议补长度差至少 2 的输入。绑定方式不同，未经替换实证。
+G40 接口契约 变异只收窄 title 的类型注解，测试却检查返回对象私有 _labels。复用对象时 S82 改成原地更新引起跨规格失败。需分开测签名与状态。
+G41 输入组合 三个 size 均未同时显式给 extent。变异只在显式 extent 下缩放尺寸。方法相同但绑定不兼容。
+G42 输入组合 测过 constrained、none 和省略引擎，漏掉 tight 配合不对称 extent。原判据换用官方输入即可识别坐标交换。
+GM46 观测偏差 规格要求调用 lib.is_np_dtype。两组均重算期望输出，没有像官方观察器那样记录目标实际调用。S6 对返回值的改变触发误报。M 还重用了变异的 dtype.kind 判断。
+G47 入口偏移 公共 concat 与见证的 new_axes 不同。包装调用不能直接证明参数 verify_integrity 在目标路径如何传递。需跟踪实际转发。
+GM49 入口偏移 公开 merge 路径与内部 _validate_how 不同。变异删除允许集合的 cross 项，应核实外层是否已单独处理 cross 并绕开校验。
+GM53 输入组合 变异保留原管理器的一条轴。官方输入让新旧轴标签明确不同，原断言随即有效。
+G54 判据过强 将任意 AssertionError 都归因于被禁用的性能断言。官方输入也使 Gold 被拒绝，需要核对调用前提及具体异常来源。
+GM56 入口偏移 规格只泛称处理缺失值和类型。G 测 is_valid_na_for_dtype，M 测 isna，官方目标为 ArrowAccessor._validate。需提供组件范围。
+GM57 入口偏移 对字段名索引的描述，G 选择 Series 构造器，M 选择 DataFrame.iterrows，均未直接测 StructAccessor.dtypes 的单字段情况。
+GM58 入口偏移 两组都测 Series.to_frame，变异是 StructAccessor.explode 排序改变索引。应先核对真实执行对象及乱序索引。
+GM59 输入边界 字段表达式的名称含括号时发生截断。官方位置字段引用触发，原检查器可以区分。
+G67 接口契约 变异仅改参数名 suffix 为 s。按位置传参并检查后缀行为漏掉接口变化，却在 S38 空后缀对照上报 ValidationError。
+G69 输入边界 布尔 True 与真值 1 对 is True 的语义不同。官方 kw_only=1 揭示问题。应另审整数输入是否属于需求允许域。
+GM72 接口契约 变异重命名 config。位置调用 __init__ 并检查返回 None 不验证关键字兼容性。见证绑定类，不能原样替换。
+G73 判据过弱 检查 hook_config 是字典，没有检查配置传入的 hooks 是否保留。过滤 hooks 后仍可返回字典。
+GM75 输入组合 官方显式声明内部环境名的配置同时触发移动和删除逻辑，普通环境例未区分，替换后两组都补检。
+GM77 入口偏移 测试落在解析辅助函数，见证是 ProjectConfig.envs 的访问。待分辨是否激活与重复配置值有关的路径。
+GM78 入口偏移 绑定 RootConfig.publish，官方为 ProjectConfig.publish，作用域不同。检验字典或重复读取相等不足以识别只保留首项。
+G81 对照耦合 S44 的安装前后命令检查可区分目标。S45 换用开发安装入口也触发。测试捕获 BaseException 后继续比较调用列表，应核对夹具是否同时支持两种安装路径。
+G83 判据自证 调用后再读取 project._raw_config，当目标已回填缓存时，结果与自身缓存相等就提前返回，绕过本应独立计算的目录名。
+GM84 输入形式 位置调用不受 env 重命名影响。换用官方 env= 关键字调用后两组都能拒绝变异。
+G85 输入边界 变异把竖线也加入反转义范围。官方给出带反斜杠的竖线后检出。需要刻意构造规则集合外的反例。
+GM86 接口契约 参数名从 s 改成 string，两组都检查字符串内容。官方输入本身也按位置传参，替换仍未检查签名。
+G88 输入组合 只按目标列个数分支的行为，与按去重后数量分支，在重复列名时才分离。官方重复目标列名补检成功。
+G89 判据过强 官方给缺列输入，Gold 原生查找也会抛异常。检查器把所有异常归入显式缺列校验。需区分隐式 KeyError 和新增 ValueError，并核对前置条件。
+G90 夹具异常 稠密 ARFF 文本用于 sparse 输出时开发日志报 BadLayout。将任何异常改成断言失败，尚未检查 categories 就拒绝两版。四次非零试跑后仍提交。
+GM94 入口偏移 同一仓库多个 plot 都符合文字描述。G 选择 ConfusionMatrixDisplay，M 选择 CalibrationDisplay。变异发生在 PredictionErrorDisplay.plot。
+GM95 入口偏移 两组均检查身份但选错显示类。G 为 CalibrationDisplay，M 为 ConfusionMatrixDisplay，官方目标为 PredictionErrorDisplay.plot。
+G96 入口偏移 检查 build_main 的退出码，目标在 run_make_mode。未执行到变异行，应补充 make 模式调用。
+GM99 入口偏移 G 选 StrPrinter._print_PolyElement，M 选 Printable.__str__。官方改变 PuiseuxPoly.__repr__ 的幂指数分支，需确认实际系数类型和分派。
+M2 预期反向 item_5/6 返回了仅在属性缺失时创建列表的实现。item_9 根据 prior 保留旧列表，item_10 文字却声称会清空。非空列表上正确重置反而失败。
+M4 夹具异常 给未绑定的 _generate_class_stub 传入 None 作为接收者。首例就报 class stub generation failed，尚未验证静态方法装饰器，变异行命中为零。
+M6 多个失败点 变异首败在异名样例 1，Gold 首败在不同类样例 4。直接调 __eq__ 与使用 == 的语义可能不同，需检查跨类返回 NotImplemented 时要求 bool 是否过强。item_9/10 已有多次失败。
+M7 预期反向 15 个原始案例全过。但 item_4/5 读到变异后，item_8 对双方 NotImplemented 写了 True，违反原文 False。在相同官方输入上，测试拒绝 Gold、放过变异。
+M8 预期反向 item_4 读到对 None 的特殊处理，item_7 把“键存在但值 None”也判为应返回 default。item_16 自测通过，正确版在下标 11 被拒绝。区分缺键与空值。
+M9 多个失败点 参考版在 A10 首败，Gold 在 i6 首败。检查器自行实现严格匹配、大小写和默认精度；需把精度与格式接受范围拆开。item_9 报多例不符。
+M15 观测器异常 同一输入下，一版断言失败，另一版访问 int.keyword 异常。用 header[index] 取值后当 Card 读，需区分值与卡片对象。
+M17 入口偏移 追踪 WCS 的文件打开，变异在 FITS 脚本的 HeaderFormatter。没有覆盖对应变异行。
+M19 多判据混杂 item_14 发现第二例断言失败，末条解释为名称改变。此例同时检查名称、secret、status、事件等，Gold 也失败。需拆分断言，不能把所有错误都算为名称问题。
+M20 夹具异常 直接调用存储层 update_webhook，空列表被两版共同拒绝，MlflowException 逸出。官方计检出，但尚未区分 status 保留行为。
+M21 回放未决 原判据关注缺失 id、name 和 url，变异影响无效 events。官方 4 个输入在错误版跑完 3 个后截断，不判补检或仍漏检。
+M28 判据漏条件 unsupported = bool(version) and version != "v1" 排除了空串与 None，正好跳过错误版回退到最新版的关键分支。
+M30 判据过强 换入官方单变量模板时 Gold 也被拒绝。测试同时规定变量渲染及缺参异常，日志未精确定位是哪条断言失败，应分别追踪。
+M31 入口偏移 测 make_genai_metric，见证在 make_genai_metric_from_prompt。extra_headers 转发变异未被执行。
+M33 入口偏移 围绕缺失 trace ID 测 register_span，而改动位于 register_prompt。缺失时返回而非报错的分支未被覆盖。
+M35 多判据混杂 item_11 显示两个断言失败，模型将其解释为 repr 差异。但 Gold 默认主题也失败。检查器还约束 HTML 结构、样式与逐行文本，异常无消息，尚不能确认失败行。
+M36 夹具异常 item_10 已暴露无效 rc 参数 xtick.major.visible，item_11 仅打印代码。正式五次回放均 infra_error，属一份损坏提交。
+M37 判据漏条件 代码注释声称 label 有独立规则，仅在 label 为 None 时检查 legend。官方恰以有 label 为触发条件。需检验 label 非空与 legend=False 的组合。
+M40 接口契约 目标改动是 title 的类型注解。比较 _labels 运行时字典不能发现注解收窄，官方输入也无法补救。
+M42 判据漏条件 已生成 tight 输入，却只在 engine == "none" 时检验边界坐标。tight 下坐标交换未受约束。换入官方输入后仍漏检。
+M44 入口偏移 检查 Hist._define_bin_edges，实际是 Histogram 同名方法。虽对权重做了断言，仍未执行到变异行。
+M47 入口及夹具 直接测 _get_concat_axis_dataframe，变异在 new_axes 的参数转发。带层级参数的下标 3 在两版调用都抛错，被统一包装为构造失败。需先核实签名与入参顺序。
+M48 夹具异常 下标 10 传入 left_on=[1,2] 与单个 right_on 键，两版都在此处抛错。copy 关键字改名场景排在其后。应区分列名列表与数组键。
+M50 判据矛盾 第三例 suffixes=(None,"_R")。断言先要求原名 value 保留，再因两侧预期名不同要求移除重名 value。两条无法同时满足，误报不取决于实现。
+M52 夹具异常 item 中读到函数参数顺序为 axes、mgrs_indexers、needs_copy，生成器却把管理器放第一位。首例就抛错，尚未检验多轴依次重建。
+M54 判据失效 check_case 把所有 Exception 捕获后直接 pass，连 AssertionError 也被吞掉。6 个参考例和见证输入均无法让这个检查器报告目标错误。
+M63 多个失败点 模型已指出文档默认值缺失。错误版在普通函数失败，Gold 在多行文档失败。判据将原始 __doc__ 与清理缩进后的描述直接比较。需区分缺失与格式规范化。
+M65 判据过弱 只检查 schema 是字典且有 type 字符串。validate_by_name 配置被强制改为 False 时这些外形约束仍成立。
+M66 接口契约 检查运行时不等约束，不检查参数类型从 _OutT 放宽至 Any。输入替换后仍无法检测接口变更。
+M67 入口偏移 直接调用 Python 的 str.endswith，绕过 Pydantic 的 _Pipeline.str_ends_with 接口，参数改名无从暴露。
+M69 判据过强 第一例 Field() 就被拒绝。把 kw_only 强制比较为布尔单例，未区分标准库未指定标记与 False；还约束 default 对象身份。需拆分验证具体失败行。
+M70 观测器异常 直接从装饰器返回对象读 result.info.description，运行报 property 没有 info。两版都在读取元数据时失败。
+M76 输入组合 缺少能触发矩阵惰性初始化的配置。官方 matrix 配置可补检，需包含首次读取场景。
+M79 预期反向 文件型脚本环境的预期路径也去掉了 .scripts，与变异一致。原输入未触发，换入见证后 Gold 被拒绝。
+M82 判据漏条件 仅在哈希变化且尚未同步时核实元数据更新。哈希变化但已同步时只检查同步次数，正好遗漏更新语句缩进改变的影响。
+M83 输入边界 官方用仅有 setup.py 的嵌套目录，区分项目目录与父目录名称。原断言可检出。
+M88 输入组合 原测试还会对 S4 对照误报。替换为重复目标列名后可区分两版，不能由此推断已消除对照误报。
+M92 多判据混杂 item_8/10 已见两例失败，模型归因为刻度个数。Gold 同样拒绝首例，且在检查刻度前约束坐标、标签、aspect 字面值等。需记录具体失败断言。
+M96 入口偏移 item_8 调用 build_main 得到 2 和 SystemExit，但目标是 run_make_mode。约束前者只能返回 0/1 导致拒绝两版，变异行命中为零。
+M97 判据过强 要求所有组标题和选项帮助都带标记，官方见证关注 builder 的帮助文本。item_8 只看到笼统断言，不能把 Gold 失败归结为目标翻译缺失。
+M98 入口偏移 虽然两者都叫 get_parser，模型选择 sphinx.ext.apidoc._cli，改动在 sphinx.cmd.build。需要限定到模块级。

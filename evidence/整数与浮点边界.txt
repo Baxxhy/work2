@@ -1,0 +1,10 @@
+scikit-learn 1.8.0 人工编写的 S4 局部示例，不是官方测评。
+输入 0 -2 1 -0.5 1.5 0.0 1.0
+P 通过，F 目标断言失败，? 未对该输入强加断言。
+实现	初稿	只撤回无据断言	补两个区间外值	补两个浮点端点
+安装版	PPF	PP?	PP?PP	PP?PP
+等价换序	PPF	PP?	PP?PP	PP?PP
+漏整数0	FPF	FP?	FP?PP	FP?PP
+漏负整数	PFF	PF?	PF?PP	PF?PP
+漏浮点0.0	PPF	PP?	PP?PP	PP?FP
+漏浮点1.0	PPF	PP?	PP?PP	PP?PF

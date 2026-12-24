@@ -1,0 +1,43 @@
+{
+  "key": "pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1_S7",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "ef3be5693d68cb746a5c8e6760b9cb63022268cd23eb382167c69ba5a5150b5e",
+  "factory_sha256": "4cdfa4f720f23a769835db50d13ea28acea727bc51bca1240a6b176c45f0169e",
+  "observer_sha256": "38b7048d856e072d97b8f1398f7aaa9f0e9113eac29a03178c19f9642a2e8ae6",
+  "gold": {
+    "image": "sha256:6f6d3d0b0d4e14808f16063410116070010b0c455761f6aa6dce53c890748fb5",
+    "binding": {
+      "agent": [
+        "pandas.core.frame",
+        "DataFrame.merge",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "pandas.core.reshape.merge",
+        "_MergeOperation._validate_how",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 48.87,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "imestamps.cpython-311-x86_64-linux-gnu.so\n[131/155] Compiling C object pandas/_libs/parsers.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_parsers.pyx.c.o\n[132/155] Linking target pandas/_libs/parsers.cpython-311-x86_64-linux-gnu.so\n[133/155] Compiling C object pandas/_libs/tslibs/timedeltas.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_timedeltas.pyx.c.o\n[134/155] Linking target pandas/_libs/tslibs/timedeltas.cpython-311-x86_64-linux-gnu.so\n[135/155] Compiling C++ object pandas/_libs/window/aggregations.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_window_aggregations.pyx.cpp.o\n[136/155] Linking target pandas/_libs/window/aggregations.cpython-311-x86_64-linux-gnu.so\n[137/155] Compiling C object pandas/_libs/lib.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_lib.pyx.c.o\n[138/155] Linking target pandas/_libs/lib.cpython-311-x86_64-linux-gnu.so\n[139/155] Compiling C object pandas/_libs/index.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_index.pyx.c.o\n[140/155] Linking target pandas/_libs/index.cpython-311-x86_64-linux-gnu.so\n[141/155] Compiling C object pandas/_libs/sparse.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_sparse.pyx.c.o\n[142/155] Linking target pandas/_libs/sparse.cpython-311-x86_64-linux-gnu.so\n[143/155] Compiling C object pandas/_libs/interval.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_interval.pyx.c.o\n[144/155] Linking target pandas/_libs/interval.cpython-311-x86_64-linux-gnu.so\n[145/155] Compiling C object pandas/_libs/tslibs/offsets.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_offsets.pyx.c.o\n[146/155] Linking target pandas/_libs/tslibs/offsets.cpython-311-x86_64-linux-gnu.so\n[147/155] Compiling C object pandas/_libs/join.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_join.pyx.c.o\n[148/155] Linking target pandas/_libs/join.cpython-311-x86_64-linux-gnu.so\n[149/155] Compiling C object pandas/_libs/algos.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_algos.pyx.c.o\n[150/155] Linking target pandas/_libs/algos.cpython-311-x86_64-linux-gnu.so\n[151/155] Compiling C object pandas/_libs/hashtable.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_hashtable.pyx.c.o\n[152/155] Linking target pandas/_libs/hashtable.cpython-311-x86_64-linux-gnu.so\n[153/155] Compiling C object pandas/_libs/groupby.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_groupby.pyx.c.o\n[154/155] Linking target pandas/_libs/groupby.cpython-311-x86_64-linux-gnu.so\n__SG_BINDING__{\"agent\": [\"pandas.core.frame\", \"DataFrame.merge\", \"plain\", \"NoneType\"], \"witness\": [\"pandas.core.reshape.merge\", \"_MergeOperation._validate_how\", \"plain\", \"NoneType\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 48.87, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

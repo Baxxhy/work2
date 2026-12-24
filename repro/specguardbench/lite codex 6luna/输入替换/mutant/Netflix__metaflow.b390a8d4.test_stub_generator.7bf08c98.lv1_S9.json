@@ -1,0 +1,77 @@
+{
+  "key": "Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1_S9",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "c1c90ef99abad93603a67b5979a26efb9e300ae1ceaccab60eaa3a8044d894ae",
+  "factory_sha256": "2ffda891e8e9b069529ea1c3ace447baa3af930fcfbd754c8ab3777dbfc444d4",
+  "observer_sha256": "a7623ed002bd960f45eb6ec6fc52cf08426d520d8f511427ddda253b7aabda40",
+  "gold": {
+    "image": "sha256:6d757ede6f89fc321146e46ed260ce35e25920f995c240b4fdc347e67bbae6e4",
+    "binding": {
+      "agent": [
+        "metaflow.cmd.develop.stub_generator",
+        "StubGenerator._reset",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "metaflow.cmd.develop.stub_generator",
+        "StubGenerator._reset",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 1.09,
+      "error": "assertion_failed: "
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"metaflow.cmd.develop.stub_generator\", \"StubGenerator._reset\", \"plain\", \"NoneType\"], \"witness\": [\"metaflow.cmd.develop.stub_generator\", \"StubGenerator._reset\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 1.09, \"error\": \"assertion_failed: \"}\n"
+  },
+  "mutant": {
+    "image": "sha256:6d757ede6f89fc321146e46ed260ce35e25920f995c240b4fdc347e67bbae6e4",
+    "binding": {
+      "agent": [
+        "metaflow.cmd.develop.stub_generator",
+        "StubGenerator._reset",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "metaflow.cmd.develop.stub_generator",
+        "StubGenerator._reset",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.62,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"metaflow.cmd.develop.stub_generator\", \"StubGenerator._reset\", \"plain\", \"NoneType\"], \"witness\": [\"metaflow.cmd.develop.stub_generator\", \"StubGenerator._reset\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.62, \"error\": null}\n"
+  },
+  "outcome": "gold_rejected"
+}

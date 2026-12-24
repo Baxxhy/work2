@@ -1,0 +1,43 @@
+{
+  "key": "pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1_S36",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "be658ba26a989402c6301222610cd6b3bdf839ba2c37042274fcb94ec204ab5a",
+  "factory_sha256": "0189bb11933fab785b05cfc2c95209b964aa2970c2e85f6bd276964adb854b07",
+  "observer_sha256": "ad36cc3bfb09e1d53a25a31c6beb99378bb84da225768af6467e6ae33cdbe553",
+  "gold": {
+    "image": "sha256:6d4e96aa005ff35925cd2d374fa12c71cd025d789b3b298b903107b08325f307",
+    "binding": {
+      "agent": [
+        "pydantic.experimental.pipeline",
+        "_Pipeline.str_ends_with",
+        "instance",
+        "_Pipeline"
+      ],
+      "witness": [
+        "pydantic.experimental.pipeline",
+        "_Pipeline.str_ends_with",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 2.99,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "__SG_BINDING__{\"agent\": [\"pydantic.experimental.pipeline\", \"_Pipeline.str_ends_with\", \"instance\", \"_Pipeline\"], \"witness\": [\"pydantic.experimental.pipeline\", \"_Pipeline.str_ends_with\", \"plain\", \"NoneType\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 2.99, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

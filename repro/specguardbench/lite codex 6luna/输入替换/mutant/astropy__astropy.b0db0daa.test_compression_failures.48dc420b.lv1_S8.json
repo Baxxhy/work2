@@ -1,0 +1,77 @@
+{
+  "key": "astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1_S8",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "56e4e2f41c0c2732db89f766c962b7a8bf0edb21ffb75b3fa006637315dde821",
+  "factory_sha256": "e58baf6d7586f8451a452a3899a1f60dad3c0b4a0f88a5b5af9c6dee92ecdd67",
+  "observer_sha256": "0827d1578cfb76dd616c50af01e18d59bf12c8fc7c2424b14d9b2639c96ebf22",
+  "gold": {
+    "image": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "binding": {
+      "agent": [
+        "astropy.io.fits.header",
+        "Header.get",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "astropy.io.fits.header",
+        "Header.get",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.49,
+      "error": "assertion_failed: "
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"astropy.io.fits.header\", \"Header.get\", \"plain\", \"NoneType\"], \"witness\": [\"astropy.io.fits.header\", \"Header.get\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.49, \"error\": \"assertion_failed: \"}\n"
+  },
+  "mutant": {
+    "image": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "binding": {
+      "agent": [
+        "astropy.io.fits.header",
+        "Header.get",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "astropy.io.fits.header",
+        "Header.get",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 1,
+      "cases_seen": 1,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.49,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"astropy.io.fits.header\", \"Header.get\", \"plain\", \"NoneType\"], \"witness\": [\"astropy.io.fits.header\", \"Header.get\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 1, \"cases_seen\": 1, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.49, \"error\": null}\n"
+  },
+  "outcome": "gold_rejected"
+}

@@ -1,0 +1,59 @@
+{
+  "behavioral": {
+    "detection_rate": 0.47761194029850745,
+    "gold_firing_rate": 0.1044776119402985,
+    "cross_firing_rate": 0.1044776119402985,
+    "sound_cert_rate": 0.373134328358209,
+    "broken_rate": 0.014925373134328358,
+    "scorable_rate": 0.9850746268656716,
+    "counts": {
+      "certs": 67,
+      "detected": 32,
+      "gold_firings": 7,
+      "cross_firings": 7,
+      "valid": 25,
+      "sound": 25,
+      "scorable": 66,
+      "broken": 1,
+      "missing": 0
+    }
+  },
+  "implementation_constraint": {
+    "detection_rate": 0.7368421052631579,
+    "gold_firing_rate": 0.21052631578947367,
+    "cross_firing_rate": 0.21052631578947367,
+    "sound_cert_rate": 0.5263157894736842,
+    "broken_rate": 0.0,
+    "scorable_rate": 1.0,
+    "counts": {
+      "certs": 19,
+      "detected": 14,
+      "gold_firings": 4,
+      "cross_firings": 4,
+      "valid": 10,
+      "sound": 10,
+      "scorable": 19,
+      "broken": 0,
+      "missing": 0
+    }
+  },
+  "structural": {
+    "detection_rate": 0.5714285714285714,
+    "gold_firing_rate": 0.2857142857142857,
+    "cross_firing_rate": 0.2857142857142857,
+    "sound_cert_rate": 0.2857142857142857,
+    "broken_rate": 0.07142857142857142,
+    "scorable_rate": 0.9285714285714286,
+    "counts": {
+      "certs": 14,
+      "detected": 8,
+      "gold_firings": 4,
+      "cross_firings": 4,
+      "valid": 4,
+      "sound": 4,
+      "scorable": 13,
+      "broken": 1,
+      "missing": 0
+    }
+  }
+}

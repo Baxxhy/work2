@@ -1,0 +1,77 @@
+{
+  "key": "pydantic__pydantic.e1dcaf9e.test_titles.e806bda8.lv1_S4",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "eb6eb6ce188ac56c307a37d422ab09de34383d971fa73a86343fbcd47f6f1273",
+  "factory_sha256": "dc7256942e4cc733bb1eb285aaab820a43a0a56c5880e2d90c105917fc2cedd1",
+  "observer_sha256": "f948cff82422cf17e289e2be03a7d4b47f3ff6fa797a6136fa4ce31489b2d0eb",
+  "gold": {
+    "image": "sha256:6d4e96aa005ff35925cd2d374fa12c71cd025d789b3b298b903107b08325f307",
+    "binding": {
+      "agent": [
+        "pydantic._internal._dataclasses",
+        "as_dataclass_field",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "pydantic._internal._dataclasses",
+        "as_dataclass_field",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.4,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"pydantic._internal._dataclasses\", \"as_dataclass_field\", \"plain\", \"NoneType\"], \"witness\": [\"pydantic._internal._dataclasses\", \"as_dataclass_field\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.4, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:6d4e96aa005ff35925cd2d374fa12c71cd025d789b3b298b903107b08325f307",
+    "binding": {
+      "agent": [
+        "pydantic._internal._dataclasses",
+        "as_dataclass_field",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "pydantic._internal._dataclasses",
+        "as_dataclass_field",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.37,
+      "error": "assertion_failed: "
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"pydantic._internal._dataclasses\", \"as_dataclass_field\", \"plain\", \"NoneType\"], \"witness\": [\"pydantic._internal._dataclasses\", \"as_dataclass_field\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.37, \"error\": \"assertion_failed: \"}\n"
+  },
+  "outcome": "rescued_assertion"
+}

@@ -1,0 +1,81 @@
+venue_family	title	program	link
+ASE	Documentation vs. Code Patterns: What Drives LLM-Based Exception Oracle Generation?	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Escaping the Self-Repair Trap: Improving Test Oracle Generation via Dual-Context Awareness	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	RustGTC: Constraint-Guided Test Generation for Rust APIs via Comment Analysis and Code Context	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	LaMAR: Latent Multi-agent Collaboration via KV-Cache Communication for Automated Program Repair	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	When Ambiguity Meets Atypicality: Dual-Perspective Test Input Prioritization for DNNs	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	TDiFf: Detecting Bugs in DataFrame Systems via Transferred DBMS Test Cases	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	PropGen: Automated Property Generation for Property-Based Testing of Mobile Apps	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	From Guessing to Seeing: Enhancing LLM-Based Program Repair via Trace-Guided Multi-strategy Debate	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	PSearch: Search-Based Patch Generation in the Era of LLM-Based Automated Program Repair	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	When Knowledge Changes: Metamorphic Testing of RAG Systems with Mutations	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Synthesizing File-Level Data for Unit Test Generation with Chain-of-Thoughts via Self-Debugging	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Feature-Focused Test Generation	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Property-Based Testing of Wafer Handling Robots via Model-Based Planning and Fuzzing	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	SpecTrum: Specification-Guided Differential Fuzzing for Ethereum Consensus Clients	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Specification-Guided Synthesis of Deadlock-Free Communication Protocol Refinements with Large Language Models	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	From Runnable Code to Shippable Applications: Test-Driven Development for Full-Stack Web Application Generation	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Refine2Diff: Detecting Protocol Specification–Implementation Inconsistencies via Specification-Driven Code Refinement	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	CiL-Agent: Compiler-in-the-Loop LLM Agent for Memory-Safe C Program Repair	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	CTForge: Automatically Generating Test Suites for Software Configuration	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	Mobile Bug Reproduction via Global State Reprioritization and LLM-Guided Trajectory Exploration	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	FAiLGen: Calibrating LLM for Failing Test Generation with Monte Carlo Tree Search	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ASE	How Do LLMs Read Bug Reports? An Empirical Study of Attention in LLMs for Automated Program Repair	https://conf.researchr.org/track/ase-2026/ase-2026-research-track	
+ISSTA	ConFL: Explainable Concurrent Fault Localization via Hierarchy-Guided LLM Reasoning	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Automated Program Repair for UI-centric Android Bugs: How Far are We?	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	IssueExec: A Test-Driven Approach for Localizing Software Engineering Issues	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Understanding Automated Program Repair Agents Through the Lens of Traceability: An Empirical Study	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Compiling Large Multi-Modal Requirement Documents into Runnable Software Systems: From an Agentic Test-Driven Perspective	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Generating Project-Specific Test Cases with Requirement Validation Intention	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Project-Scale Statement-Level Fault Localization via Multi-View Semantic Learning and Pairwise Reranking	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	PropCov: Effective Coverage Reporting for Property-Based Testing	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	CAST: A Compiler-Based Framework for Systematically Testing LLM Compositional Safety	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Provably Lossless Acceleration of DNN Mutation Testing via Memoization	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Names Are All You Need: Effective and Safe Regression Test Selection for Python	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	STARS: Static Analysis-guided Assertion Synthesis Using Large Language Models	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Test vs Mutant: Adversarial LLM Agents for Robust Unit Test Generation	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Evaluating and Mitigating the Misguidance Effect of Buggy Code in LLM-Generated Unit Tests	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Branch-Level Fault Localization in ADS Planning via Temporal Coverage Analysis	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Fixed-Point Guided ADS Scenario Generation via Multi-Modal LLM Reasoning and Software Testing	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Enhancing LLM-based Bug Reproduction via Code Entity Retrieval and Test Case Repair	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	CausalRepair: Bridging the Causality Gap in Large Language Model-based Automated Program Repair via Dual-Slicing	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Test Case Prioritization for DNNs via Neural Collapse Instability	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Context Matters: Improving the Practical Reliability of LLM-Based Unit Test Generation (Experience Paper)	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	From Greedy Steps to Global Optimization: Learning Sequential Test Suite Generation	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	LogicHunter: Testing LLM Agent Frameworks with an Agentic Oracle	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Paired Code Smells and Test Smells: A Fine-Grained Longitudinal Empirical Study	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Signal Denoising based Kill Matrix Refinement for Mutation-based Fault Localization	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	ConUT: Condition-Aware Test Generation for Complex Java Code	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	MuMuTestUp: Mutation-based Multi-Agent Test Case Update	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	RESTOR: Automated Test Oracle Generation for RESTful APIs via Reinforcement Learning	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Test Case Selection for Deep Neural Networks: A Replication Study on LLMs for Code (Replicability Study)	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	SpectraDL: A Historical Issue-Driven, Test Specification-Assisted Transfer Testing Approach for Deep Learning Frameworks via LLMs	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Towards More Realistic Assertion Generation under Mixed-Assertion Scenario	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	From Natural Language to Executable Properties for Property-based Testing of Mobile Apps (Experience Paper)	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	AutoHIL: LLM-Based ECU Functional Test Generation through Domain Knowledge Augmentation	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	CARE: Cascading Impact-Aware Compliance Test Suite Evolution under Regulatory Changes	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	On the Evaluation of Large Language Models in Unit Test Evolution (Experience Paper)	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	Learning from the Test: Self-Referential Differential Testing for Deep RL Agents	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	A Temporal Reasoning Benchmarking Framework for LRMs via Difficulty-controlled and Dynamic Test Generation	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	HELO-APR: Enhancing Low-Resource Program Repair through Cross-Lingual Knowledge Transfer	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	TracePilot: Self-verifiable Framework for Decentralized Applications Fault Localization across Transactions	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+ISSTA	To Run or Not to Run: Analyzing the Cost-Effectiveness of Code Execution in LLM-Based Program Repair	https://conf.researchr.org/track/issta-2026/issta-2026-research-papers	
+NeurIPS	Standardization of Post-Publication Code Verification is Possible with the Support of the Community	https://neurips.cc/virtual/2026/poster/140047	https://openreview.net/forum?id=a524oxDsQo
+NeurIPS	PBT-Bench: Benchmarking AI Agents on Property-Based Testing	https://neurips.cc/virtual/2026/poster/138920	https://openreview.net/forum?id=wota1ZN4By
+NeurIPS	The Block Catastrophe of Marginal Calibration in Certified Requirements Traceability	https://neurips.cc/virtual/2026/poster/148450	https://openreview.net/forum?id=xjocfB8Qxp
+NeurIPS	A Theoretical Analysis of Test-Driven Code Generation	https://neurips.cc/virtual/2026/poster/149483	https://openreview.net/forum?id=pnb7TQTzC2
+NeurIPS	Grasp-Then-Plan with Failure Attribution: A Closed Two-Stage Framework for Precise and Generalizable Robotic Manipulation	https://neurips.cc/virtual/2026/poster/155467	https://openreview.net/forum?id=5Ny6yPiYA2
+NeurIPS	VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems	https://neurips.cc/virtual/2026/poster/149921	https://openreview.net/forum?id=mCxhih62ys
+NeurIPS	NeuroSynTheos: Learning to Accelerate Counterexample-Guided Reactive Synthesis Modulo Theories	https://neurips.cc/virtual/2026/poster/150943	https://openreview.net/forum?id=e9NgLNzzGp
+NeurIPS	Beyond LLM-Based Reasoning: Lightweight GNNs for Agent Failure Attribution	https://neurips.cc/virtual/2026/poster/149719	https://openreview.net/forum?id=nw9eqYKGy0
+NeurIPS	DPIAgent: Divide, Protocol, Isolate for Agentic Reproduction Test Generation	https://neurips.cc/virtual/2026/poster/150275	https://openreview.net/forum?id=jN9jXO1jQ1
+NeurIPS	Adaptive Test Case Discovery for LLM-Assisted Decision Making in High-Stakes Domains	https://neurips.cc/virtual/2026/poster/148727	https://openreview.net/forum?id=vWITPJYgBo
+ICML	How Powerful are LLMs in Generating Formal Program Specifications?	https://icml.cc/virtual/2026/poster/66406	https://openreview.net/forum?id=41zGzIEpQd
+ICML	SPADA: A Verifiable Test-Driven Agent for Controllable Parametric CAD Assembly Generation	https://icml.cc/virtual/2026/poster/62308	https://openreview.net/forum?id=hnV1ku7cd0
+ICML	Position: Stop Reactively Patching Your Model Every Time and Start Proactive Test-Driven AI Development	https://icml.cc/virtual/2026/poster/67202	https://openreview.net/forum?id=EyWRrOasMu
+ICML	Rule2DRC: Benchmarking LLM Agents for DRC Script Synthesis with Execution-Guided Test Generation	https://icml.cc/virtual/2026/poster/63031	https://openreview.net/forum?id=alXhEw7Ogt
+ICML	Breaking the Self-Confirming Loop: Diagnosing and Mitigating Systemic Reward Bias in Self-Rewarding RL	https://icml.cc/virtual/2026/poster/61643	https://openreview.net/forum?id=oAagVd30Fn
+ICML	BOOSTAPR: Boosting Automated Program Repair via Execution-Grounded Reinforcement Learning with Dual Reward Models	https://icml.cc/virtual/2026/poster/64866	https://openreview.net/forum?id=J2TKCPUI3E
+ICML	SWE-IF: Aligning Code Evaluation with Human Preference	https://icml.cc/virtual/2026/poster/60656	https://openreview.net/forum?id=xyP0iKZDKo
+ICML	TestExplora: Benchmarking LLMs for Proactive Bug Discovery via Repository-Level Test Generation	https://icml.cc/virtual/2026/poster/61449	https://openreview.net/forum?id=pxw9YfTYtC
+ICML	From Historical Patches to Repair Plans: Outcome-Conditioned Reasoning for Repository-Level Program Repair	https://icml.cc/virtual/2026/poster/64524	https://openreview.net/forum?id=MjGhDpCtF9

@@ -1,0 +1,77 @@
+{
+  "key": "pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1_S65",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "f64391b4954e1aac3ded7088cc2cf30692fa2b0811736124dab3afe504e7212d",
+  "factory_sha256": "ee462b9dd3c9345fb4f63d8add7793e539f689ead577fba6c89963bf980e347e",
+  "observer_sha256": "419504d5310d476fdf873364c00534663489db217d7736ec5cc68b67940982f8",
+  "gold": {
+    "image": "sha256:f205cd379edfada5909f8bf7a1a9ce256efdd4d1132de0ef8802ef58c19f955a",
+    "binding": {
+      "agent": [
+        "hatch.cli.fmt.core",
+        "StaticAnalysisEnvironment.__init__",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "hatch.cli.fmt.core",
+        "StaticAnalysisEnvironment.__init__",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 2,
+      "cases_seen": 2,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.23,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"hatch.cli.fmt.core\", \"StaticAnalysisEnvironment.__init__\", \"plain\", \"NoneType\"], \"witness\": [\"hatch.cli.fmt.core\", \"StaticAnalysisEnvironment.__init__\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 2, \"cases_seen\": 2, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.23, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:f205cd379edfada5909f8bf7a1a9ce256efdd4d1132de0ef8802ef58c19f955a",
+    "binding": {
+      "agent": [
+        "hatch.cli.fmt.core",
+        "StaticAnalysisEnvironment.__init__",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "hatch.cli.fmt.core",
+        "StaticAnalysisEnvironment.__init__",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 1,
+      "cases_seen": 2,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.23,
+      "error": "assertion_failed: constructor must initialize successfully for the supplied environment"
+    },
+    "exit_code": 1,
+    "log": "__SG_BINDING__{\"agent\": [\"hatch.cli.fmt.core\", \"StaticAnalysisEnvironment.__init__\", \"plain\", \"NoneType\"], \"witness\": [\"hatch.cli.fmt.core\", \"StaticAnalysisEnvironment.__init__\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 1, \"cases_seen\": 2, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.23, \"error\": \"assertion_failed: constructor must initialize successfully for the supplied environment\"}\n"
+  },
+  "outcome": "rescued_assertion"
+}

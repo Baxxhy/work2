@@ -1,0 +1,77 @@
+{
+  "key": "pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1_S26",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "51b6955ea25b4f2c79389ef3730470e935f2a384d4d1ab101a07f2dc049b01c2",
+  "factory_sha256": "3a582501a27a22265583fb994cf18dc8bf831beaf7ae7df182656f6d667ebc7a",
+  "observer_sha256": "94a5993f08b6837b1208f6c37d62333ceb551f8e415f3ff76b51ffeb24daebb4",
+  "gold": {
+    "image": "sha256:6f6d3d0b0d4e14808f16063410116070010b0c455761f6aa6dce53c890748fb5",
+    "binding": {
+      "agent": [
+        "pandas.core.internals.concat",
+        "concatenate_managers",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "pandas.core.internals.concat",
+        "concatenate_managers",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 53.89,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": ".c.o\n[130/155] Linking target pandas/_libs/parsers.cpython-311-x86_64-linux-gnu.so\n[131/155] Compiling C object pandas/_libs/tslibs/timestamps.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_timestamps.pyx.c.o\n[132/155] Linking target pandas/_libs/tslibs/timestamps.cpython-311-x86_64-linux-gnu.so\n[133/155] Compiling C object pandas/_libs/tslibs/timedeltas.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_timedeltas.pyx.c.o\n[134/155] Linking target pandas/_libs/tslibs/timedeltas.cpython-311-x86_64-linux-gnu.so\n[135/155] Compiling C++ object pandas/_libs/window/aggregations.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_window_aggregations.pyx.cpp.o\n[136/155] Linking target pandas/_libs/window/aggregations.cpython-311-x86_64-linux-gnu.so\n[137/155] Compiling C object pandas/_libs/lib.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_lib.pyx.c.o\n[138/155] Linking target pandas/_libs/lib.cpython-311-x86_64-linux-gnu.so\n[139/155] Compiling C object pandas/_libs/index.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_index.pyx.c.o\n[140/155] Linking target pandas/_libs/index.cpython-311-x86_64-linux-gnu.so\n[141/155] Compiling C object pandas/_libs/sparse.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_sparse.pyx.c.o\n[142/155] Linking target pandas/_libs/sparse.cpython-311-x86_64-linux-gnu.so\n[143/155] Compiling C object pandas/_libs/interval.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_interval.pyx.c.o\n[144/155] Linking target pandas/_libs/interval.cpython-311-x86_64-linux-gnu.so\n[145/155] Compiling C object pandas/_libs/tslibs/offsets.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_offsets.pyx.c.o\n[146/155] Linking target pandas/_libs/tslibs/offsets.cpython-311-x86_64-linux-gnu.so\n[147/155] Compiling C object pandas/_libs/join.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_join.pyx.c.o\n[148/155] Linking target pandas/_libs/join.cpython-311-x86_64-linux-gnu.so\n[149/155] Compiling C object pandas/_libs/algos.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_algos.pyx.c.o\n[150/155] Linking target pandas/_libs/algos.cpython-311-x86_64-linux-gnu.so\n[151/155] Compiling C object pandas/_libs/groupby.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_groupby.pyx.c.o\n[152/155] Linking target pandas/_libs/groupby.cpython-311-x86_64-linux-gnu.so\n[153/155] Compiling C object pandas/_libs/hashtable.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_hashtable.pyx.c.o\n[154/155] Linking target pandas/_libs/hashtable.cpython-311-x86_64-linux-gnu.so\n__SG_BINDING__{\"agent\": [\"pandas.core.internals.concat\", \"concatenate_managers\", \"plain\", \"NoneType\"], \"witness\": [\"pandas.core.internals.concat\", \"concatenate_managers\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 53.89, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:6f6d3d0b0d4e14808f16063410116070010b0c455761f6aa6dce53c890748fb5",
+    "binding": {
+      "agent": [
+        "pandas.core.internals.concat",
+        "concatenate_managers",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "pandas.core.internals.concat",
+        "concatenate_managers",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 1,
+      "cases_failed": 1,
+      "first_failure_index": 0,
+      "cases_truncated_by_budget": false,
+      "exit_code": 1,
+      "kind": "assertion",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 74.88,
+      "error": "assertion_failed: "
+    },
+    "exit_code": 1,
+    "log": ".pyx.c.o\n[130/155] Linking target pandas/_libs/tslibs/timestamps.cpython-311-x86_64-linux-gnu.so\n[131/155] Compiling C object pandas/_libs/parsers.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_parsers.pyx.c.o\n[132/155] Linking target pandas/_libs/parsers.cpython-311-x86_64-linux-gnu.so\n[133/155] Compiling C++ object pandas/_libs/window/aggregations.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_window_aggregations.pyx.cpp.o\n[134/155] Linking target pandas/_libs/window/aggregations.cpython-311-x86_64-linux-gnu.so\n[135/155] Compiling C object pandas/_libs/tslibs/timedeltas.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_timedeltas.pyx.c.o\n[136/155] Linking target pandas/_libs/tslibs/timedeltas.cpython-311-x86_64-linux-gnu.so\n[137/155] Compiling C object pandas/_libs/index.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_index.pyx.c.o\n[138/155] Linking target pandas/_libs/index.cpython-311-x86_64-linux-gnu.so\n[139/155] Compiling C object pandas/_libs/lib.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_lib.pyx.c.o\n[140/155] Linking target pandas/_libs/lib.cpython-311-x86_64-linux-gnu.so\n[141/155] Compiling C object pandas/_libs/sparse.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_sparse.pyx.c.o\n[142/155] Linking target pandas/_libs/sparse.cpython-311-x86_64-linux-gnu.so\n[143/155] Compiling C object pandas/_libs/interval.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_interval.pyx.c.o\n[144/155] Linking target pandas/_libs/interval.cpython-311-x86_64-linux-gnu.so\n[145/155] Compiling C object pandas/_libs/tslibs/offsets.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_tslibs_offsets.pyx.c.o\n[146/155] Linking target pandas/_libs/tslibs/offsets.cpython-311-x86_64-linux-gnu.so\n[147/155] Compiling C object pandas/_libs/join.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_join.pyx.c.o\n[148/155] Linking target pandas/_libs/join.cpython-311-x86_64-linux-gnu.so\n[149/155] Compiling C object pandas/_libs/algos.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_algos.pyx.c.o\n[150/155] Linking target pandas/_libs/algos.cpython-311-x86_64-linux-gnu.so\n[151/155] Compiling C object pandas/_libs/hashtable.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_hashtable.pyx.c.o\n[152/155] Linking target pandas/_libs/hashtable.cpython-311-x86_64-linux-gnu.so\n[153/155] Compiling C object pandas/_libs/groupby.cpython-311-x86_64-linux-gnu.so.p/meson-generated_pandas__libs_groupby.pyx.c.o\n[154/155] Linking target pandas/_libs/groupby.cpython-311-x86_64-linux-gnu.so\n__SG_BINDING__{\"agent\": [\"pandas.core.internals.concat\", \"concatenate_managers\", \"plain\", \"NoneType\"], \"witness\": [\"pandas.core.internals.concat\", \"concatenate_managers\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 1, \"cases_failed\": 1, \"first_failure_index\": 0, \"cases_truncated_by_budget\": false, \"exit_code\": 1, \"kind\": \"assertion\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 74.88, \"error\": \"assertion_failed: \"}\n"
+  },
+  "outcome": "rescued_assertion"
+}

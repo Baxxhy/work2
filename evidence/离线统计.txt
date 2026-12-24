@@ -1,0 +1,10 @@
+SG 隐藏目标，任务及项目 291 13 {'Sound': 102, '正确版触发': 57, '漏检': 127, '仅跨规格失分': 5}
+正确版通过 234 漏检 127 涉及项目 12
+其中变异行全命中 111 漏检 41 涉及项目 10
+TE 配对、有翻转、翻转但 Head 不干净 507 166 132 后者涉及项目 74
+SpecTraceNext V2 20 可评 16 {'均放行': 9, '均拒绝': 4, '正向区分': 2, '反向区分': 1}
+可见版 passed 11 忠实 1
+可见版 assertion 5 忠实 1
+SG 20 {'k': 32, 'original_Y': 4, 'only_unknown': 14, 'same_k_Y': 10, 'extra_Y': 10, 'extra_YN': 10, 'differences': 23, 'unknown_to_N': 17} 额外行数分布 {1: 10, 0: 10} ?→N 涉及题数 9
+TE 20 {'k': 36, 'original_Y': 7, 'only_unknown': 11, 'same_k_Y': 10, 'extra_Y': 10, 'extra_YN': 11, 'differences': 37, 'unknown_to_N': 29} 额外行数分布 {0: 10, 1: 10} ?→N 涉及题数 12
+全部 40 {'k': 68, 'original_Y': 11, 'only_unknown': 25, 'same_k_Y': 20, 'extra_Y': 20, 'extra_YN': 21, 'differences': 60, 'unknown_to_N': 46} 额外行数分布 {1: 20, 0: 20} ?→N 涉及题数 21

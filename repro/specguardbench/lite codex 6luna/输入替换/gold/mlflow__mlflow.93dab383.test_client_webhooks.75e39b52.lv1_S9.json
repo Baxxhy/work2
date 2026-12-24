@@ -1,0 +1,43 @@
+{
+  "key": "mlflow__mlflow.93dab383.test_client_webhooks.75e39b52.lv1_S9",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "da488345d175baa0f9f5a1c9ef8ec815c011ebda403d90305ad9819bebfc5cd7",
+  "factory_sha256": "6a3453546a6e15569dd5c5aad7581d1cd38a1b17847eb78662127cc74c3618f5",
+  "observer_sha256": "09ad36e7138499d8fc61dd579c06db6daea09a4b6ce1055a2044094c5a64d2e5",
+  "gold": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.store.model_registry.sqlalchemy_store",
+        "SqlAlchemyStore.update_webhook",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.tracking.client",
+        "MlflowClient.update_webhook",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 19.2,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.store.model_registry.sqlalchemy_store\", \"SqlAlchemyStore.update_webhook\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.tracking.client\", \"MlflowClient.update_webhook\", \"plain\", \"NoneType\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 19.2, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

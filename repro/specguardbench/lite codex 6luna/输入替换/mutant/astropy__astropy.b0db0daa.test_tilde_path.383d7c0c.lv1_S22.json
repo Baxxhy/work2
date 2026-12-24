@@ -1,0 +1,43 @@
+{
+  "key": "astropy__astropy.b0db0daa.test_tilde_path.383d7c0c.lv1_S22",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "3084a82b0e937871b699d69476c31e9f48926ee89649e3fcba9d52454cad11d8",
+  "factory_sha256": "97a64d6d303529a5c87c8cc155155555046085ad21a876676bf628f22392fb22",
+  "observer_sha256": "f4f05155bcd22062749d2cbb07454a1146285e96ba92d48aeb917fdf58c38056",
+  "gold": {
+    "image": "sha256:2d6d33ba199f48ef4086c319515c4f5a627232b6268ad9fbbde44f48e79c29dd",
+    "binding": {
+      "agent": [
+        "astropy.io.fits.header",
+        "Header.__getitem__",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "astropy.io.fits.header",
+        "Header.count",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": false
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 0,
+      "cases_seen": 0,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 3,
+      "kind": "collection_error",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.42,
+      "error": "certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING"
+    },
+    "exit_code": 3,
+    "log": "__SG_BINDING__{\"agent\": [\"astropy.io.fits.header\", \"Header.__getitem__\", \"plain\", \"NoneType\"], \"witness\": [\"astropy.io.fits.header\", \"Header.count\", \"plain\", \"NoneType\"], \"compatible\": false}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 0, \"cases_seen\": 0, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 3, \"kind\": \"collection_error\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.42, \"error\": \"certificate_load_failed: ValueError: SG_INCOMPATIBLE_CALLABLE_OR_BINDING\"}\n"
+  },
+  "outcome": "incompatible"
+}

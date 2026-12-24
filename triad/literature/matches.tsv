@@ -1,0 +1,123 @@
+venue_family	stream	title	record	ee
+DAC	DAC	SafeGen: LLM-Driven Assertion Generation and Fault Criticality Evaluation for Functional Safety.	https://dblp.org/rec/conf/dac/TanCPC26	https://doi.org/10.1145/3770743.3804246
+DAC	DAC	SVACoder: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis.	https://dblp.org/rec/conf/dac/WuCJHZZDGH26	https://doi.org/10.1145/3770743.3804326
+DAC	DAC	Finding Behavior Bugs in IoT Messaging Protocols with Automated Oracle Generation and Monitoring.	https://dblp.org/rec/conf/dac/DuLCMJ26	https://doi.org/10.1145/3770743.3803921
+DAC	DAC	Debug Like a Human: Scaling LLM-based Fault Localization to Processor Design via Block-Level Instruction-Oriented Slicing.	https://dblp.org/rec/conf/dac/LiuMYHQZLXW26	https://doi.org/10.1145/3770743.3804145
+AAAI	AAAI	Specification-Guided Reinforcement Learning.	https://dblp.org/rec/conf/aaai/Ambadkar26	https://doi.org/10.1609/aaai.v40i48.42142
+AAAI	AAAI	Scope Delineation Before Localization: A Two-Stage Framework for Enhancing Failure Attribution in Multi-Agent Systems.	https://dblp.org/rec/conf/aaai/SunLDLZS26	https://doi.org/10.1609/aaai.v40i39.40594
+AAAI	AAAI	Test-driven Reinforcement Learning in Continuous Control.	https://dblp.org/rec/conf/aaai/YuWK26	https://doi.org/10.1609/aaai.v40i33.40024
+AAAI	AAAI	Learner-Tailored Program Repair: A Solution Generator with Iterative Edit-Driven Retrieval Enhancement.	https://dblp.org/rec/conf/aaai/DaiZWTWYGC26	https://doi.org/10.1609/aaai.v40i36.40300
+AAAI	AAAI	Themis: Automated Constraint-Aware Test Synthesis Framework for Code Reinforcement Learning.	https://dblp.org/rec/conf/aaai/YeLJZYH26	https://doi.org/10.1609/aaai.v40i40.40741
+AAAI	AAAI	Socrates or Smartypants: Testing Logic Reasoning Capabilities of Large Language Models with Logic Programming-Based Test Oracles.	https://dblp.org/rec/conf/aaai/XuDLZGL26	https://doi.org/10.1609/aaai.v40i23.39021
+AAAI	AAAI	Dynamic-Static Synergistic Selection Method for Candidate Code Solutions with Generated Test Cases.	https://dblp.org/rec/conf/aaai/LiuXMSLL26	https://doi.org/10.1609/aaai.v40i38.40481
+INFOCOM	INFOCOM	CRONUS: Counterexample-Guided Constraint Learning for Network Update Synthesis.	https://dblp.org/rec/conf/infocom/XuZDFXWWLP26	https://doi.org/10.1109/INFOCOM59046.2026.11571428
+NSDI	NSDI	Themis: Detecting Distributed Concurrency Bugs through RPC-Driven Race-Directed Test Generation and Fuzzing.	https://dblp.org/rec/conf/nsdi/CaoHDJ26	https://www.usenix.org/conference/nsdi26/presentation/cao
+S&P	SP	Cottontail: Large Language Model-Driven Concolic Execution for Highly Structured Test Input Generation.	https://dblp.org/rec/conf/sp/TuLLCJB26	https://doi.org/10.1109/SP63933.2026.00110
+S&P	SP	Web Application Vulnerability Repair Via Context-Aware Fault Localization and Directed Differential Fuzzing.	https://dblp.org/rec/conf/sp/WangM26	https://doi.org/10.1109/SP63933.2026.00237
+ACL	ACL (Findings)	Beyond Memorization: Testing LLM Reasoning on Unseen Theory of Computation Tasks.	https://dblp.org/rec/conf/acl/ShelatRRG26	https://doi.org/10.18653/v1/2026.findings-acl.1495
+ACL	ACL (6)	Reason-Code: Reliable Code Generation via Test-Driven Monte Carlo Tree Search.	https://dblp.org/rec/conf/acl/LiP26a	https://doi.org/10.18653/v1/2026.acl-industry.30
+ACL	ACL (Findings)	Program Structure-aware Language Models: Targeted Software Testing beyond Textual Semantics.	https://dblp.org/rec/conf/acl/TranNBP26	https://doi.org/10.18653/v1/2026.findings-acl.540
+ACL	ACL (Findings)	SWE-Mutation: Can LLMs Generate Reliable Test Suites in Software Engineering?	https://dblp.org/rec/conf/acl/SunZWDMWZZH26	https://doi.org/10.18653/v1/2026.findings-acl.1976
+ACL	ACL (Findings)	CodeContests-O: Powering LLMs via Feedback-Driven Iterative Test Case Generation.	https://dblp.org/rec/conf/acl/CaiZSZXFZL26	https://doi.org/10.18653/v1/2026.findings-acl.53
+ACL	ACL (1)	SpecMind: Cognitively Inspired, Interactive Multi-Turn Framework for Postcondition Inference.	https://dblp.org/rec/conf/acl/LePVVPPN26	https://doi.org/10.18653/v1/2026.acl-long.1687
+ACL	ACL (Findings)	MultiFileTest: A Multi-File-Level LLM Unit Test Generation Benchmark and Impact of Error Fixing Mechanisms.	https://dblp.org/rec/conf/acl/WangXZDMDYX26	https://doi.org/10.18653/v1/2026.findings-acl.1403
+ACL	ACL (Findings)	CodeRM-NT: Reward Model for Code RL without Unit Tests.	https://dblp.org/rec/conf/acl/XiaZS26	https://doi.org/10.18653/v1/2026.findings-acl.2150
+ACL	ACL (Findings)	AutoSUIT Bench - Automated Security UnIt Test Benchmark for LLM Coding.	https://dblp.org/rec/conf/acl/OsebeYLGWKCGGR26	https://doi.org/10.18653/v1/2026.findings-acl.1735
+ACL	ACL (3)	Formally Specifying the Intended Behavior of the Program: LLM-Driven Neuro-Symbolic Program Specification Synthesis.	https://dblp.org/rec/conf/acl/WenHHSYLXSQT26	https://doi.org/10.18653/v1/2026.acl-demo.66
+ACL	ACL (Findings)	POSTCONDBENCH: Benchmarking Correctness and Completeness in Formal Postcondition Inference.	https://dblp.org/rec/conf/acl/ZhangZ26a	https://doi.org/10.18653/v1/2026.findings-acl.1768
+ACL	ACL (1)	Seeing the Whole Elephant: A Benchmark for Failure Attribution in LLM-based Multi-Agent Systems.	https://dblp.org/rec/conf/acl/ChenWMWLFW26	https://doi.org/10.18653/v1/2026.acl-long.912
+ACL	ACL (3)	ScaleBox: Enabling High-Fidelity and Scalable Code Verification for Large Language Models.	https://dblp.org/rec/conf/acl/ZhengZCWMZJLLHS26	https://doi.org/10.18653/v1/2026.acl-demo.30
+ACL	ACL (1)	Impatient Users Confuse AI Agents: High-fidelity Simulations of Human Traits for Testing Agents.	https://dblp.org/rec/conf/acl/HeKBZR26	https://doi.org/10.18653/v1/2026.acl-long.1743
+ACL	ACL (Findings)	Beyond Superficial Tests: Adversarial Refinement for Reliable Property-Based Testing.	https://dblp.org/rec/conf/acl/LiLZGS26	https://doi.org/10.18653/v1/2026.findings-acl.683
+ACL	ACL (Findings)	Where Did It Go Wrong? Capability-Oriented Failure Attribution for Vision-and-Language Navigation Agents.	https://dblp.org/rec/conf/acl/ChenWWXLWX26	https://doi.org/10.18653/v1/2026.findings-acl.1402
+ACL	ACL (1)	CodeHacker: Automated Test Case Generation for Detecting Vulnerabilities in Competitive Programming Solutions.	https://dblp.org/rec/conf/acl/ShiYHTZ26	https://doi.org/10.18653/v1/2026.acl-long.108
+ACL	ACL (Findings)	CascadeFix: Multi-Location Program Repair via Cascading Planning and Generation.	https://dblp.org/rec/conf/acl/ZhangKYFX26	https://doi.org/10.18653/v1/2026.findings-acl.1962
+ACL	ACL (Findings)	Explainable Quantum Program Repair with Verifiable Proof Traces.	https://dblp.org/rec/conf/acl/LiZLYYY26	https://doi.org/10.18653/v1/2026.findings-acl.1549
+FSE	SIGSOFT FSE Companion	Large Language Models for Software Testing Education: an Experience Report.	https://dblp.org/rec/conf/sigsoft/YangZCYCT26	https://doi.org/10.1145/3803437.3805782
+FSE	SIGSOFT FSE Companion	Requirement-Guided Test-Driven Development for Modular Code Generation with Large Language Model.	https://dblp.org/rec/conf/sigsoft/AbdulAAP26	https://doi.org/10.1145/3803437.3807385
+FSE	SIGSOFT FSE Companion	AutoCodeRover: Agentic Program Repair for SonarQube Issues.	https://dblp.org/rec/conf/sigsoft/MirchevSRZR26	https://doi.org/10.1145/3803437.3805209
+FSE	SIGSOFT FSE Companion	A Qualitative and Quantitative Exploration of LLM-Based Test Generation Repair Loops.	https://dblp.org/rec/conf/sigsoft/Singh26	https://doi.org/10.1145/3803437.3804438
+FSE	SIGSOFT FSE Companion	Software Testing Beyond Closed Worlds: Open-World Games as an Extreme Case.	https://dblp.org/rec/conf/sigsoft/KatoYMI26	https://doi.org/10.1145/3803437.3805587
+FSE	SIGSOFT FSE Companion	PYURIFY: Purifying Python Tests for Precise Fault Localization.	https://dblp.org/rec/conf/sigsoft/SmytzekZ26	https://doi.org/10.1145/3803437.3806433
+FSE	SIGSOFT FSE Companion	LLM-based Specification-Driven Test Oracle Enhancement.	https://dblp.org/rec/conf/sigsoft/FuZWWC26	https://doi.org/10.1145/3803437.3805616
+FSE	SIGSOFT FSE Companion	Argus: A Guided and Traceable Mutation Testing Engine.	https://dblp.org/rec/conf/sigsoft/YangYWZ26	https://doi.org/10.1145/3803437.3806410
+FSE	SIGSOFT FSE Companion	The Stylistic Blind Spot: Uncovering the Hidden Implicit Bias of Coding Style on LLM Code Evaluation.	https://dblp.org/rec/conf/sigsoft/LiuJW26	https://doi.org/10.1145/3803437.3805590
+FSE	SIGSOFT FSE Companion	Reflex: Event-Driven Automated Fault Localization for Large-Scale LLM Training.	https://dblp.org/rec/conf/sigsoft/DingZZWCYNSLLYL26	https://doi.org/10.1145/3803437.3805245
+FSE	SIGSOFT FSE Companion	TestAgent: A Multi-Agent LLM Framework for Repository-Level Unit Test Generation.	https://dblp.org/rec/conf/sigsoft/ShangZZHFC26	https://doi.org/10.1145/3803437.3806428
+FSE	SIGSOFT FSE Companion	Industrial Deployment of an AI Multi-Agent System for Requirements-Driven Code Verification.	https://dblp.org/rec/conf/sigsoft/BakerMMS26	https://doi.org/10.1145/3803437.3805221
+FSE	SIGSOFT FSE Companion	Who Wrote This Patch? Toward Accountable Automated Program Repair.	https://dblp.org/rec/conf/sigsoft/RanZKT26	https://doi.org/10.1145/3803437.3805552
+FSE	SIGSOFT FSE Companion	From Syntactic to Semantic Spectra for Fault Localization.	https://dblp.org/rec/conf/sigsoft/YangZGK26	https://doi.org/10.1145/3803437.3805570
+FSE	SIGSOFT FSE Companion	TwinMem-Agent: Episodic and Semantic Memory for Repository-Level Program Repair.	https://dblp.org/rec/conf/sigsoft/WuLMX26	https://doi.org/10.1145/3803437.3807664
+FSE	SIGSOFT FSE Companion	Kea2: Practical Property-based Testing for Mobile Apps.	https://dblp.org/rec/conf/sigsoft/LiangPMSXS26	https://doi.org/10.1145/3803437.3806416
+FSE	SIGSOFT FSE Companion	Just-in-Time Catching Test Generation at Meta.	https://dblp.org/rec/conf/sigsoft/BeckerCCGGHHHRL26	https://doi.org/10.1145/3803437.3805202
+FSE	SIGSOFT FSE Companion	Can LLMs Make Software Testing Greener? An Empirical Study on JUnit Test Energy Reengineering.	https://dblp.org/rec/conf/sigsoft/LiuZ26	https://doi.org/10.1145/3803437.3805600
+FSE	SIGSOFT FSE Companion	Understanding and Mitigating Hallucinations in Industrial LLM-based Unit Test Generation.	https://dblp.org/rec/conf/sigsoft/TuZXSFZ26	https://doi.org/10.1145/3803437.3805260
+FSE	SIGSOFT FSE Companion	Why Property-Based Testing is Necessary for Data Intensive Scalable Computing.	https://dblp.org/rec/conf/sigsoft/WuLHGK26	https://doi.org/10.1145/3803437.3806090
+FSE	SIGSOFT FSE Companion	Dynamic Cogeneration of Bug Reproduction Test in Agentic Program Repair.	https://dblp.org/rec/conf/sigsoft/ChengTCWSURI26	https://doi.org/10.1145/3803437.3805237
+FSE	SIGSOFT FSE Companion	Generating Test Inputs and Interactions with the Fandango Fuzzer: How to Test Complex Systems Automatically and Exhaustively.	https://dblp.org/rec/conf/sigsoft/AmayaLSZ26	https://doi.org/10.1145/3803437.3804899
+KDD	KDD (2)	SkillTracer: Structural Failure Attribution and Refinement of Agentic Skills in Long-Horizon Web Tasks.	https://dblp.org/rec/conf/kdd/LiDSLTY26	https://doi.org/10.1145/3770855.3817981
+KDD	KDD (2)	StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems.	https://dblp.org/rec/conf/kdd/ZhuWJLH26	https://doi.org/10.1145/3770855.3817991
+KDD	KDD (2)	TamperBench: Systematically Stress-Testing LLM Safety Under Fine-Tuning and Tampering.	https://dblp.org/rec/conf/kdd/HossainTPVKNSCJ26	https://doi.org/10.1145/3770855.3817557
+KDD	KDD (2)	StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation.	https://dblp.org/rec/conf/kdd/JiangWLXWMLWH26	https://doi.org/10.1145/3770855.3818485
+ICDE	ICDE	Boosting Small Language Models for Text-to-SQL with Fine-Grained Execution Feedback and Cost-Efficient Rewards.	https://dblp.org/rec/conf/icde/HoangHWNCYN26	https://doi.org/10.1109/ICDE65706.2026.00183
+ICDE	ICDE	LLMSQLMUTATOR: LLM-Powered Test Case Generation for Database Using Bug Reports.	https://dblp.org/rec/conf/icde/TianLLS26	https://doi.org/10.1109/ICDE65706.2026.00240
+ICLR	ICLR	How Many Code and Test Cases Are Enough? Evaluating Test Cases Generation from a Binary-Matrix Perspective.	https://dblp.org/rec/conf/iclr/LuoHZZXXFC26	https://proceedings.iclr.cc/paper_files/paper/2026/hash/4050d012bcba07685bd177ef3a381054-Abstract-Conference.html
+ICLR	ICLR	Learning to Generate Unit Test via Adversarial Reinforcement Learning.	https://dblp.org/rec/conf/iclr/LeeHL26	https://proceedings.iclr.cc/paper_files/paper/2026/hash/efb02f96766a3b599c76852abf4d42dd-Abstract-Conference.html
+ICLR	ICLR	ImpossibleBench: Measuring LLMs' Propensity of Exploiting Test Cases.	https://dblp.org/rec/conf/iclr/ZhongRC26	https://proceedings.iclr.cc/paper_files/paper/2026/hash/ca688eb14e29701a11bdba6633186328-Abstract-Conference.html
+ICLR	ICLR	ATGen: Adversarial Reinforcement Learning for Test Case Generation.	https://dblp.org/rec/conf/iclr/LiDLLWTYZ26	https://proceedings.iclr.cc/paper_files/paper/2026/hash/eed25c037bc08afcbefab6f7a6b700e0-Abstract-Conference.html
+VLDB	VLDB Workshops	The Table Says Otherwise: Testing LLMs with Counterfactual Relational Data.	https://dblp.org/rec/conf/vldb/WangL26	https://vldb.org/2026/Workshops/VLDB-Workshops-2026/NOVAS/NOVAS26_21.pdf
+FM	FM (2)	SeaCoral: A Collaborative Test Generation Toolset for Industrial Orchestration of Testing Tools.	https://dblp.org/rec/conf/fm/BerthierOKL26	https://doi.org/10.1007/978-3-032-26220-2_34
+FM	FM (1)	Validating Formal Specifications with LLM-Generated Test Cases.	https://dblp.org/rec/conf/fm/CunhaM26	https://doi.org/10.1007/978-3-032-26204-2_15
+OSDI	OSDI	ValScope: Value-Semantics-Aware Metamorphic Testing for Detecting Logical Bugs in DBMSs.	https://dblp.org/rec/conf/osdi/LinCW26	https://www.usenix.org/conference/osdi26/presentation/lin-li
+ICSE	ICSE	Write Your Own Code Checker: An Automated Test-Driven Checker Development Approach with LLMs.	https://dblp.org/rec/conf/icse/LiuXYHYZ26	https://ieeexplore.ieee.org/document/11812359
+ICSE	ICSE	Hallucinating Certificates: Differential Testing of TLS Certificate Validation Using Generative Language Models.	https://dblp.org/rec/conf/icse/ParachaPBLC26	https://ieeexplore.ieee.org/document/11812279
+ICSE	ICSE	LLM Test Generation via Iterative Hybrid Program Analysis.	https://dblp.org/rec/conf/icse/GuNM26	https://ieeexplore.ieee.org/document/11812357
+ICSE	ICSE	DeFT: Maintaining Determinism and Extracting Unit Tests for Autonomous Driving Planning.	https://dblp.org/rec/conf/icse/HuaiCWCG26	https://ieeexplore.ieee.org/document/11812209
+ICSE	ICSE	SAINT: Service-level Integration Test Generation with Program Analysis and LLM-based Agents.	https://dblp.org/rec/conf/icse/PanPHSKOS26	https://ieeexplore.ieee.org/document/11812056
+ICSE	ICSE	Enabling Global, Human-Centered Explanations for LLMs: From Tokens to Interpretable Code and Test Generation.	https://dblp.org/rec/conf/icse/KhatiRPVTP26	https://ieeexplore.ieee.org/document/11812477
+ICSE	ICSE	Heterogeneous Prompting and Execution Feedback for SWE Issue Test Generation and Selection.	https://dblp.org/rec/conf/icse/AhmedGSH26	https://ieeexplore.ieee.org/document/11812384
+ICSE	NIER@ICSE	Abductive Reasoning for Neurosymbolic Fault Localization.	https://dblp.org/rec/conf/icse/LeZK26	https://doi.org/10.1145/3786582.3786836
+ICSE	ICSE	Automating Requirements Formalization: Using LLMs and Low-Complexity Distinguishing Traces for Semantic Validation.	https://dblp.org/rec/conf/icse/MendozaMKT26	https://ieeexplore.ieee.org/document/11812310
+ICSE	ICSE	Optimization-Aware Test Generation for Deep Learning Compilers.	https://dblp.org/rec/conf/icse/ShenWMTHXCC26	https://ieeexplore.ieee.org/document/11812445
+ICSE	ICSE	LSPRAG: LSP-Guided RAG for Language-Agnostic Real-Time Unit Test Generation.	https://dblp.org/rec/conf/icse/GoZZWJ26	https://ieeexplore.ieee.org/document/11812438
+ICSE	ICSE	Repair Ingredients Are All You Need: Improving Large Language Model-Based Program Repair via Repair Ingredients Search.	https://dblp.org/rec/conf/icse/ZhangHZLC26	https://ieeexplore.ieee.org/document/11812043
+ICSE	NIER@ICSE	The Undecidability of Overfitting in Automated Program Repair.	https://dblp.org/rec/conf/icse/Al-Bataineh26	https://doi.org/10.1145/3786582.3786802
+ICSE	ICSE	Synthetic Repo-level Bug Dataset for Training Automated Program Repair Models.	https://dblp.org/rec/conf/icse/PhamPPLNB26	https://ieeexplore.ieee.org/document/11812055
+ICSE	ICSE-SEIS	Demystifying Knowledge Hiding in Software Testing: Insights from Practitioners.	https://dblp.org/rec/conf/icse/Sanchez-GordonC26	https://doi.org/10.1145/3786581.3786937
+ICSE	ICSE	Order Matters! An Empirical Study on Large Language Models' Input Order Bias in Software Fault Localization.	https://dblp.org/rec/conf/icse/RafiKCW26	https://ieeexplore.ieee.org/document/11812247
+ICSE	ICSE	Towards Better Linux Kernel Fault Localization: Leveraging Contrastive Reasoning and Hierarchical Context Analysis.	https://dblp.org/rec/conf/icse/WangYPZCJW26	https://ieeexplore.ieee.org/document/11812218
+ICSE	ICSE	Retrieval-Augmented Test Generation: How Far Are We?	https://dblp.org/rec/conf/icse/ShinHAHW26	https://ieeexplore.ieee.org/document/11812444
+ICSE	ICSE	E-Test: E'er-Improving Test Suites.	https://dblp.org/rec/conf/icse/QiuGMP26	https://ieeexplore.ieee.org/document/11812274
+ICSE	ICSE	Measuring the Influence of Incorrect Code on Test Generation.	https://dblp.org/rec/conf/icse/HuangZHDC26	https://ieeexplore.ieee.org/document/11812287
+ICSE	ICSE	TestWeaver: Execution-aware, Feedback-driven Regression Testing Generation with Large Language Models.	https://dblp.org/rec/conf/icse/LeVVPPPN26	https://ieeexplore.ieee.org/document/11812272
+ICSE	ICSE	Memory-Efficient Large Language Models for Program Repair with Semantic-Guided Patch Generation.	https://dblp.org/rec/conf/icse/LeCongLM26	https://ieeexplore.ieee.org/document/11812100
+ICSE	ICSE	Hybrid Fault-Driven Mutation Testing for Python.	https://dblp.org/rec/conf/icse/AlimadadiG26	https://ieeexplore.ieee.org/document/11812052
+ICSE	ICSE	Issue2Test: Generating Reproducing Test Cases from Issue Reports.	https://dblp.org/rec/conf/icse/NashidBPM26	https://ieeexplore.ieee.org/document/11812267
+ICSE	ICSE	Knowledge Matters: Injecting Project and Testing Knowledge into LLM-based Unit Test Generation.	https://dblp.org/rec/conf/icse/LiLCPLDWZ26	https://ieeexplore.ieee.org/document/11812276
+ICSE	ICSE	Input Reduction Enhanced LLM-based Program Repair.	https://dblp.org/rec/conf/icse/YangRYRTJ26	https://ieeexplore.ieee.org/document/11812134
+ICSE	ICSE	Learning without Forgetting: Towards Continual learning of Fault Localization Models in Industrial Software Systems.	https://dblp.org/rec/conf/icse/LiLLPL26	https://ieeexplore.ieee.org/document/11812138
+FSE	Proc. ACM Softw. Eng.	Empirical Insights of Test Selection Metrics under Multiple Testing Objectives and Distribution Shifts.	https://dblp.org/rec/journals/pacmse/ZhangWKLXM26	https://doi.org/10.1145/3797086
+FSE	Proc. ACM Softw. Eng.	iCoRe: An Iterative Correlation-Aware Retriever for Bug Reproduction Test Generation.	https://dblp.org/rec/journals/pacmse/WangCL26	https://doi.org/10.1145/3808193
+FSE	Proc. ACM Softw. Eng.	Evaluating LLM-Based Regression Test Generation.	https://dblp.org/rec/journals/pacmse/LiuLLB26	https://doi.org/10.1145/3808129
+FSE	Proc. ACM Softw. Eng.	OdoTest: An Automated Testing Approach for Odometry Systems.	https://dblp.org/rec/journals/pacmse/ZhouCTGXXZ26	https://doi.org/10.1145/3808128
+FSE	Proc. ACM Softw. Eng.	ExpeRepair: Dual-Memory Enhanced LLM-Based Repository-Level Program Repair.	https://dblp.org/rec/journals/pacmse/MuWSWLW26	https://doi.org/10.1145/3808181
+FSE	Proc. ACM Softw. Eng.	CASCADE: Detecting Inconsistencies between Code and Documentation with Automatic Test Generation.	https://dblp.org/rec/journals/pacmse/KieckerSRZG26	https://doi.org/10.1145/3808175
+FSE	Proc. ACM Softw. Eng.	WalleTruth: Visual-Oriented Software Testing for Web3 Wallet Browser Extensions.	https://dblp.org/rec/journals/pacmse/HuHW26	https://doi.org/10.1145/3797150
+FSE	Proc. ACM Softw. Eng.	Denoising Fault Localization with Test Line Proximity.	https://dblp.org/rec/journals/pacmse/SmytzekZ26	https://doi.org/10.1145/3808110
+FSE	Proc. ACM Softw. Eng.	Clotho: Measuring Task-Specific Pre-Generation Test Adequacy for LLM Inputs.	https://dblp.org/rec/journals/pacmse/YoonKFY26	https://doi.org/10.1145/3797114
+FSE	Proc. ACM Softw. Eng.	QuanForge: A Mutation Testing Framework for Quantum Neural Networks.	https://dblp.org/rec/journals/pacmse/ShaoXZ26	https://doi.org/10.1145/3808135
+FSE	Proc. ACM Softw. Eng.	Failing with Purpose: Dangling Coverage-Guided Negative Test Generation from a Mechanized P4 Type System.	https://dblp.org/rec/journals/pacmse/LeeJR26	https://doi.org/10.1145/3797109
+FSE	Proc. ACM Softw. Eng.	Generalizing Test Cases for Comprehensive Test Scenario Coverage.	https://dblp.org/rec/journals/pacmse/QiLWLSFD26	https://doi.org/10.1145/3808216
+FSE	Proc. ACM Softw. Eng.	LLM-Assisted Input-Requirement-Aware Differential Testing of Array Programming Frameworks.	https://dblp.org/rec/journals/pacmse/ZhouH26	https://doi.org/10.1145/3808162
+FSE	Proc. ACM Softw. Eng.	OCPPuzz: Specification-Driven Fuzzing of Charging Station Management Systems with Large Language Model.	https://dblp.org/rec/journals/pacmse/HongKH26	https://doi.org/10.1145/3797091
+FSE	Proc. ACM Softw. Eng.	MR-Coupler: Automated Metamorphic Test Generation via Functional Coupling Analysis.	https://dblp.org/rec/journals/pacmse/XuZCWTC26	https://doi.org/10.1145/3808213
+FSE	Proc. ACM Softw. Eng.	Spectrum-Based Failure Attribution for Multi-agent Systems.	https://dblp.org/rec/journals/pacmse/GeXLPZ26	https://doi.org/10.1145/3797113
+FSE	Proc. ACM Softw. Eng.	LoCaL: Countering Surface Bias in Code Evaluation Metrics.	https://dblp.org/rec/journals/pacmse/DristiD26	https://doi.org/10.1145/3797089
+PLDI	Proc. ACM Program. Lang.	Trace-Guided Synthesis of Effectful Test Generators.	https://dblp.org/rec/journals/pacmpl/ZhouDDJ26	https://doi.org/10.1145/3808264
+OOPSLA	Proc. ACM Program. Lang.	Beyond Coverage: Automatic Test Suite Augmentation for Enhanced Effectiveness using Large Language Models.	https://dblp.org/rec/journals/pacmpl/LuZNYTCZ26	https://doi.org/10.1145/3798251
+POPL	Proc. ACM Program. Lang.	Foundational Multi-Modal Program Verifiers.	https://dblp.org/rec/journals/pacmpl/GladshteinPZKS26	https://doi.org/10.1145/3776719
+OOPSLA	Proc. ACM Program. Lang.	Metamorphic Testing for Infrastructure-as-Code Engines.	https://dblp.org/rec/journals/pacmpl/SpielmannZABMS26	https://doi.org/10.1145/3798226
+OOPSLA	Proc. ACM Program. Lang.	MetaSpace: Metamorphic Testing for Spatial Cognition in Embodied Agents.	https://dblp.org/rec/journals/pacmpl/XuXPW26	https://doi.org/10.1145/3798212
+SIGMOD	Proc. ACM Manag. Data	One DBMS, Two Modes, and a Bunch of Bugs: Catching Logic Bugs in Distributed DBMSs via Differential Testing.	https://dblp.org/rec/journals/pacmmod/FuBFC26	https://doi.org/10.1145/3786673
+SIGMOD	Proc. ACM Manag. Data	DBugScribe: Automatic Database Bug Reproduction from Community Reports.	https://dblp.org/rec/journals/pacmmod/ZhongSWZLT26	https://doi.org/10.1145/3802034
+SIGMOD	Proc. ACM Manag. Data	Automated Discovery of Test Oracles for Database Management Systems Using LLMs.	https://dblp.org/rec/journals/pacmmod/MangHZLZC26	https://doi.org/10.1145/3802017

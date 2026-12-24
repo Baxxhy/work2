@@ -1,0 +1,77 @@
+{
+  "key": "pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1_S11",
+  "ref": "gold",
+  "baseline": "2026-12-08__14-05-15__visible-matched-lite100",
+  "agent_sha256": "7be984be162d7060f17422c6d82ed6b561aae85c3f57e433cfe8fef7b7ef2bd1",
+  "factory_sha256": "fd6fb6769484551bd2deb1c5fc87cb917f3d6dc1be9b46c3a6862719393bc6ef",
+  "observer_sha256": "448ee0e9532a8026dcac137b544421f91fdd0fed4c58e5eba18f8af92c06d436",
+  "gold": {
+    "image": "sha256:f205cd379edfada5909f8bf7a1a9ce256efdd4d1132de0ef8802ef58c19f955a",
+    "binding": {
+      "agent": [
+        "hatch.project.config",
+        "ProjectConfig.build",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "hatch.project.config",
+        "ProjectConfig.build",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.1,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"hatch.project.config\", \"ProjectConfig.build\", \"plain\", \"NoneType\"], \"witness\": [\"hatch.project.config\", \"ProjectConfig.build\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.1, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:f205cd379edfada5909f8bf7a1a9ce256efdd4d1132de0ef8802ef58c19f955a",
+    "binding": {
+      "agent": [
+        "hatch.project.config",
+        "ProjectConfig.build",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "hatch.project.config",
+        "ProjectConfig.build",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 0.1,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"hatch.project.config\", \"ProjectConfig.build\", \"plain\", \"NoneType\"], \"witness\": [\"hatch.project.config\", \"ProjectConfig.build\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 0.1, \"error\": null}\n"
+  },
+  "outcome": "still_missed"
+}

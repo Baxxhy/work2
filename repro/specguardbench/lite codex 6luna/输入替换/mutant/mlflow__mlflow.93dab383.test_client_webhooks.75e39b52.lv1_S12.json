@@ -1,0 +1,77 @@
+{
+  "key": "mlflow__mlflow.93dab383.test_client_webhooks.75e39b52.lv1_S12",
+  "ref": "mutant",
+  "baseline": "2026-12-23__14-47-23__mutant-lite100",
+  "agent_sha256": "2c5c74cfb8fc642467f235fdf7ca699528e1aa7f4df02462ca52ecf575106bb4",
+  "factory_sha256": "481d808da6eef4633c4709454985a9d8d8dd77d67ddbe77d3002e66f9877e7b5",
+  "observer_sha256": "541873f928b994a738a9ab88985b71785a1889415436eff4dc39bc799c83cad4",
+  "gold": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.tracking.client",
+        "MlflowClient.update_webhook",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.tracking.client",
+        "MlflowClient.update_webhook",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 4,
+      "cases_seen": 4,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": false,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 5.12,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.tracking.client\", \"MlflowClient.update_webhook\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.tracking.client\", \"MlflowClient.update_webhook\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 4, \"cases_seen\": 4, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": false, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 5.12, \"error\": null}\n"
+  },
+  "mutant": {
+    "image": "sha256:ac3ab9caaa9e7943cb4eb4b267a1733e2d2f7d84c5826483e1f31353e6e18b66",
+    "binding": {
+      "agent": [
+        "mlflow.tracking.client",
+        "MlflowClient.update_webhook",
+        "plain",
+        "NoneType"
+      ],
+      "witness": [
+        "mlflow.tracking.client",
+        "MlflowClient.update_webhook",
+        "plain",
+        "NoneType"
+      ],
+      "compatible": true
+    },
+    "result": {
+      "cert_path": "/tmp/factory_oracle_cert.py",
+      "driver_version": 5,
+      "cases_run": 3,
+      "cases_seen": 3,
+      "cases_failed": 0,
+      "first_failure_index": null,
+      "cases_truncated_by_budget": true,
+      "exit_code": 0,
+      "kind": "passed",
+      "coverage_data_path": "/testbed/.coverage",
+      "elapsed": 742.14,
+      "error": null
+    },
+    "exit_code": 0,
+    "log": "__SG_BINDING__{\"agent\": [\"mlflow.tracking.client\", \"MlflowClient.update_webhook\", \"plain\", \"NoneType\"], \"witness\": [\"mlflow.tracking.client\", \"MlflowClient.update_webhook\", \"plain\", \"NoneType\"], \"compatible\": true}\n__FACTORY_ORACLE_DRIVER_RESULT__{\"cert_path\": \"/tmp/factory_oracle_cert.py\", \"driver_version\": 5, \"cases_run\": 3, \"cases_seen\": 3, \"cases_failed\": 0, \"first_failure_index\": null, \"cases_truncated_by_budget\": true, \"exit_code\": 0, \"kind\": \"passed\", \"coverage_data_path\": \"/testbed/.coverage\", \"elapsed\": 742.14, \"error\": null}\n"
+  },
+  "outcome": "unscored"
+}
