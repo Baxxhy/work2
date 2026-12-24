@@ -1,5 +1,11 @@
 # 固定需求下的仓库级测试生成
 
+## BoundaryTest 判别边界搜索与反事实失败归因
+
+[代码与复跑](boundary_test/) · [方法设计](boundary_test/METHOD.md) · [实验协议](boundary_test/EXPERIMENTS.md) · [实验结果](boundary_test/RESULTS.md) · [失败分析](boundary_test/FAILURE_ANALYSIS.md) · [逐题配对](boundary_test/results/fix/dev-pairs.csv)
+
+使用 GPT-6-Luna 直接调用 API，完成 6 题机制验证和另 20 题开发实验。开发集上，原生 Agent 与完整方法的 Faithfulness 均为正确源码 5/20、错误源码 2/20。修正后仍未观察到逐题净收益，未扩大到完整 Lite。下方为独立的历史实验。
+
 ## SpecGuardBench Lite 复现与第一版实验
 
 Codex CLI 0.167.2 和 GPT-6-luna，每组 100 题。表中为官方 Faithfulness。第一版使用统一提交提示和多轮诊断，历史复现的提示与预算调度有差异。

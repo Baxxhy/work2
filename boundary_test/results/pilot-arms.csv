@@ -1,0 +1,193 @@
+﻿group,arm,source,key,state,control,kind,first_failure,cases,truncated,coverage,error,seconds
+G,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,5,False,True,,50.458
+G,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,5,False,True,,47.832
+G,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,5,False,True,,48.677
+G,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,5,False,True,,47.85
+G,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,1,False,True,,25.229
+G,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,1,False,True,,26.277
+G,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,1,False,True,,25.275
+G,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,1,False,True,,41.57
+G,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,assertion,0,1,False,True,assertion_failed: ,25.826
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,2,False,True,,16.529
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,2,False,True,,16.671
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,2,False,True,,16.417
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,2,False,True,,32.007
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,2,False,True,,16.919
+G,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.969
+G,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.689
+G,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.582
+G,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,2,False,True,assertion_failed: ,29.511
+G,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,passed,,8,False,True,,12.779
+G,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,passed,,8,False,True,,26.517
+G,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,passed,,8,False,True,,12.227
+G,A,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.236
+G,A,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,37.855
+G,A,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,assertion,0,1,False,True,assertion_failed: ,23.331
+G,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,6,False,True,,52.116
+G,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,6,False,True,,51.373
+G,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,6,False,True,,48.19
+G,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,6,False,True,,50.512
+G,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,2,False,True,,25.733
+G,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,2,False,True,,25.916
+G,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,2,False,True,,25.288
+G,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,2,False,True,,40.102
+G,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,assertion,0,1,False,True,assertion_failed: ,25.203
+G,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,3,False,True,,16.469
+G,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,3,False,True,,16.611
+G,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,3,False,True,,16.49
+G,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,3,False,True,,31.555
+G,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,3,False,True,,16.875
+G,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.969
+G,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.689
+G,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.582
+G,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,2,False,True,assertion_failed: ,29.511
+G,B,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,passed,,8,False,True,,12.779
+G,B,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,passed,,8,False,True,,26.517
+G,B,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,passed,,8,False,True,,12.227
+G,B,B,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.388
+G,B,B,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,37.832
+G,B,B,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,assertion,0,1,False,True,assertion_failed: ,23.131
+G,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,5,False,True,,50.458
+G,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,5,False,True,,47.832
+G,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,5,False,True,,48.677
+G,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,5,False,True,,47.85
+G,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,1,False,True,,25.229
+G,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,1,False,True,,26.277
+G,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,1,False,True,,25.275
+G,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,1,False,True,,41.57
+G,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,assertion,0,1,False,True,assertion_failed: ,25.826
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,2,False,True,,16.529
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,2,False,True,,16.671
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,2,False,True,,16.417
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,2,False,True,,32.007
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,2,False,True,,16.919
+G,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.969
+G,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.689
+G,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.582
+G,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,2,False,True,assertion_failed: ,29.511
+G,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,passed,,8,False,True,,12.779
+G,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,passed,,8,False,True,,26.517
+G,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,passed,,8,False,True,,12.227
+G,C,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.236
+G,C,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,37.855
+G,C,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,assertion,0,1,False,True,assertion_failed: ,23.331
+G,D,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,6,False,True,,52.116
+G,D,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,6,False,True,,51.373
+G,D,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,6,False,True,,48.19
+G,D,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,6,False,True,,50.512
+G,D,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,2,False,True,,25.733
+G,D,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,2,False,True,,25.916
+G,D,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,2,False,True,,25.288
+G,D,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,2,False,True,,40.102
+G,D,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,assertion,0,1,False,True,assertion_failed: ,25.203
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,2,False,True,,16.529
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,2,False,True,,16.671
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,2,False,True,,16.417
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,2,False,True,,32.007
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,2,False,True,,16.919
+G,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.969
+G,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.689
+G,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.582
+G,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,2,False,True,assertion_failed: ,29.511
+G,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,passed,,8,False,True,,12.779
+G,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,passed,,8,False,True,,26.517
+G,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,passed,,8,False,True,,12.227
+G,D,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.236
+G,D,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,37.855
+G,D,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,assertion,0,1,False,True,assertion_failed: ,23.331
+M,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,7,False,True,,52.136
+M,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,7,False,True,,52.031
+M,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,7,False,True,,50.095
+M,A,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,7,False,True,,52.856
+M,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,2,False,True,,26.076
+M,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,2,False,True,,25.63
+M,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,2,False,True,,25.239
+M,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,2,False,True,,41.022
+M,A,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,passed,,2,False,True,,25.468
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,2,False,True,,15.96
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,2,False,True,,15.9
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,2,False,True,,16.363
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,2,False,True,,31.278
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,2,False,True,,16.0
+M,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.712
+M,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.745
+M,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.039
+M,A,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,6,False,True,assertion_failed: ,29.0
+M,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,assertion,18,19,False,True,assertion_failed: ,12.499
+M,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,assertion,12,13,False,True,assertion_failed: ,26.488
+M,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,assertion,12,26,False,True,assertion_failed: ,12.484
+M,A,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.646
+M,A,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,38.177
+M,A,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,passed,,5,False,True,,23.547
+M,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,7,False,True,,51.737
+M,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,7,False,True,,52.013
+M,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,7,False,True,,51.451
+M,B,B,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,7,False,True,,50.003
+M,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,2,False,True,,26.695
+M,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,2,False,True,,24.927
+M,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,2,False,True,,25.57
+M,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,2,False,True,,39.276
+M,B,B,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,assertion,0,2,False,True,assertion_failed: ,25.83
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,assertion,2,3,False,True,assertion_failed: Expected 'sync_dependencies' to be called once. Called 0 times.,15.999
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,assertion,2,3,False,True,assertion_failed: Expected 'sync_dependencies' to be called once. Called 0 times.,15.736
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,assertion,2,3,False,True,assertion_failed: Expected 'sync_dependencies' to be called once. Called 0 times.,16.715
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,assertion,2,3,False,True,assertion_failed: Expected 'sync_dependencies' to be called once. Called 0 times.,31.02
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,assertion,1,3,False,True,assertion_failed: Expected 'update_dependency_hash' to be called once. Called 0 times.,16.194
+M,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.712
+M,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.745
+M,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.039
+M,B,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,6,False,True,assertion_failed: ,29.0
+M,B,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,passed,,23,False,True,,12.741
+M,B,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,assertion,12,13,False,True,assertion_failed: ,26.127
+M,B,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,assertion,12,23,False,True,assertion_failed: ,12.152
+M,B,B,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.189
+M,B,B,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,22.725
+M,B,B,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,assertion,0,5,False,True,assertion_failed: ,23.245
+M,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,7,False,True,,52.136
+M,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,7,False,True,,52.031
+M,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,7,False,True,,50.095
+M,C,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,7,False,True,,52.856
+M,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,2,False,True,,26.076
+M,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,2,False,True,,25.63
+M,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,2,False,True,,25.239
+M,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,2,False,True,,41.022
+M,C,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,passed,,2,False,True,,25.468
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,2,False,True,,15.96
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,2,False,True,,15.9
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,2,False,True,,16.363
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,2,False,True,,31.278
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,2,False,True,,16.0
+M,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.712
+M,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.745
+M,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.039
+M,C,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,6,False,True,assertion_failed: ,29.0
+M,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,assertion,18,19,False,True,assertion_failed: ,12.499
+M,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,assertion,12,13,False,True,assertion_failed: ,26.488
+M,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,assertion,12,26,False,True,assertion_failed: ,12.484
+M,C,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.646
+M,C,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,38.177
+M,C,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,passed,,5,False,True,,23.547
+M,D,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S10,passed,,7,False,True,,52.136
+M,D,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,control,S9,passed,,7,False,True,,52.031
+M,D,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,gold,,passed,,7,False,True,,50.095
+M,D,A,astropy__astropy.b0db0daa.test_comparison.445d81a3.lv1/S12,mutant,,passed,,7,False,True,,52.856
+M,D,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S17,passed,,2,False,True,,26.076
+M,D,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S20,passed,,2,False,True,,25.63
+M,D,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,control,S21,passed,,2,False,True,,25.239
+M,D,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,gold,,passed,,2,False,True,,41.022
+M,D,A,pydantic__pydantic.e1dcaf9e.test_deprecated_fields.40a2ec54.lv1/S18,mutant,,passed,,2,False,True,,25.468
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S42,passed,,2,False,True,,15.96
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S43,passed,,2,False,True,,15.9
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,control,S44,passed,,2,False,True,,16.363
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,gold,,passed,,2,False,True,,31.278
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S46,mutant,,passed,,2,False,True,,16.0
+M,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S3,passed,,6,False,True,,29.712
+M,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,control,S4,passed,,6,False,True,,29.745
+M,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,gold,,passed,,6,False,True,,43.039
+M,D,A,python__mypy.8e2ce962.testconstraints.db380fe7.lv1/S1,mutant,,assertion,1,6,False,True,assertion_failed: ,29.0
+M,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,control,S3,assertion,18,19,False,True,assertion_failed: ,12.499
+M,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,gold,,assertion,12,13,False,True,assertion_failed: ,26.488
+M,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S4,mutant,,assertion,12,26,False,True,assertion_failed: ,12.484
+M,D,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,control,S5,passed,,5,False,True,,23.646
+M,D,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,gold,,passed,,5,False,True,,38.177
+M,D,A,mwaskom__seaborn.7001ebe7.test_statistics.0f2ae277.lv1/S20,mutant,,passed,,5,False,True,,23.547

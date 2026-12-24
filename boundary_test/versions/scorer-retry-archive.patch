@@ -1,0 +1,64 @@
+--- run.py
++++ run.py
+@@ -152,7 +152,7 @@
+ 
+ def score(cfg, loader, tasks, runner):
+     from dataclasses import replace
+-    from eval_pipeline.stages.stage3_proof_execution import select_control_mutants, _factory_oracle_result
++    from eval_pipeline.stages.stage3_proof_execution import select_control_mutants
+     from eval_pipeline.models import KIND_INFRA
+     from collections import defaultdict
+     tasks_by_id = {t.instance_id:t for t in tasks}
+@@ -164,12 +164,9 @@
+         path = directory/'frozen.json'
+         payload = [b.to_dict() for b in brs]
+         if path.exists():
+-            original = json.loads(path.read_text())
+-            # Preserve original version on a scorer-only resume. Check every submission byte.
+-            if [dict(row,tool_version=VERSION) for row in original]!=payload:
++            if json.loads(path.read_text())!=payload:
+                 raise RuntimeError('different submissions, choose another tag')
+-        else:
+-            dump(path,payload)
++        dump(path,payload)
+         for br in brs:
+             if br.certificates:
+                 sid, = br.certificates
+@@ -200,35 +197,16 @@
+                             dst.parent.mkdir(exist_ok=True,parents=True)
+                             if not dst.exists():
+                                 os.link(src,dst)
+-    def certificate_error(output):
+-        parsed = _factory_oracle_result(output or '') or {}
+-        error = parsed.get('error') or ''
+-        return error.startswith('execution_failed:') and 'coverage_save_failed:' not in error
+-    # Older runs retried deterministic factory errors along with Docker failures.
+-    # Restore the earliest such official proof verbatim on resume. Never relabel it.
+-    for src in sorted((cfg.output_dir/'proof_results').glob('*/*.infra*')):
+-        dest = src.with_suffix('.json')
+-        if not dest.exists() and certificate_error(json.loads(src.read_text()).get('proof_output')):
+-            os.link(src,dest)
+     combined = defaultdict(list)
+     for retry in range(3):
+-        # Control setup failures can lack control_spec_id in the serialized body.
+-        # Retain the actual on-disk name when retiring an infrastructure failure.
+-        for path in (cfg.output_dir/'proof_results').glob('*/*.json'):
+-            with path.open('rb') as f:
+-                if b'"infra_error"' not in f.read(1024):
+-                    continue
+-            item = json.loads(path.read_text())
+-            if item.get('kind')==KIND_INFRA and not certificate_error(item.get('proof_output')):
+-                path.rename(path.with_suffix(f'.infra{retry}-{time.time_ns()}'))
+         combined.clear()
+         proofs = worker.run_all(tasks,list(unique.values()))
+         for item in proofs:
+-            if item.kind==KIND_INFRA and not certificate_error(item.proof_output):
++            if item.kind==KIND_INFRA:
+                 state = item.target_state+('_'+item.control_spec_id if item.control_spec_id else '')
+                 path = worker._result_path(item,item.spec_id,state)
+                 if path.exists():
+-                    path.rename(path.with_suffix(f'.infra{retry}-{time.time_ns()}'))
++                    path.rename(path.with_suffix(f'.infra{retry}'))
+             else:
+                 combined[item.baseline,item.instance_id,item.spec_id].append(item)
+         if all(len(combined[br.baseline,iid,sid])==2+len(select_control_mutants(

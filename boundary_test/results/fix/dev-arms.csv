@@ -1,0 +1,689 @@
+﻿group,arm,source,key,state,control,kind,first_failure,cases,truncated,coverage,error,seconds
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.834
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.538
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,25.83
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.829
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset must clear the generated stub content list,32.501
+G,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.003
+G,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.534
+G,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.976
+G,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,assertion,1,2,False,True,assertion_failed: An unrecognized GUI framework/backend string must raise RuntimeError,59.224
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,passed,,3,False,True,,120.449
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,passed,,3,False,True,,141.288
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,passed,,3,False,True,,120.662
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,passed,,3,False,True,,163.988
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,passed,,3,False,True,,98.759
+G,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,4,False,False,,116.292
+G,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,4,False,False,,94.225
+G,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,4,False,False,,73.053
+G,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,4,False,False,,136.362
+G,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,assertion,2,3,False,False,assertion_failed: ,74.703
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.985
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.293
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.783
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.711
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,196.829
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,183.041
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,True,,254.411
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,True,,171.723
+G,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,156.673
+G,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,134.916
+G,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,84.016
+G,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,191.423
+G,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,assertion,1,2,False,False,assertion_failed: ,104.05
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.292
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.315
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,23.552
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,17.025
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,29.633
+G,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,25,False,True,,21.594
+G,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,25,False,True,,13.756
+G,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,25,False,True,,24.709
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,passed,,1,False,True,,30.643
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,passed,,1,False,True,,56.363
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,passed,,1,False,True,,54.461
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,passed,,1,False,True,,122.795
+G,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,passed,,1,False,True,,31.635
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,37.352
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,36.824
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.968
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,81.753
+G,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.661
+G,A,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,7,False,False,,115.857
+G,A,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,7,False,False,,71.331
+G,A,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,7,False,False,,73.402
+G,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,passed,,3,False,True,,25.008
+G,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,passed,,3,False,True,,81.734
+G,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,passed,,3,False,True,,25.056
+G,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,3,False,True,,43.286
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,4,False,True,,123.603
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,4,False,True,,240.935
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,4,False,False,,184.227
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,4,False,True,,120.506
+G,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,4,False,True,,140.833
+G,A,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,assertion,6,7,False,True,assertion_failed: valid ASCII format was rejected,87.571
+G,A,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,assertion,6,42,False,True,assertion_failed: valid ASCII format was rejected,86.083
+G,A,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,1,False,True,assertion_failed: ,52.267
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,198.818
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.847
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,178.952
+G,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,193.695
+G,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,2,False,True,,121.141
+G,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,2,False,True,,83.052
+G,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,2,False,True,,97.678
+G,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,2,False,False,,154.29
+G,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,2,False,False,,134.806
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,4,False,True,,33.663
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,4,False,True,,82.04
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,4,False,True,,77.215
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,3,False,True,,52.863
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,3,False,True,,17.358
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,3,False,True,,23.204
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,3,False,True,,51.737
+G,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,3,False,True,,32.869
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,2,False,True,,33.225
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,assertion,0,1,False,True,assertion_failed: ,40.362
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,2,False,True,,44.76
+G,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,2,False,True,,76.44
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,21.721
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,21.198
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,21.99
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,31.686
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset must clear the generated stub content list,22.024
+G,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.003
+G,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.534
+G,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.976
+G,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,assertion,1,2,False,True,assertion_failed: An unrecognized GUI framework/backend string must raise RuntimeError,59.224
+G,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,passed,,3,False,True,,120.449
+G,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,passed,,3,False,True,,141.288
+G,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,passed,,3,False,True,,120.662
+G,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,passed,,3,False,True,,163.988
+G,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,passed,,3,False,True,,98.759
+G,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,4,False,False,,73.046
+G,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,4,False,False,,197.83
+G,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,4,False,False,,97.181
+G,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,4,False,False,,75.333
+G,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,assertion,2,3,False,False,assertion_failed: ,82.822
+G,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.985
+G,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.293
+G,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.783
+G,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.711
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,196.829
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,183.041
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,True,,254.411
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,True,,171.723
+G,B,B,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,6,False,True,,83.63
+G,B,B,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,6,False,True,,83.424
+G,B,B,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,6,False,True,,83.146
+G,B,B,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,6,False,True,,83.202
+G,B,B,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,assertion,1,2,False,True,assertion_failed: ,79.56
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.292
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.315
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,23.552
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,17.025
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,29.633
+G,B,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,25,False,True,,21.594
+G,B,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,25,False,True,,13.756
+G,B,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,25,False,True,,24.709
+G,B,B,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,passed,,1,False,True,,30.299
+G,B,B,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,passed,,1,False,True,,134.94
+G,B,B,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,passed,,1,False,True,,88.07
+G,B,B,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,passed,,1,False,True,,69.777
+G,B,B,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,passed,,1,False,True,,56.456
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,2,False,True,,21.473
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,2,False,True,,21.892
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,2,False,True,,21.257
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,2,False,True,,31.664
+G,B,B,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,21.834
+G,B,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,7,False,False,,115.857
+G,B,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,7,False,False,,71.331
+G,B,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,7,False,False,,73.402
+G,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,passed,,4,False,True,,23.676
+G,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,passed,,4,False,True,,23.652
+G,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,passed,,4,False,True,,23.667
+G,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,4,False,True,,23.621
+G,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,5,False,True,,103.438
+G,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,5,False,True,,82.94
+G,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,5,False,True,,74.404
+G,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,5,False,True,,193.431
+G,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,5,False,True,,240.99
+G,B,B,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,assertion,32,33,False,True,assertion_failed: invalid or ambiguous ASCII format was accepted,57.145
+G,B,B,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,assertion,32,42,False,False,assertion_failed: invalid or ambiguous ASCII format was accepted,81.499
+G,B,B,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,1,False,True,assertion_failed: ,60.297
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,198.818
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.847
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,178.952
+G,B,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,193.695
+G,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,2,False,True,,108.991
+G,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,2,False,True,,119.503
+G,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,2,False,True,,81.321
+G,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,2,False,True,,82.617
+G,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,2,False,True,,83.962
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,4,False,True,,33.663
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,4,False,True,,82.04
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,4,False,True,,77.215
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,3,False,True,,52.863
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,3,False,True,,17.358
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,3,False,True,,23.204
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,3,False,True,,51.737
+G,B,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,3,False,True,,32.869
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,2,False,True,,33.225
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,assertion,0,1,False,True,assertion_failed: ,40.362
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,2,False,True,,44.76
+G,B,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,2,False,True,,76.44
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.834
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.538
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,25.83
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.829
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset must clear the generated stub content list,32.501
+G,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.003
+G,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.534
+G,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.976
+G,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,assertion,1,2,False,True,assertion_failed: An unrecognized GUI framework/backend string must raise RuntimeError,59.224
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,passed,,3,False,True,,120.449
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,passed,,3,False,True,,141.288
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,passed,,3,False,True,,120.662
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,passed,,3,False,True,,163.988
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,passed,,3,False,True,,98.759
+G,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,4,False,False,,116.292
+G,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,4,False,False,,94.225
+G,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,4,False,False,,73.053
+G,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,4,False,False,,136.362
+G,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,assertion,2,3,False,False,assertion_failed: ,74.703
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.985
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.293
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.783
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.711
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,196.829
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,183.041
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,True,,254.411
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,True,,171.723
+G,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,156.673
+G,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,134.916
+G,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,84.016
+G,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,191.423
+G,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,assertion,1,2,False,False,assertion_failed: ,104.05
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.292
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.315
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,23.552
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,17.025
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,29.633
+G,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,25,False,True,,21.594
+G,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,25,False,True,,13.756
+G,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,25,False,True,,24.709
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,passed,,1,False,True,,30.643
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,passed,,1,False,True,,56.363
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,passed,,1,False,True,,54.461
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,passed,,1,False,True,,122.795
+G,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,passed,,1,False,True,,31.635
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,37.352
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,36.824
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.968
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,81.753
+G,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.661
+G,C,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,7,False,False,,115.857
+G,C,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,7,False,False,,71.331
+G,C,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,7,False,False,,73.402
+G,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,passed,,3,False,True,,25.008
+G,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,passed,,3,False,True,,81.734
+G,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,passed,,3,False,True,,25.056
+G,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,3,False,True,,43.286
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,4,False,True,,123.603
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,4,False,True,,240.935
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,4,False,False,,184.227
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,4,False,True,,120.506
+G,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,4,False,True,,140.833
+G,C,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,assertion,6,7,False,True,assertion_failed: valid ASCII format was rejected,87.571
+G,C,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,assertion,6,42,False,True,assertion_failed: valid ASCII format was rejected,86.083
+G,C,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,1,False,True,assertion_failed: ,52.267
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,198.818
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.847
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,178.952
+G,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,193.695
+G,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,2,False,True,,121.141
+G,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,2,False,True,,83.052
+G,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,2,False,True,,97.678
+G,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,2,False,False,,154.29
+G,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,2,False,False,,134.806
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,4,False,True,,33.663
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,4,False,True,,82.04
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,4,False,True,,77.215
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,3,False,True,,52.863
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,3,False,True,,17.358
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,3,False,True,,23.204
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,3,False,True,,51.737
+G,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,3,False,True,,32.869
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,2,False,True,,33.225
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,assertion,0,1,False,True,assertion_failed: ,40.362
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,2,False,True,,44.76
+G,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,2,False,True,,76.44
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.834
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.538
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,25.83
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.829
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset must clear the generated stub content list,32.501
+G,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.003
+G,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.534
+G,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.976
+G,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,assertion,1,2,False,True,assertion_failed: An unrecognized GUI framework/backend string must raise RuntimeError,59.224
+G,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,passed,,3,False,True,,120.449
+G,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,passed,,3,False,True,,141.288
+G,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,passed,,3,False,True,,120.662
+G,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,passed,,3,False,True,,163.988
+G,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,passed,,3,False,True,,98.759
+G,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,4,False,False,,116.292
+G,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,4,False,False,,94.225
+G,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,4,False,False,,73.053
+G,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,4,False,False,,136.362
+G,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,assertion,2,3,False,False,assertion_failed: ,74.703
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.985
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.293
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.783
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.711
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,196.829
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,183.041
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,True,,254.411
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,True,,171.723
+G,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,156.673
+G,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,134.916
+G,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,84.016
+G,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,191.423
+G,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,assertion,1,2,False,False,assertion_failed: ,104.05
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.292
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.315
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,23.552
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,17.025
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,29.633
+G,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,25,False,True,,21.594
+G,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,25,False,True,,13.756
+G,D,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,25,False,True,,24.709
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,passed,,1,False,True,,30.643
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,passed,,1,False,True,,56.363
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,passed,,1,False,True,,54.461
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,passed,,1,False,True,,122.795
+G,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,passed,,1,False,True,,31.635
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,37.352
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,36.824
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.968
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,81.753
+G,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.661
+G,D,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,7,False,False,,115.857
+G,D,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,7,False,False,,71.331
+G,D,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,7,False,False,,73.402
+G,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,passed,,3,False,True,,25.008
+G,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,passed,,3,False,True,,81.734
+G,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,passed,,3,False,True,,25.056
+G,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,3,False,True,,43.286
+G,D,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,5,False,True,,103.438
+G,D,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,5,False,True,,82.94
+G,D,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,5,False,True,,74.404
+G,D,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,5,False,True,,193.431
+G,D,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,5,False,True,,240.99
+G,D,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,assertion,6,7,False,True,assertion_failed: valid ASCII format was rejected,87.571
+G,D,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,assertion,6,42,False,True,assertion_failed: valid ASCII format was rejected,86.083
+G,D,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,1,False,True,assertion_failed: ,52.267
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,198.818
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.847
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,178.952
+G,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,193.695
+G,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,2,False,True,,121.141
+G,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,2,False,True,,83.052
+G,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,2,False,True,,97.678
+G,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,2,False,False,,154.29
+G,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,2,False,False,,134.806
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,4,False,True,,33.663
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,4,False,True,,82.04
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,4,False,True,,77.215
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,3,False,True,,52.863
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,3,False,True,,17.358
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,3,False,True,,23.204
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,3,False,True,,51.737
+G,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,3,False,True,,32.869
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,2,False,True,,33.225
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,assertion,0,1,False,True,assertion_failed: ,40.362
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,2,False,True,,44.76
+G,D,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,2,False,True,,76.44
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.093
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.886
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,23.647
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.952
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset did not clear the generated stub content list,31.798
+M,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.804
+M,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.602
+M,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.336
+M,A,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,passed,,3,False,True,,59.664
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,124.202
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,134.533
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,130.344
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,162.819
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,assertion,0,2,False,True,assertion_failed: The specified categories output was not produced,99.667
+M,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,6,False,False,,117.272
+M,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,6,False,False,,95.362
+M,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,6,False,False,,74.831
+M,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,6,False,False,,135.419
+M,A,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,passed,,6,False,False,,75.519
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.545
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.313
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.771
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.827
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,191.402
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,184.491
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,False,,253.52
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,False,,164.8
+M,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,154.251
+M,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,133.822
+M,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,85.254
+M,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,190.597
+M,A,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,passed,,5,False,True,,120.646
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.29
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.119
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,25.591
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,16.908
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,30.49
+M,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,3,False,True,,21.581
+M,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,3,False,True,,13.632
+M,A,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,3,False,True,,25.498
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,29.695
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,53.062
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,37.513
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,122.815
+M,A,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,assertion,0,3,False,True,assertion_failed: build command must report success or failure with an integer exit code,31.385
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,36.708
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,37.11
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.946
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,82.113
+M,A,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.761
+M,A,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,2,False,False,,115.78
+M,A,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,2,False,False,,71.458
+M,A,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,2,False,False,,73.753
+M,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,assertion,1,2,False,True,assertion_failed: ,23.984
+M,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,assertion,1,2,False,True,assertion_failed: ,81.829
+M,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,assertion,1,2,False,True,assertion_failed: ,25.691
+M,A,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,2,False,True,,39.328
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,3,False,True,,126.485
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,3,False,True,,240.833
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,3,False,True,,160.226
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,3,False,True,,122.09
+M,A,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,3,False,True,,138.412
+M,A,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,test_exception,12,13,False,True,test_exception: VerifyError: Format 'a3' is not recognized.,92.925
+M,A,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,test_exception,12,13,False,True,test_exception: VerifyError: Format 'a3' is not recognized.,86.876
+M,A,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,60,False,True,assertion_failed: ,51.845
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,188.115
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.438
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,179.471
+M,A,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,200.293
+M,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,1,False,True,,119.921
+M,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,1,False,True,,80.061
+M,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,1,False,True,,103.98
+M,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,1,False,False,,154.161
+M,A,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,1,False,False,,134.219
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,infra_error,,0,False,True,execution_failed: TypeError: _Pipeline.__init__() missing 1 required positional argument: '_steps',34.911
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,infra_error,,0,False,True,execution_failed: TypeError: _Pipeline.__init__() missing 1 required positional argument: '_steps',83.978
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,infra_error,,0,False,True,execution_failed: TypeError: _Pipeline.__init__() missing 1 required positional argument: '_steps',66.413
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,4,False,True,,43.899
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,4,False,True,,18.102
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,4,False,True,,27.644
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,4,False,True,,51.396
+M,A,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,4,False,True,,35.715
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,2,False,True,,38.896
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,passed,,2,False,True,,40.665
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,2,False,True,,45.154
+M,A,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,2,False,True,,59.576
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.093
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.886
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,23.647
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.952
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset did not clear the generated stub content list,31.798
+M,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.804
+M,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.602
+M,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.336
+M,B,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,passed,,3,False,True,,59.664
+M,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,passed,,2,False,True,,249.542
+M,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,passed,,2,False,True,,111.287
+M,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,passed,,2,False,True,,87.685
+M,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,passed,,2,False,True,,131.066
+M,B,B,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,passed,,2,False,True,,156.921
+M,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,assertion,0,1,False,False,assertion_failed: ,72.973
+M,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,assertion,0,1,False,False,assertion_failed: ,163.098
+M,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,assertion,0,1,False,False,assertion_failed: ,95.392
+M,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,assertion,0,1,False,False,assertion_failed: ,76.452
+M,B,B,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,assertion,0,6,False,False,assertion_failed: ,83.796
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.545
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.313
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.771
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.827
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,9,False,False,,154.774
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,9,False,False,,129.256
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,9,False,False,,194.769
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,9,False,False,,248.582
+M,B,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,154.251
+M,B,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,133.822
+M,B,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,85.254
+M,B,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,190.597
+M,B,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,passed,,5,False,True,,120.646
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,4,False,True,,15.954
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,4,False,True,,15.909
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,4,False,True,,16.173
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,4,False,True,,38.948
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,4,False,True,,38.617
+M,B,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,4,False,True,,13.28
+M,B,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,4,False,True,,114.144
+M,B,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,4,False,True,,14.51
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,29.695
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,53.062
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,37.513
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,122.815
+M,B,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,assertion,0,3,False,True,assertion_failed: build command must report success or failure with an integer exit code,31.385
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,36.708
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,37.11
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.946
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,82.113
+M,B,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.761
+M,B,B,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,assertion,0,1,False,False,assertion_failed: ,72.135
+M,B,B,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,assertion,0,1,False,False,assertion_failed: ,70.508
+M,B,B,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,assertion,0,2,False,False,assertion_failed: ,70.752
+M,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,passed,,1,False,True,,23.05
+M,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,passed,,1,False,True,,23.283
+M,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,passed,,1,False,True,,34.734
+M,B,B,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,1,False,True,,23.54
+M,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,3,False,True,,126.485
+M,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,3,False,True,,240.833
+M,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,3,False,True,,160.226
+M,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,3,False,True,,122.09
+M,B,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,3,False,True,,138.412
+M,B,B,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,assertion,42,43,False,True,assertion_failed: unrecognized format accepted,110.135
+M,B,B,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,assertion,42,43,False,True,assertion_failed: unrecognized format accepted,49.119
+M,B,B,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,48,False,False,assertion_failed: ,70.14
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,True,,125.5
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,118.774
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,248.746
+M,B,B,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,True,,161.282
+M,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,1,False,True,,84.67
+M,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,1,False,True,,97.967
+M,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,1,False,True,,83.903
+M,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,1,False,True,,82.713
+M,B,B,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,1,False,True,,122.514
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,2,False,True,,27.426
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,2,False,True,,108.27
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,2,False,True,,25.965
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,assertion,0,1,False,True,assertion_failed: ,17.338
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,assertion,0,1,False,True,assertion_failed: ,16.379
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,assertion,0,1,False,True,assertion_failed: ,15.686
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,assertion,0,1,False,True,assertion_failed: ,21.609
+M,B,B,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,assertion,0,5,False,True,assertion_failed: ,15.445
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,3,False,True,,27.274
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,passed,,3,False,True,,24.459
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,3,False,True,,31.145
+M,B,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,3,False,True,,26.012
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.093
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.886
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,23.647
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.952
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset did not clear the generated stub content list,31.798
+M,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.804
+M,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.602
+M,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.336
+M,C,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,passed,,3,False,True,,59.664
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,124.202
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,134.533
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,130.344
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,162.819
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,assertion,0,2,False,True,assertion_failed: The specified categories output was not produced,99.667
+M,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,6,False,False,,117.272
+M,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,6,False,False,,95.362
+M,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,6,False,False,,74.831
+M,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,6,False,False,,135.419
+M,C,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,passed,,6,False,False,,75.519
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.545
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.313
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.771
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.827
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,191.402
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,184.491
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,False,,253.52
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,False,,164.8
+M,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,154.251
+M,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,133.822
+M,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,85.254
+M,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,190.597
+M,C,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,passed,,5,False,True,,120.646
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.29
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.119
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,25.591
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,16.908
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,30.49
+M,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,3,False,True,,21.581
+M,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,3,False,True,,13.632
+M,C,A,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,3,False,True,,25.498
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,29.695
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,53.062
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,37.513
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,122.815
+M,C,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,assertion,0,3,False,True,assertion_failed: build command must report success or failure with an integer exit code,31.385
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,36.708
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,37.11
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.946
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,82.113
+M,C,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.761
+M,C,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,2,False,False,,115.78
+M,C,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,2,False,False,,71.458
+M,C,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,2,False,False,,73.753
+M,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,assertion,1,2,False,True,assertion_failed: ,23.984
+M,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,assertion,1,2,False,True,assertion_failed: ,81.829
+M,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,assertion,1,2,False,True,assertion_failed: ,25.691
+M,C,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,2,False,True,,39.328
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,3,False,True,,126.485
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,3,False,True,,240.833
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,3,False,True,,160.226
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,3,False,True,,122.09
+M,C,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,3,False,True,,138.412
+M,C,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,test_exception,12,13,False,True,test_exception: VerifyError: Format 'a3' is not recognized.,92.925
+M,C,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,test_exception,12,13,False,True,test_exception: VerifyError: Format 'a3' is not recognized.,86.876
+M,C,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,60,False,True,assertion_failed: ,51.845
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,188.115
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.438
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,179.471
+M,C,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,200.293
+M,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,1,False,True,,119.921
+M,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,1,False,True,,80.061
+M,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,1,False,True,,103.98
+M,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,1,False,False,,154.161
+M,C,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,1,False,False,,134.219
+M,C,C,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,2,False,True,,25.358
+M,C,C,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,2,False,True,,24.478
+M,C,C,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,2,False,True,,25.443
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,4,False,True,,43.899
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,4,False,True,,18.102
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,4,False,True,,27.644
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,4,False,True,,51.396
+M,C,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,4,False,True,,35.715
+M,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,2,False,True,,38.896
+M,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,passed,,2,False,True,,40.665
+M,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,2,False,True,,45.154
+M,C,A,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,2,False,True,,59.576
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S10,passed,,1,False,True,,37.093
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S5,passed,,1,False,True,,36.886
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,control,S6,passed,,1,False,True,,23.647
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,gold,,passed,,1,False,True,,80.952
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S9,mutant,,assertion,0,1,False,True,assertion_failed: reset did not clear the generated stub content list,31.798
+M,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S38,passed,,3,False,True,,62.804
+M,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,control,S40,passed,,3,False,True,,69.602
+M,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,gold,,passed,,3,False,True,,134.336
+M,D,A,matplotlib__matplotlib.86a476d2.test_backend_registry.872ba384.lv1/S41,mutant,,passed,,3,False,True,,59.664
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S15,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,124.202
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S16,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,134.533
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,control,S19,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,130.344
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,gold,,assertion,0,1,False,True,assertion_failed: The specified categories output was not produced,162.819
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S20,mutant,,assertion,0,2,False,True,assertion_failed: The specified categories output was not produced,99.667
+M,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S3,passed,,6,False,False,,117.272
+M,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S4,passed,,6,False,False,,95.362
+M,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,control,S5,passed,,6,False,False,,74.831
+M,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,gold,,passed,,6,False,False,,135.419
+M,D,A,sympy__sympy.c1097516.test_runtests_pytest.71d43c5f.lv1/S11,mutant,,passed,,6,False,False,,75.519
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S22,passed,,1,False,True,,28.545
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,control,S24,passed,,1,False,True,,37.313
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,gold,,passed,,1,False,True,,122.771
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S20,mutant,,passed,,1,False,True,,30.827
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S11,passed,,8,False,False,,191.402
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,control,S12,passed,,8,False,False,,184.491
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,gold,,passed,,8,False,False,,253.52
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S7,mutant,,passed,,8,False,False,,164.8
+M,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S22,passed,,5,False,False,,154.251
+M,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S23,passed,,5,False,False,,133.822
+M,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,control,S48,passed,,5,False,True,,85.254
+M,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,gold,,passed,,5,False,True,,190.597
+M,D,A,mlflow__mlflow.93dab383.test_databricks.cbc54e8c.lv1/S26,mutant,,passed,,5,False,True,,120.646
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S10,passed,,3,False,True,,19.29
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S11,passed,,3,False,True,,28.119
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,control,S9,passed,,3,False,True,,25.591
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,gold,,passed,,3,False,True,,16.908
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S8,mutant,,passed,,3,False,True,,30.49
+M,D,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,control,S4,passed,,4,False,True,,13.28
+M,D,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,gold,,passed,,4,False,True,,114.144
+M,D,B,pytest-dev__pytest.68016f0e.raises_group.c28bf36a.lv1/S3,mutant,,passed,,4,False,True,,14.51
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S6,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,29.695
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S7,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,53.062
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,control,S9,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,37.513
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,gold,,assertion,0,1,False,True,assertion_failed: build command must report success or failure with an integer exit code,122.815
+M,D,A,sphinx-doc__sphinx.e347e59c.test_command_line.039d53a2.lv1/S5,mutant,,assertion,0,3,False,True,assertion_failed: build command must report success or failure with an integer exit code,31.385
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S5,passed,,1,False,True,,36.708
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S6,passed,,1,False,True,,37.11
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,control,S7,passed,,1,False,True,,23.946
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,gold,,passed,,1,False,True,,82.113
+M,D,A,Netflix__metaflow.b390a8d4.test_stub_generator.7bf08c98.lv1/S10,mutant,,assertion,0,1,False,True,assertion_failed: ,31.761
+M,D,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,control,S1,passed,,2,False,False,,115.78
+M,D,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,gold,,passed,,2,False,False,,71.458
+M,D,A,sympy__sympy.c1097516.test_puiseux.cd575f09.lv1/S22,mutant,,passed,,2,False,False,,73.753
+M,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S87,assertion,1,2,False,True,assertion_failed: ,23.984
+M,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,control,S89,assertion,1,2,False,True,assertion_failed: ,81.829
+M,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,gold,,assertion,1,2,False,True,assertion_failed: ,25.691
+M,D,A,mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1/S85,mutant,,passed,,2,False,True,,39.328
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S4,passed,,3,False,True,,126.485
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S5,passed,,3,False,True,,240.833
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,control,S7,passed,,3,False,True,,160.226
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,gold,,passed,,3,False,True,,122.09
+M,D,A,scikit-learn__scikit-learn.5741bac9.test_arff_parser.ecde431a.lv1/S6,mutant,,passed,,3,False,True,,138.412
+M,D,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,control,S14,test_exception,12,13,False,True,test_exception: VerifyError: Format 'a3' is not recognized.,92.925
+M,D,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,gold,,test_exception,12,13,False,True,test_exception: VerifyError: Format 'a3' is not recognized.,86.876
+M,D,A,astropy__astropy.b0db0daa.test_compression_failures.48dc420b.lv1/S15,mutant,,assertion,0,60,False,True,assertion_failed: ,51.845
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S26,passed,,2,False,False,,188.115
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,control,S28,passed,,2,False,False,,247.438
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,gold,,passed,,2,False,False,,179.471
+M,D,A,pandas-dev__pandas.82fa2715.test_merge_antijoin.921feefe.lv1/S31,mutant,,passed,,2,False,False,,200.293
+M,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S15,passed,,1,False,True,,119.921
+M,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S20,passed,,1,False,True,,80.061
+M,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,control,S32,passed,,1,False,True,,103.98
+M,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,gold,,passed,,1,False,False,,154.161
+M,D,A,mlflow__mlflow.93dab383.test_genai_metrics.5f107830.lv1/S23,mutant,,passed,,1,False,False,,134.219
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,control,S38,passed,,2,False,True,,27.426
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,gold,,passed,,2,False,True,,108.27
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S36,mutant,,passed,,2,False,True,,25.965
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S10,passed,,4,False,True,,43.899
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S11,passed,,4,False,True,,18.102
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,control,S12,passed,,4,False,True,,27.644
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,gold,,passed,,4,False,True,,51.396
+M,D,A,pypa__hatch.ff4b4040.test_fmt.782c88a8.lv1/S25,mutant,,passed,,4,False,True,,35.715
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S19,passed,,3,False,True,,27.274
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,control,S21,passed,,3,False,True,,24.459
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,gold,,passed,,3,False,True,,31.145
+M,D,B,pydantic__pydantic.e1dcaf9e.test_pipeline.c9b08962.lv1/S20,mutant,,passed,,3,False,True,,26.012

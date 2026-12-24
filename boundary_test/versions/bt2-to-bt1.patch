@@ -1,0 +1,232 @@
+--- api.py
++++ api.py
+@@ -11,7 +11,7 @@
+ PROFILE = os.getenv('BT_PROFILE', 'login')
+ LIMIT = 80
+ DEADLINE = 2400
+-VERSION = 'bt2'
++VERSION = 'bt1'
+ 
+ 
+ def dump(path, obj):
+--- policy.py
++++ policy.py
+@@ -9,7 +9,7 @@
+ 
+ 
+ def quote_in(s, text):
+-    norm = lambda t: ' '.join(str(t).replace(chr(96),'').split())
++    norm = lambda t: ' '.join(str(t).lower().split())
+     return bool(s and isinstance(s,str) and norm(s) and norm(s) in norm(text))
+ 
+ 
+@@ -69,15 +69,13 @@
+ 
+ 
+ def fingerprint(r):
+-    return tuple(str(r.get(k)) for k in ('x','positions','kwargs','target','calls','after'))
++    return tuple(str(r.get(k)) for k in ('x','target','calls','after'))
+ 
+ 
+ def gaps(rows, grades):
+     out = {}
+     for k, row in rows.items():
+         tag = grades.get(k,{}).get('label')
+-        if row.get('duplicate'):
+-            continue
+         if tag=='VIOLATED' and row['state'] in ACCEPT:
+             out[k]='false_accept'
+         if tag=='SUPPORTED' and row['state']=='fail':
+--- search.py
++++ search.py
+@@ -16,16 +16,13 @@
+ Do not fabricate output or derive expected values from source. Return a JSON list of 0-2
+ distinct items {quote: exact nonempty requirement substring, anchor: existing zero-based
+ case number for immutable pure single-return calls or null, why: one concrete contrast,
+-necessary: optional Python boolean expression over args, kwargs and return y. Use indexing,
+-comparisons or boolean connectives only. State only a directly required condition, else null,
+ factory: Python source defining ONLY def build_cases(): yielding one fresh legal dict}.
+ Use draft globals, imports inside factory OK. No target calls, assertions, edits or expected
+ values in factory. Prioritize one minimal plausible oversight, no gratuitous examples."""
+ JUDGE = """No tools. Judge each supplied observation only against R and its input contract.
+ Consider all applicable clauses. SUPPORTED requires full evidence or explicit permission;
+ satisfying one necessary condition is insufficient. VIOLATED needs one explicit contradiction.
+-Verify each argument at its exact zero-based position against kwargs. Never silently swap
+-positions. If setup, effect, interaction, exception, result or validity cannot be determined from the
++If setup, effect, interaction, exception, result or validity cannot be determined from the
+ facts, use UNDETERMINED. INAPPLICABLE only for demonstrably invalid setup. An internal
+ caught exception need not have escaped. The observations can be hypothetical. Do not infer
+ their truth from what an implementation did. Reply as a JSON object keyed by observation ID,
+@@ -84,7 +81,7 @@
+ 
+ 
+ def visible(rows):
+-    return {k:{name:r[name] for name in ('x','positions','kwargs','target','calls','after') if name in r}
++    return {k:{name:r[name] for name in ('x','target','calls','after') if name in r}
+             for k,r in rows.items() if r.get('state') in KNOWN}
+ 
+ 
+@@ -132,9 +129,6 @@
+                 rows[k]=v
+                 seen.add(fingerprint(v))
+         grades = judge(b,task,rows)
+-        for k,v in rows.items():
+-            if v.get('fact') is False and grades.get(k,{}).get('label')=='SUPPORTED':
+-                v['conflict'] = grades.pop(k)
+         return dict(attempt=True,probes=probes,rows=rows,grades=grades,gaps=gaps(rows,grades))
+     plan = cache(folder,'boundary',start['events'],boundary)
+     def revision(b,panel,mode,reason=''):
+@@ -160,9 +154,6 @@
+         data = dict(**task,code=code,execution=rows,hypotheses=grades,
+                     contrasts=probes,gaps=panel['gaps'],challenge=reason)
+         candidate, why = apply(code,query(b,EDIT+'\n'+objective,data))
+-        if why in ('ambiguous edit','invalid edit') and b.left()>=6:
+-            data['edit_error'] = why+'. Use a shorter unique unchanged substring as anchor.'
+-            candidate, why = apply(code,query(b,EDIT+'\n'+objective,data))
+         out['reason'] = why
+         if candidate==code:
+             return out
+--- observe.py
++++ observe.py
+@@ -12,14 +12,13 @@
+ import types
+ from pathlib import Path
+ 
+-MAX_CASES = 48
++MAX_CASES = 24
+ FILE = '<test>'
+ 
+ 
+ def short(value, n=400):
+     try:
+         text = re.sub('0x[0-9a-fA-F]{6,}', '<addr>', repr(value))
+-        text = re.sub(r" id='[0-9]{7,}'", " id='<id>'", text)
+         return text if len(text)<=n else text[:n//2]+'...'+text[-n//2:]
+     except Exception:
+         return '<unprintable>'
+@@ -61,23 +60,6 @@
+     return all(map(immutable,case['args'])) and all(map(immutable,case['kwargs'].values()))
+ 
+ 
+-def local_fact(expr, case, y):
+-    """A model-proposed necessary condition is a hypothesis, never a full oracle."""
+-    if not expr or len(y)!=1 or not plain(case):
+-        return None
+-    try:
+-        tree = ast.parse(expr,mode='eval')
+-        if not all(isinstance(n,(ast.Expression,ast.Name,ast.Load,ast.Compare,ast.cmpop,
+-                ast.Subscript,ast.Constant,ast.Slice,ast.BoolOp,ast.boolop,ast.Tuple,
+-                ast.UnaryOp,ast.Not,ast.USub,ast.IfExp)) for n in ast.walk(tree)):
+-            return None
+-        data = dict(args=tuple(case['args']),kwargs=case['kwargs'],y=y[0])
+-        answer = eval(compile(tree,'<constraint>','eval'),{'__builtins__':{}},data)
+-        return answer if type(answer) is bool else None
+-    except Exception:
+-        return None
+-
+-
+ def real(m, case, code, y):
+     """Observe without changing binding or suppressing failures. Capture before/after separately."""
+     hits, calls, stack = [], [], {}
+@@ -87,14 +69,8 @@
+     name = str(getattr(t,'__module__',''))+'.'+getattr(t,'__qualname__',type(t).__name__)
+     sites = {n.lineno for n in ast.walk(ast.parse(code)) if isinstance(n,ast.Assert)}
+     lines = code.splitlines()
+-    args = case['args']
+-    row = dict(x=short(case), target=name, calls=calls, state='pass',
+-               positions={str(i):short(v,220) for i,v in enumerate(args[:6])},
+-               kwargs=short(case['kwargs'],300))
+-    checks = []
++    row = dict(x=short(case), target=name, calls=calls, state='pass')
+     def watch(frame,event,arg):
+-        if event=='call' and frame.f_code.co_name.startswith('assert') and frame.f_back and frame.f_back.f_code.co_filename==FILE:
+-            checks.append([frame.f_back.f_lineno,frame.f_code.co_name])
+         if frame.f_code is target_code:
+             if event=='call':
+                 block = {}
+@@ -105,10 +81,6 @@
+             elif event=='return' and id(frame) in stack:
+                 block = stack.pop(id(frame))
+                 block['y'] = short(arg)
+-                if isinstance(t,type):
+-                    receiver = frame.f_locals.get('self')
+-                    if receiver is not None and hasattr(receiver,'__dict__'):
+-                        block['post'] = short(vars(receiver),360)
+                 if immutable(arg) and 'exc' not in block:
+                     y.append(arg)
+             return watch
+@@ -124,10 +96,9 @@
+     except BaseException as e:
+         sys.settrace(prev)
+         tb = traceback.extract_tb(e.__traceback__)[-1]
+-        test_assert = tb.filename==FILE or (checks and tb.name==checks[-1][1])
+         row.update(error=short(e,240), at=tb.filename+':'+str(tb.lineno),
+                    line=lines[tb.lineno-1].strip()[:280] if tb.filename==FILE else tb.line,
+-                   state='fail' if isinstance(e,AssertionError) and test_assert else 'error')
++                   state='fail' if isinstance(e,AssertionError) and tb.filename==FILE else 'error')
+         frames = list(traceback.walk_tb(e.__traceback__))
+         for frame,_ in reversed(frames):
+             if frame.f_code.co_filename==FILE:
+@@ -135,19 +106,18 @@
+                 break
+     finally:
+         sys.settrace(prev)
+-    row['checks'] = checks[:30]
+-    row['hit'] = sorted(set(hits+[line for line,_ in checks]))
++    row['hit'] = sorted(set(hits))
+     row['unreached'] = sorted(sites-set(hits))
+     if short(case)!=row['x']:
+         row['after'] = short(case)
+-    if row['state']=='pass' and not row['hit']:
++    if row['state']=='pass' and not hits:
+         row['state']='no_assert'
+     if len(calls)>3:
+         row['calls'] = calls[:2]+[{'omitted':len(calls)-3}]+calls[-1:]
+     return row
+ 
+ 
+-def one(code, source, index, probe=None, anchor=None, condition=None):
++def one(code, source, index, probe=None, anchor=None):
+     m = module(code,'bt_certificate')
+     base = module(source,'bt_factory') if source and source!=code else m
+     if probe:
+@@ -162,11 +132,7 @@
+         if case is None:
+             return dict(state='end')
+         if anchor is None:
+-            y = []
+-            result = real(m,case,code,y)
+-            if condition and len(result['calls'])==1 and 'after' not in result:
+-                result['fact'] = local_fact(condition, case, y)
+-            return result
++            return real(m,case,code,[])
+         # Conservative off-line domain. No exception objects, mutable outputs, receiver
+         # state, side effects inferred from inputs, or chained invocations.
+         if not plain(case) or not inspect.isfunction(m.target):
+@@ -196,7 +162,6 @@
+         if len(count)!=1 or 'after' in r or r['state']=='error':
+             return dict(state='unsupported')
+         r.update(target=a['target'], calls=a['calls'], donor=before, offline=True)
+-        r['fact'] = local_fact(condition,case,y)
+         return r
+ 
+ 
+@@ -244,17 +209,11 @@
+             if data['state']=='unavailable':
+                 break
+     for k,p in enumerate(probes):
+-        opts = dict(code=code,source=source or code,index=0,probe=p['factory'],condition=p.get('necessary'))
++        opts = dict(code=code,source=source or code,index=0,probe=p['factory'])
+         row = child(**opts)
+         results['p'+str(k)] = row
+         if row['state'] in ('pass','fail','no_assert') and isinstance(p.get('anchor'),int):
+             off = child(**opts,anchor=p['anchor'])
+-            if off.get('offline') and row['calls']==off['calls']:
+-                for j in range(3):
+-                    alt = child(**opts,anchor=j)
+-                    if alt.get('offline') and row['calls']!=alt['calls']:
+-                        off=alt
+-                        break
+             if off.get('offline') and (row['x']!=off['x'] or len(row['calls'])!=1
+                                       or row['calls']==off['calls'] or 'after' in row):
+                 off = dict(state='unsupported')

@@ -1,0 +1,188 @@
+--- api.py
++++ api.py
+@@ -11,7 +11,7 @@
+ PROFILE = os.getenv('BT_PROFILE', 'login')
+ LIMIT = 80
+ DEADLINE = 2400
+-VERSION = 'bt3'
++VERSION = 'bt2'
+ 
+ 
+ def dump(path, obj):
+--- policy.py
++++ policy.py
+@@ -69,25 +69,7 @@
+ 
+ 
+ def fingerprint(r):
+-    return tuple(str(r.get(k)) for k in ('x','positions','kwargs','target','calls','after','setup'))
+-
+-
+-def setup_failure(rows,logs):
+-    for row in rows.values():
+-        if row.get('state')!='unavailable':
+-            continue
+-        trace = row.get('trace','')
+-        last = trace.strip().splitlines()[-1:] or ['']
+-        if ('in build_cases' in trace and 'in build_cases' in logs and
+-            last[0] and last[0] in logs):
+-            return True
+-    return False
+-
+-
+-def collision(rows):
+-    return any(k.startswith('p') and v.get('duplicate') and
+-               ('<addr>' in v.get('x','') or '<id>' in v.get('x',''))
+-               for k,v in rows.items())
++    return tuple(str(r.get(k)) for k in ('x','positions','kwargs','target','calls','after'))
+ 
+ 
+ def gaps(rows, grades):
+--- search.py
++++ search.py
+@@ -5,7 +5,7 @@
+ from agent import HERE, SMOKE, execute
+ from api import Budget, dump
+ from policy import (ACCEPT, FAILURE, KNOWN, apply, change_summary, compare,
+-                    fingerprint, gaps, gate, judgments, parse, proposals, collision, setup_failure)
++                    fingerprint, gaps, gate, judgments, parse, proposals)
+ 
+ 
+ PLAN = """Find the smallest missing discrimination in this native test. Given one real behavior,
+@@ -84,7 +84,7 @@
+ 
+ 
+ def visible(rows):
+-    return {k:{name:r[name] for name in ('x','positions','kwargs','target','calls','after','setup') if name in r}
++    return {k:{name:r[name] for name in ('x','positions','kwargs','target','calls','after') if name in r}
+             for k,r in rows.items() if r.get('state') in KNOWN}
+ 
+ 
+@@ -115,7 +115,7 @@
+         return dict(rows=rows)
+     start = cache(folder,'initial',base['events'],initial)
+     native = start['rows']
+-    failed = any(r['state'] in FAILURE for r in native.values()) or setup_failure(native,base['logs'])
++    failed = any(r['state'] in FAILURE for r in native.values())
+     def boundary(b):
+         out = dict(probes=[],rows=native,grades={},gaps={},attempt=False)
+         if not native or b.left()<7:
+@@ -137,22 +137,6 @@
+                 v['conflict'] = grades.pop(k)
+         return dict(attempt=True,probes=probes,rows=rows,grades=grades,gaps=gaps(rows,grades))
+     plan = cache(folder,'boundary',start['events'],boundary)
+-    def refine(b):
+-        prior = plan['rows']
+-        if b.left()<7:
+-            return dict(rows=prior,detail=False)
+-        more = diagnose(b,env,code=code,probes=plan['probes'],detail=True)
+-        if set(more)!=set(prior) or any(v['state']!=prior[k]['state'] for k,v in more.items()):
+-            return dict(rows=prior,detail=False)
+-        seen = set()
+-        for k,v in more.items():
+-            if k.startswith(('p','r')) and fingerprint(v) in seen:
+-                v['duplicate']=True
+-            seen.add(fingerprint(v))
+-        return dict(rows=more,detail=True)
+-    if collision(plan['rows']):
+-        plan.update(cache(folder,'refine',plan['events'],refine))
+-        plan['gaps']=gaps(plan['rows'],plan['grades'])
+     def revision(b,panel,mode,reason=''):
+         rows, grades, probes = panel['rows'],panel['grades'],panel['probes']
+         out = dict(code=code, proposed=False, mode=mode, grades=grades, gaps=panel['gaps'])
+@@ -192,8 +176,7 @@
+         candidate = cand['code']
+         if candidate==code or b.left()<3:
+             return dict(out,reject=cand.get('reject','no candidate or budget'))
+-        after = diagnose(b,env,code=candidate,source=code,previous=True,probes=panel['probes'],
+-                         detail=panel.get('detail',False))
++        after = diagnose(b,env,code=candidate,source=code,previous=True,probes=panel['probes'])
+         out.update(after=after,candidate=candidate)
+         if not after:
+             return dict(out,reject='diagnostic unavailable')
+--- observe.py
++++ observe.py
+@@ -61,21 +61,6 @@
+     return all(map(immutable,case['args'])) and all(map(immutable,case['kwargs'].values()))
+ 
+ 
+-def fields(case):
+-    """Only on a repr collision. Do not invoke getters or serialize native object graphs."""
+-    out = {}
+-    for k,v in [*enumerate(case['args']),*case['kwargs'].items()]:
+-        try:
+-            attrs = object.__getattribute__(v,'__dict__')
+-            if type(attrs) is not dict:
+-                continue
+-            out[str(k)] = {str(key):short(val,140) for key,val in list(attrs.items())[:20]
+-                           if isinstance(key,str) and not key.startswith('__') and not callable(val)}
+-        except Exception:
+-            continue
+-    return out
+-
+-
+ def local_fact(expr, case, y):
+     """A model-proposed necessary condition is a hypothesis, never a full oracle."""
+     if not expr or len(y)!=1 or not plain(case):
+@@ -162,7 +147,7 @@
+     return row
+ 
+ 
+-def one(code, source, index, probe=None, anchor=None, condition=None, detail=False):
++def one(code, source, index, probe=None, anchor=None, condition=None):
+     m = module(code,'bt_certificate')
+     base = module(source,'bt_factory') if source and source!=code else m
+     if probe:
+@@ -177,11 +162,8 @@
+         if case is None:
+             return dict(state='end')
+         if anchor is None:
+-            setup = fields(case) if detail else None
+             y = []
+             result = real(m,case,code,y)
+-            if setup:
+-                result['setup'] = setup
+             if condition and len(result['calls'])==1 and 'after' not in result:
+                 result['fact'] = local_fact(condition, case, y)
+             return result
+@@ -238,7 +220,7 @@
+         return json.loads(f.read() or b'{}') or dict(state='unavailable',status=status)
+ 
+ 
+-def run(code, source='', probes=(), previous=False, only_probes=False, detail=False):
++def run(code, source='', probes=(), previous=False, only_probes=False):
+     results = {}
+     factories = [] if only_probes else [('n', code)]
+     if previous:
+@@ -253,7 +235,7 @@
+             pass
+     for prefix, factory in factories:
+         for i in range(MAX_CASES+1):
+-            data = child(code=code,source=factory,index=i,detail=detail)
++            data = child(code=code,source=factory,index=i)
+             if data['state']=='end':
+                 break
+             if i==MAX_CASES:
+@@ -262,7 +244,7 @@
+             if data['state']=='unavailable':
+                 break
+     for k,p in enumerate(probes):
+-        opts = dict(code=code,source=source or code,index=0,probe=p['factory'],condition=p.get('necessary'),detail=detail)
++        opts = dict(code=code,source=source or code,index=0,probe=p['factory'],condition=p.get('necessary'))
+         row = child(**opts)
+         results['p'+str(k)] = row
+         if row['state'] in ('pass','fail','no_assert') and isinstance(p.get('anchor'),int):
+--- run.py
++++ run.py
+@@ -175,10 +175,7 @@
+     cfg.output_dir = output/'unique'
+     cfg.output_dir.mkdir(exist_ok=True)
+     worker = ProofExecutor(cfg,runner)
+-    previous = [root/'score-smoke',root/'score-pilot',root/'score-dev',root/'score-rest']
+-    if args.tag=='fix' and args.split=='dev':
+-        previous.append(HERE/'runs/main'/args.group/'score-dev')
+-    for prev in previous:
++    for prev in [root/'score-smoke',root/'score-pilot',root/'score-dev',root/'score-rest']:
+         if prev==output:
+             continue
+         for a in args.arms:
