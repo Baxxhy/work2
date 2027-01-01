@@ -96,6 +96,16 @@ replace_once(
 
 replace_once(
     DST / "schedule.py",
+    "for n in ('worker.py','method.py','probe.py'):t.add(scripts/n,arcname=n)",
+    "for n in ('worker.py','method.py','probe.py','positive_control.py'):t.add(scripts/n,arcname=n)",
+)
+replace_once(
+    DST / "schedule.py",
+    "for n in ('worker.py','method.py','probe.py'):assert sha((scripts/n).read_bytes()) in out",
+    "for n in ('worker.py','method.py','probe.py','positive_control.py'):assert sha((scripts/n).read_bytes()) in out",
+)
+replace_once(
+    DST / "schedule.py",
     "order='G024 G036 G086 M042 M039'.split()",
     "order='G036'.split()",
 )
