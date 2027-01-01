@@ -42,6 +42,8 @@ Lite12 官方结果：
 python -B scripts/patch_runner.py
 python -B scripts/check_selector.py
 python -B scripts/test_select.py
+export OLD_LITE12_RUN=/path/to/Lite12-local-run
+export LITE12_ARCHIVE=/path/to/work2/20270101-145101-判据分歧实验-Lite12
 python -B scripts/prepare.py "$OLD_LITE12_RUN" "$LITE12_ARCHIVE"
 python -B scripts/schedule.py
 python -B verify.py
