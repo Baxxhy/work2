@@ -69,11 +69,21 @@ def matrix(rows,again):
   r['cost']=2 if k.startswith('x') else 1
   r['score']=len(r['pairs'])/r['cost']
 def select(rows):
+ # A disagreement is useful only when it exposes an error in the current
+ # draft check V0. Do not spend a revision slot confirming behavior V0
+ # already handles correctly.
  covered=set();keep=[]
  for _ in range(3):
-  pool=[r for r in rows if r['new'] and r.get('label') in ('Allowed','Forbidden') and set(r['pairs'])-covered]
+  pool=[
+   r for r in rows
+   if r.get('new') is True
+   and r.get('comparable') is True
+   and r.get('wrong') is True
+   and r.get('label') in ('Allowed','Forbidden')
+   and set(r.get('pairs',[]))-covered
+  ]
   if not pool:break
-  r=max(pool,key=lambda r:len(set(r['pairs'])-covered)/r['cost'])
+  r=max(pool,key=lambda r:len(set(r['pairs'])-covered)/max(r.get('cost',1),1))
   keep.append(r['id']);covered.update(r['pairs'])
  return keep
 def verify(req,r,raw):
@@ -158,10 +168,14 @@ def work(p,job,execute):
   for i,r in enumerate(sample):
    raw=audit['e'+str(i)];r.update(judgment=raw,label=verify(req,r,raw))
   consistency(rows)
-  keep=select(rows)
+  # Compute the draft error direction BEFORE selecting counterexamples.
+  # Forbidden + V0 Pass => missed violation; Allowed + V0 Reject => over-rejection.
   for r in rows:
    expected={'Allowed':'Pass','Forbidden':'Reject'}.get(r.get('label'))
-   r.update(expected=expected,wrong=bool(expected and expected!=r['V0']),selected=r['id'] in keep)
+   r.update(expected=expected,wrong=bool(expected and expected!=r.get('V0')))
+  keep=select(rows)
+  for r in rows:
+   r['selected']=r['id'] in keep
   save(p/'matrix.json',rows)
   evidence=[dict(id=r['id'],input=r['initial'],facts=r['facts'],verdicts=[r.get(k) for k in ('V0','V1','V2')],label=r['label'],reason=r['judgment'],factory=proposal.get(r['id'])) for r in sample if r['selected'] or (not r['new'] and r['expected'])]
   payload=dict(common,selected=keep,evidence=evidence,criteria=[d['meta1'],d['meta2']],plan=audit['plan'])
