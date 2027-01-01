@@ -1,0 +1,1 @@
+For phase initial, identify the minimal distinct obligations in the requirement. For each give the exact quote, precondition, necessary observable outcome, and a realistic pair of inputs that separates this behavior from a plausible shortcut. Include important unconstrained choices. Keep it compact.
