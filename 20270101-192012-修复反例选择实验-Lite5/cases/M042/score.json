@@ -1,0 +1,32 @@
+{
+ "B": {
+  "detect": false,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "assertion"
+  ]
+ },
+ "C": {
+  "detect": false,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "assertion"
+  ]
+ }
+}

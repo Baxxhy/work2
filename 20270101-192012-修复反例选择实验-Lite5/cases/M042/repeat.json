@@ -1,0 +1,188 @@
+{
+ "x1": {
+  "id": "x1",
+  "key": "a138b65dc0db506e19e197b71a0d5ba73068419d839ea3779544ecb2f30616aa",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.11, 0.22, 0.88, 0.77]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "tight",
+      "extent": "(0.11, 0.77, 0.88, 0.22)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [],
+    "error": null,
+    "kwargs": {
+     "engine": "tight",
+     "extent": [
+      0.11,
+      0.22,
+      0.88,
+      0.77
+     ]
+    },
+    "messages": [],
+    "receiver_layout": {},
+    "result_is_receiver": false,
+    "result_layout": {
+     "engine": "tight",
+     "extent": [
+      0.11,
+      0.77,
+      0.88,
+      0.22
+     ]
+    }
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject"
+ },
+ "x3": {
+  "id": "x3",
+  "key": "d28500ad3d4365eb429827d10be688292ad92236057415ec0aedc8515e438dca",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.3, 0.1, 0.7, 0.9]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "none",
+      "extent": "(0.3, 0.1, 0.7, 0.9)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [],
+    "error": null,
+    "kwargs": {
+     "engine": "none",
+     "extent": [
+      0.3,
+      0.1,
+      0.7,
+      0.9
+     ]
+    },
+    "messages": [],
+    "receiver_layout": {},
+    "result_is_receiver": false,
+    "result_layout": {
+     "engine": "none",
+     "extent": [
+      0.3,
+      0.1,
+      0.7,
+      0.9
+     ]
+    }
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject"
+ },
+ "x2": {
+  "id": "x2",
+  "key": "be50dd74a35d2ccff0a4a166479f6eb9f23ec220820a11c3c971bb5ba7177a81",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.11, 0.22, 0.88, 0.77]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "constrained",
+      "extent": "(0.11, 0.22, 0.88, 0.77)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [],
+    "error": null,
+    "kwargs": {
+     "engine": "constrained",
+     "extent": [
+      0.11,
+      0.22,
+      0.88,
+      0.77
+     ]
+    },
+    "messages": [],
+    "receiver_layout": {},
+    "result_is_receiver": false,
+    "result_layout": {
+     "engine": "constrained",
+     "extent": [
+      0.11,
+      0.22,
+      0.88,
+      0.77
+     ]
+    }
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject"
+ }
+}

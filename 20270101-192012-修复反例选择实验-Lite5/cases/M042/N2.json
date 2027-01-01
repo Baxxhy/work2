@@ -1,0 +1,30 @@
+{
+ "reply": {
+  "e0": "Unknown||The tight-engine result stores bottom/top in reversed order, but the requirement allows exact results to vary across engines and does not specify the stored representation.",
+  "e1": "Allowed|Boundaries of the plot layout, in fractions of the figure size.|The constrained-engine result retains the supplied extent; the requirement allows engine-dependent exact results.",
+  "e2": "Allowed|Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|The none-engine result retains the supplied extent, consistent with the stated distinction.",
+  "e3": "Unknown||The requirement describes extent semantics but does not specify behavior for a null engine value; the observation alone cannot establish compliance.",
+  "e4": "Unknown||The requirement does not state whether a null engine is equivalent to `engine=\"none\"` or specify the full-figure extent’s expected result.",
+  "e5": "Unknown||The requirement does not specify behavior for a null engine value; retaining the supplied extent does not resolve its semantics.",
+  "e6": "Allowed|Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|The none-engine result retains the supplied extent, consistent with the stated distinction.",
+  "e7": "Allowed|Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|The none-engine result retains the supplied full-figure extent.",
+  "e8": "Allowed|Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|The none-engine result retains the supplied extent, consistent with the stated distinction.",
+  "e9": "Allowed|Boundaries of the plot layout, in fractions of the figure size.|The constrained-engine result retains the supplied extent; exact results may vary across engines.",
+  "e10": "Allowed|Boundaries of the plot layout, in fractions of the figure size.|The constrained-engine result retains the supplied full-figure extent; exact results may vary across engines.",
+  "e11": "Allowed|Boundaries of the plot layout, in fractions of the figure size.|The constrained-engine result retains the supplied extent; exact results may vary across engines.",
+  "plan": "Test valid ordered extents with the stated engine modes, checking the documented coordinate meaning and the distinction about axis decorations for `engine=\"none\"`. Exact layout outcomes may vary by engine. The requirement does not define null-engine semantics or the representation of the returned extent, so those observations cannot be judged conclusively."
+ },
+ "cost": {
+  "input": 11162,
+  "output": 745,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 18.47
+ },
+ "start": 1798802543.7751439,
+ "end": 1798802562.64686,
+ "host": "4x3090",
+ "attempt": 0
+}

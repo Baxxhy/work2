@@ -1,0 +1,6 @@
+﻿case,slot,host,proposed,new_comparable,split,old_select,selected,A_faith,A_detect,A_alarm,A_summary,B_faith,B_detect,B_alarm,B_summary,C_faith,C_detect,C_alarm,C_summary,B_replay_fixed,B_replay_regressed,C_replay_fixed,C_replay_regressed
+G024,0ba8f651df25,4x3090,3,3,0,,,0,1,1,对照误拒,0,1,1,对照误拒,0,1,1,对照误拒,0,0,0,0
+G036,f3f16b1a0f91,qmx,2,0,0,,,0,0,1,漏检、对照误拒,1,1,0,通过,1,1,0,通过,0,0,0,0
+M042,21968104b5aa,4x3090,3,3,3,x2,,0,0,1,漏检、原版误拒、对照误拒,0,0,1,漏检、原版误拒、对照误拒,0,0,1,漏检、原版误拒、对照误拒,0,0,0,0
+M039,bbbe8954ced2,qmx,3,1,1,x2,,1,1,0,通过,1,1,0,通过,1,1,0,通过,0,0,0,0
+G086,d1dde105cf27,local,3,1,0,,,0,0,0,漏检,0,0,0,漏检,0,0,0,漏检,0,0,0,0

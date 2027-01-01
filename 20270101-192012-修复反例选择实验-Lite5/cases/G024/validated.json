@@ -1,0 +1,13 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'result_is_none': result is None, 'error': None if error is None else type(error).__name__, 'messages': list(messages)}",
+  "v1": "def v1(o):\n    t, r = o['args']\n    return o['error'] is None and bool(o['messages']) == (t is not None and r is not None and r < t)",
+  "v2": "def v2(o):\n    t, r = o['args']\n    return None if r is not None else o['error'] is None and not o['messages']",
+  "x1": "def make():\n    return {'args': (3, 1), 'kwargs': {}}",
+  "x2": "def make():\n    return {'args': (4, 2), 'kwargs': {}}",
+  "x3": "def make():\n    return {'args': (None, 5), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "retry_timeout_seconds (int | None): Maximum time in seconds to spend on all retry attempts combined. If None, no retry timeout validation is performed.",
+ "actual_V0": "def check_case(case):\n    timeout, retry = case['args']\n    with warnings.catch_warnings(record=True) as caught:\n        warnings.simplefilter('always')\n        try:\n            target(*case['args'], **case['kwargs'])\n        except Exception as exc:\n            raise AssertionError('validation must not raise for the specified timeout values') from exc\n    expected = timeout is not None and retry is not None and (retry < timeout)\n    assert bool(caught) == expected"
+}

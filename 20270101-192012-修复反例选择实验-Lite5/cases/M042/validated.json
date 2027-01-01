@@ -1,0 +1,15 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    p = case[\"args\"][0]\n    return {\"args\": case[\"args\"][1:], \"kwargs\": case[\"kwargs\"], \"result_is_receiver\": result is p, \"receiver_layout\": p._layout_spec, \"result_layout\": getattr(result, \"_layout_spec\", None), \"error\": None if error is None else type(error).__name__, \"messages\": messages}",
+  "v1": "def v1(o):\n    if \"extent\" not in o[\"kwargs\"] or o[\"error\"] is not None: return None\n    return o[\"receiver_layout\"].get(\"extent\") == o[\"kwargs\"][\"extent\"]",
+  "v2": "def v2(o):\n    if \"extent\" not in o[\"kwargs\"] or o[\"error\"] is not None: return None\n    e=o[\"kwargs\"][\"extent\"]\n    expected=(e[0],e[3],e[2],e[1]) if o[\"kwargs\"].get(\"engine\") == \"tight\" else e\n    return o[\"receiver_layout\"].get(\"extent\") == expected",
+  "x1": "def make():\n    return {'args': (Plot(),), 'kwargs': {'engine':'tight','extent':(0.11,0.22,0.88,0.77)}}",
+  "x2": "def make():\n    return {'args': (Plot(),), 'kwargs': {'engine':'constrained','extent':(0.11,0.22,0.88,0.77)}}",
+  "x3": "def make():\n    return {'args': (Plot(),), 'kwargs': {'engine':'none','extent':(0.3,0.1,0.7,0.9)}}"
+ },
+ "errors": {
+  "v2_meta": "Untrusted rationale. Use full R, never treat as label."
+ },
+ "requirement": "Parameters: extent : (left, bottom, right, top) - Boundaries of the plot layout, in fractions of the figure size. Takes effect through the layout engine; exact results will vary across engines. Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.",
+ "actual_V0": "def check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('layout must accept a valid extent and engine') from exc\n    if 'extent' in case['kwargs']:\n        extent = case['kwargs']['extent']\n        engine = case['kwargs'].get('engine')\n        expected = (extent[0], extent[3], extent[2], extent[1]) if engine == 'tight' else extent\n        assert result._layout_spec.get('extent') == expected"
+}

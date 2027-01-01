@@ -1,0 +1,384 @@
+{
+ "G024": {
+  "matrix_hash": "7f43d5dc657beb3ea5691425275cf13fe4754968896fb13aebfd732f5fae43a1",
+  "before": [],
+  "after": [],
+  "rows": []
+ },
+ "G036": {
+  "matrix_hash": "a0199aaaa246e6bc8b7bf29e8e76f166ba049c069f2c8875025177cbe1b2aaab",
+  "before": [],
+  "after": [],
+  "rows": [
+   {
+    "id": "a0",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   }
+  ]
+ },
+ "M042": {
+  "matrix_hash": "9ac90ca67e02a08cc887b2ad6a3933b9e894cd0fbfc3c2b06d05615ed47c56d6",
+  "before": [
+   "x2"
+  ],
+  "after": [],
+  "rows": [
+   {
+    "id": "a0",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a1",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a2",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a3",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a4",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a5",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a6",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a7",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a8",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a9",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": null,
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a10",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": null,
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a11",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": null,
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a12",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": null,
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "x1",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 2
+   },
+   {
+    "id": "x2",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 2
+   },
+   {
+    "id": "x3",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Allowed",
+    "wrong": false,
+    "cost": 2
+   }
+  ]
+ },
+ "M039": {
+  "matrix_hash": "804a9968c8ef48630fac34e4ccfaebb044c97e1f9a5dd64eea1c08a671cc7fdf",
+  "before": [
+   "x2"
+  ],
+  "after": [],
+  "rows": [
+   {
+    "id": "a0",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a1",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a2",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a3",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a4",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "x2",
+    "new": true,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 2
+   }
+  ]
+ },
+ "G086": {
+  "matrix_hash": "c54b6682ffe251140235c9ec07df66acc27310eb3bb70133cfe4ddd31b8e62ff",
+  "before": [],
+  "after": [],
+  "rows": []
+ }
+}

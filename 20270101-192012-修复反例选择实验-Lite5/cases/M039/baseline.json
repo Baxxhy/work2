@@ -1,0 +1,14 @@
+{
+ "case": "M039",
+ "category": "DP",
+ "project": "mwaskom__seaborn",
+ "spec": "S65",
+ "sha": "370375703caeaa76705587ca3d982ed8706d38870f0a313ed2f9b95c53617048",
+ "net": 18714.0,
+ "faith": true,
+ "detect": true,
+ "cross": false,
+ "gold": false,
+ "missing": false,
+ "broken": false
+}

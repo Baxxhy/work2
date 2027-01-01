@@ -1,0 +1,30 @@
+{
+ "B": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed"
+  ]
+ },
+ "C": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed"
+  ]
+ }
+}

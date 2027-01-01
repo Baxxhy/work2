@@ -1,0 +1,25 @@
+{
+ "verified_login": true,
+ "cli": "codex-cli 0.167.2",
+ "transport_sha": "bb8341910a4c5fe2e365eaefdd6dddd95c6eb1d355c2899dd46fe4616d22943e",
+ "calls": [
+  {
+   "input": 5981,
+   "output": 15,
+   "cached": 0,
+   "text_only": true,
+   "model": "gpt-6-luna",
+   "effort": "medium",
+   "seconds": 3.41
+  },
+  {
+   "input": 6005,
+   "output": 15,
+   "cached": 5978,
+   "text_only": true,
+   "model": "gpt-6-luna",
+   "effort": "medium",
+   "seconds": 2.12
+  }
+ ]
+}

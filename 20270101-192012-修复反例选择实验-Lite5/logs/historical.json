@@ -1,0 +1,294 @@
+{
+ "G024": {
+  "matrix_hash": "2b53afac1f37d77f3a3e26b9ba6a2f9591b5fb00ff16cc71943a23afc5f6151a",
+  "before": [],
+  "after": [],
+  "rows": [
+   {
+    "id": "x2",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 2
+   },
+   {
+    "id": "x3",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 2
+   }
+  ]
+ },
+ "G036": {
+  "matrix_hash": "a7e2f8d182a78760196d366be01d7d8eb6bcbebb2f625e758f6428a5bf909b32",
+  "before": [],
+  "after": [],
+  "rows": [
+   {
+    "id": "a0",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "x3",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V1",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 2
+   }
+  ]
+ },
+ "M042": {
+  "matrix_hash": "8d1da6bd7fa1f35ea64fa526bd8ded9fb59a0c4ecd006fce2c0b90ea322165a0",
+  "before": [],
+  "after": [],
+  "rows": [
+   {
+    "id": "a9",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": true,
+    "cost": 1
+   },
+   {
+    "id": "a10",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": true,
+    "cost": 1
+   },
+   {
+    "id": "a11",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Reject",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V1",
+     "V0-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": true,
+    "cost": 1
+   }
+  ]
+ },
+ "M039": {
+  "matrix_hash": "1d35be17afbff2a8ac1955d3d02c406214cd782a333fb7d75ad093e8594282dc",
+  "before": [
+   "x2"
+  ],
+  "after": [],
+  "rows": [
+   {
+    "id": "a0",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a1",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a2",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a3",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a4",
+    "new": false,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "x2",
+    "new": true,
+    "comparable": true,
+    "V0": "Reject",
+    "V1": "Reject",
+    "V2": "Pass",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Forbidden",
+    "wrong": false,
+    "cost": 2
+   }
+  ]
+ },
+ "G086": {
+  "matrix_hash": "641c8e7141d1557a36060bf29e39148b1619596a2e28d5f3444f142ff934b385",
+  "before": [],
+  "after": [],
+  "rows": [
+   {
+    "id": "a3",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "a6",
+    "new": false,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 1
+   },
+   {
+    "id": "x1",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 2
+   },
+   {
+    "id": "x3",
+    "new": true,
+    "comparable": true,
+    "V0": "Pass",
+    "V1": "Pass",
+    "V2": "Reject",
+    "pairs": [
+     "V0-V2",
+     "V1-V2"
+    ],
+    "label": "Unknown",
+    "wrong": false,
+    "cost": 2
+   }
+  ]
+ }
+}

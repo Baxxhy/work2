@@ -1,0 +1,11 @@
+{
+ "reply": {
+  "reason": "草稿抓住了“返回副本”义务，但额外检查数据和 facet 属性相等，属于要求未规定的内部细节；执行记录显示可见实现返回原对象，这与固定要求冲突，不能据此放宽检查。",
+  "code": "def check_case(case):\n    receiver = case[\"args\"][0]\n    prior = dict(receiver._shares)\n    result = target(*case[\"args\"], **case[\"kwargs\"])\n    assert isinstance(result, Plot)\n    assert result is not receiver\n    assert receiver._shares == prior\n    expected = dict(prior)\n    expected.update(case[\"kwargs\"])\n    assert result._shares == expected\n",
+  "extra1": "",
+  "extra2": "",
+  "extra3": ""
+ },
+ "reuse": "B3",
+ "cost": null
+}

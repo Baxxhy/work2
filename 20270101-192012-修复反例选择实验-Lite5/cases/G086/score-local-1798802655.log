@@ -1,0 +1,5 @@
+tmpfs sha256:9d7284aee292a93504b845885e6e47b9af621f37f23f1f1609ba6c9d3fd667f3 61440
+tmpfs sha256:9d7284aee292a93504b845885e6e47b9af621f37f23f1f1609ba6c9d3fd667f3 61440
+tmpfs sha256:9d7284aee292a93504b845885e6e47b9af621f37f23f1f1609ba6c9d3fd667f3 61440
+scored G B 3 {'certs': 1, 'detected': 0, 'gold_firings': 0, 'cross_firings': 0, 'valid': 0, 'sound': 0, 'scorable': 1, 'broken': 0, 'missing': 0}
+scored G C 3 {'certs': 1, 'detected': 0, 'gold_firings': 0, 'cross_firings': 0, 'valid': 0, 'sound': 0, 'scorable': 1, 'broken': 0, 'missing': 0}

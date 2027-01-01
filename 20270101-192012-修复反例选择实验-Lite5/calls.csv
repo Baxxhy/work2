@@ -1,0 +1,16 @@
+﻿case,host,stage,net,input,output,cached,text_only,model,effort,seconds
+G024,4x3090,N1,8056,7446,610,0,True,gpt-6-luna,medium,16.46
+G024,4x3090,N2,7876,7559,317,0,True,gpt-6-luna,medium,11.01
+G024,4x3090,B3,7289,7058,231,0,True,gpt-6-luna,medium,10.01
+G036,qmx,N1,10572,9856,716,0,True,gpt-6-luna,medium,15.92
+G036,qmx,N2,9494,9419,75,0,True,gpt-6-luna,medium,4.08
+G036,qmx,B3,9754,9468,286,0,True,gpt-6-luna,medium,9.06
+M042,4x3090,N1,10135,9318,817,0,True,gpt-6-luna,medium,19.98
+M042,4x3090,N2,11907,11162,745,0,True,gpt-6-luna,medium,18.47
+M042,4x3090,B3,9309,8930,379,0,True,gpt-6-luna,medium,14.07
+M039,qmx,N1,11583,10984,599,0,True,gpt-6-luna,medium,14.13
+M039,qmx,N2,11387,11006,381,0,True,gpt-6-luna,medium,10.17
+M039,qmx,B3,10873,10596,277,0,True,gpt-6-luna,medium,8.09
+G086,local,N1,14094,13483,611,0,True,gpt-6-luna,medium,16.45
+G086,local,N2,13663,13320,343,0,True,gpt-6-luna,medium,20.55
+G086,local,B3,13197,13095,102,0,True,gpt-6-luna,medium,7.34

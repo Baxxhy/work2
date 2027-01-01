@@ -1,0 +1,11 @@
+{
+ "reply": {
+  "reason": "草稿的核心断言覆盖了 tight 的坐标顺序转换；执行记录仅显示部分用例通过，且没有证明实际布局渲染结果。需求明确说明结果依赖布局引擎，因此不应断言渲染边界。保留 extent 写入检查，并移除吞掉异常的逻辑，让调用或校验失败正常暴露。",
+  "code": "def check_case(case):\n    result = target(*case['args'], **case['kwargs'])\n    kwargs = case['kwargs']\n    if 'extent' in kwargs:\n        extent = kwargs['extent']\n        expected = (extent[0], extent[3], extent[2], extent[1]) if kwargs.get('engine') == 'tight' else extent\n        assert result._layout_spec.get('extent') == expected\n",
+  "extra1": "",
+  "extra2": "",
+  "extra3": ""
+ },
+ "reuse": "B3",
+ "cost": null
+}

@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "if \"extent\" in case[\"kwargs\"]: ... expected = (extent[0], extent[3], extent[2], extent[1]) if engine == \"tight\" else extent ... assert result._layout_spec.get(\"extent\") == expected|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta1": "extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|layout called with extent|result._layout_spec extent|accepts any valid extent and preserves its order for every engine|rejects or transforms any valid extent|semantic difference",
+  "meta2": "if engine == \"tight\": new._layout_spec[\"extent\"] = (extent[0], extent[3], extent[2], extent[1])|engine is \"tight\" and extent supplied|result._layout_spec extent|accepts by swapping bottom and top only for tight|rejects or does not swap|semantic difference",
+  "observe": "def observe(case, result, error, messages):\n    p = case[\"args\"][0]\n    return {\"args\": case[\"args\"][1:], \"kwargs\": case[\"kwargs\"], \"result_is_receiver\": result is p, \"receiver_layout\": p._layout_spec, \"result_layout\": getattr(result, \"_layout_spec\", None), \"error\": None if error is None else type(error).__name__, \"messages\": messages}",
+  "v1": "def v1(o):\n    if \"extent\" not in o[\"kwargs\"] or o[\"error\"] is not None: return None\n    return o[\"receiver_layout\"].get(\"extent\") == o[\"kwargs\"][\"extent\"]",
+  "v2": "def v2(o):\n    if \"extent\" not in o[\"kwargs\"] or o[\"error\"] is not None: return None\n    e=o[\"kwargs\"][\"extent\"]\n    expected=(e[0],e[3],e[2],e[1]) if o[\"kwargs\"].get(\"engine\") == \"tight\" else e\n    return o[\"receiver_layout\"].get(\"extent\") == expected",
+  "why1": "extent=(0.11,0.22,0.88,0.77), engine='tight'; operation layout; V0/V1/V2; expected stored=(0.11,0.77,0.88,0.22), V0 accepts, V1 rejects, V2 accepts because V0 asserts tight-specific swap.",
+  "x1": "def make():\n    return {'args': (Plot(),), 'kwargs': {'engine':'tight','extent':(0.11,0.22,0.88,0.77)}}",
+  "why2": "extent=(0.11,0.22,0.88,0.77), engine='constrained'; operation layout; V0/V1/V2; expected stored unchanged, V0, V1, and V2 accept; scene checks engine distinction and does not diverge.",
+  "x2": "def make():\n    return {'args': (Plot(),), 'kwargs': {'engine':'constrained','extent':(0.11,0.22,0.88,0.77)}}",
+  "why3": "extent=(0.3,0.1,0.7,0.9), engine='none'; operation layout; V0/V1/V2; expected stored unchanged, all accept; alternate legal extent values are in-range and ordered.",
+  "x3": "def make():\n    return {'args': (Plot(),), 'kwargs': {'engine':'none','extent':(0.3,0.1,0.7,0.9)}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 9318,
+  "output": 817,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 19.98
+ },
+ "start": 1798802507.761447,
+ "end": 1798802529.0386071,
+ "host": "4x3090",
+ "attempt": 0
+}

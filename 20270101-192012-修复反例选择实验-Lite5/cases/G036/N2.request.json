@@ -1,0 +1,17 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.",
+  "signature": "def _repr_html_(self) -> str:",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [{\"axes.autolimit_mode\": \"data\", \"axes.axisbelow\": true, \"axes.edgecolor\": \"white\", \"axes.facecolor\": \"#EAEAF2\", \"axes.formatter.limits\": \"[-5, 6]\", \"axes.formatter.min_exponent\": 0, \"axes.formatter.offset_threshold\": 4, \"axes.formatter.use_locale\": false, \"axes.formatter.use_mathtext\": false, \"axes.formatter.useoffset\": true, \"axes.grid\": true, \"axes.grid.axis\": \"both\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"<div style='height: 300px'>\\n<div style='border-style: inset; border-width: 2px'>\\n<table>\\n<tr><td>axes.autolimit_mode:</td><td style='text-align:left'>'data'</td></tr>\\n<tr><td>axes.axisbelow:</td><td style='text-align:left'>True</td></tr>\\n<tr><td>axes.edgecolor:</td><td style='text-align:left'>'white'</td></tr>\\n<tr><td>\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [{\"axes.autolimit_mode\": \"data\", \"axes.axisbelow\": true, \"axes.edgecolor\": \"white\", \"axes.facecolor\": \"#EAEAF2\", \"axes.formatter.limits\": [-5, 6], \"axes.formatter.min_exponent\": 0, \"axes.formatter.offset_threshold\": 4, \"axes.formatter.use_locale\": false, \"axes.formatter.use_mathtext\": false, \"axes.formatter.useoffset\": true, \"axes.grid\": true, \"axes.grid.axis\": \"both\", \"axes.grid.which\": \"major\", \"axes.labelcolor\": \".15\", \"axes.labelpad\": 4.0, \"axes.labelsize\": 12.0, \"axes.labelweight\": \"normal\", \"axes.linewidth\": 1.25, \"axes.prop_cycle\": \"cycler('color', [(0.2980392156862745, 0.4470588235294118, 0.6901960784313725), (0.8666666666666667, 0.5176470588235295, 0.3215686274509804), (0.3333333333333333, 0.6588235294117647, 0.40784313725490196), (0.7686274509803922, 0.3058823529411765, 0.3215686274509804), (0.5058823529411764, 0.4470588235294118, 0.7019607843137254), (0.5764705882352941, 0.47058823529"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "plan"
+ ]
+}

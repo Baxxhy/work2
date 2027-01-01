@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "\"<table>\" in result and \"</table>\" in result|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta1": "The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta2": "The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.|precondition|observable|accept iff|reject iff|semantic difference",
+  "observe": "def observe(case, result, error, messages):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'receiver': obj, 'result': result, 'is_receiver': result is obj if error is None else False, 'error': None if error is None else repr(error), 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None: return False\n    r=o['result']\n    return isinstance(r,str) and \"<div style='height: 300px'>\" in r and \"<div style='border-style: inset; border-width: 2px'>\" in r and r.startswith(\"<div style='height: 300px'>\") and r.rstrip().endswith('</div>')",
+  "v2": "def v2(o):\n    if o['error'] is not None: return False\n    r=o['result']\n    return isinstance(r,str) and \"<div style='height: 300px'>\" in r and \"<div style='border-style: inset; border-width: 2px'>\" in r and '<table>' in r and '</table>' in r and all(f\"<tr><td>{k}:</td><td style='text-align:left'>{v!r}</td></tr>\" in r for k,v in o['receiver'].items())",
+  "why1": "Empty ThemeConfig, call _repr_html_. V0/V1/V2: all accept if result matches the visible wrapper and rows; this is a baseline, not a divergence.",
+  "x1": "def make():\n    from seaborn._core.plot import ThemeConfig\n    return {'args': (ThemeConfig(),), 'kwargs': {}}",
+  "why2": "Empty ThemeConfig, call _repr_html_. V0 accepts the observed HTML including the empty table; V1 accepts the wrapper; V2 accepts because the item-row condition is vacuous. No distinct prediction is established.",
+  "x2": "def make():\n    from seaborn._core.plot import ThemeConfig\n    return {'args': (ThemeConfig(),), 'kwargs': {}}",
+  "why3": "",
+  "x3": "",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 9856,
+  "output": 716,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 15.92
+ },
+ "start": 1798802571.3541133,
+ "end": 1798802588.7298677,
+ "host": "qmx",
+ "attempt": 0
+}

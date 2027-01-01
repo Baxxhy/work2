@@ -1,0 +1,47 @@
+[
+ {
+  "phase": "score",
+  "case": "G024",
+  "host": "4x3090",
+  "start": 1798802655.6720734,
+  "attempt": 0,
+  "ok": true,
+  "end": 1798803059.4040306
+ },
+ {
+  "phase": "score",
+  "case": "G036",
+  "host": "qmx",
+  "start": 1798802655.6723647,
+  "attempt": 0,
+  "ok": true,
+  "end": 1798802783.1728637
+ },
+ {
+  "phase": "score",
+  "case": "G086",
+  "host": "local",
+  "start": 1798802655.6726766,
+  "attempt": 0,
+  "ok": true,
+  "end": 1798802751.0575795
+ },
+ {
+  "phase": "score",
+  "case": "M042",
+  "host": "4x3090",
+  "start": 1798802655.673124,
+  "attempt": 0,
+  "ok": true,
+  "end": 1798802754.6356525
+ },
+ {
+  "phase": "score",
+  "case": "M039",
+  "host": "qmx",
+  "start": 1798802655.674318,
+  "attempt": 0,
+  "ok": true,
+  "end": 1798802734.481201
+ }
+]

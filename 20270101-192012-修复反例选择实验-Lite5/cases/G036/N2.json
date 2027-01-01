@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "e0": "Unknown||The observation is truncated and does not establish whether the method uses _html_table or applies consistent styling.",
+  "plan": "Test that valid calls use _html_table for rows and apply consistent styling. This single truncated observation cannot establish helper usage or styling consistency; do not infer either from the rendered prefix."
+ },
+ "cost": {
+  "input": 9419,
+  "output": 75,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 4.08
+ },
+ "start": 1798802593.6034102,
+ "end": 1798802598.24169,
+ "host": "qmx",
+ "attempt": 0
+}

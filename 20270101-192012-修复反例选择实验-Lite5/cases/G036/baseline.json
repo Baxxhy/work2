@@ -1,0 +1,14 @@
+{
+ "case": "G036",
+ "category": "MF",
+ "project": "mwaskom__seaborn",
+ "spec": "S11",
+ "sha": "a2f63359e9acd98299ff9d96548c37c6f6ec541a7a88e69de1bb467fb5cf35a5",
+ "net": 6991.0,
+ "faith": false,
+ "detect": false,
+ "cross": true,
+ "gold": false,
+ "missing": false,
+ "broken": false
+}

@@ -1,0 +1,12 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'receiver': obj, 'result': result, 'is_receiver': result is obj if error is None else False, 'error': None if error is None else repr(error), 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None: return False\n    r=o['result']\n    return isinstance(r,str) and \"<div style='height: 300px'>\" in r and \"<div style='border-style: inset; border-width: 2px'>\" in r and r.startswith(\"<div style='height: 300px'>\") and r.rstrip().endswith('</div>')",
+  "v2": "def v2(o):\n    if o['error'] is not None: return False\n    r=o['result']\n    return isinstance(r,str) and \"<div style='height: 300px'>\" in r and \"<div style='border-style: inset; border-width: 2px'>\" in r and '<table>' in r and '</table>' in r and all(f\"<tr><td>{k}:</td><td style='text-align:left'>{v!r}</td></tr>\" in r for k,v in o['receiver'].items())",
+  "x1": "def make():\n    from seaborn._core.plot import ThemeConfig\n    return {'args': (ThemeConfig(),), 'kwargs': {}}",
+  "x2": "def make():\n    from seaborn._core.plot import ThemeConfig\n    return {'args': (ThemeConfig(),), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.",
+ "actual_V0": "def check_case(case):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('HTML representation must be produced') from exc\n    assert isinstance(result, str)\n    assert \"<div style='height: 300px'>\" in result\n    assert \"<div style='border-style: inset; border-width: 2px'>\" in result\n    assert result.startswith(\"<div style='height: 300px'>\")\n    assert result.rstrip().endswith('</div>')\n    assert '<table>' in result and '</table>' in result\n    assert obj is not None\n    for k, v in obj.items():\n        row = f\"<tr><td>{k}:</td><td style='text-align:left'>{v!r}</td></tr>\"\n        assert row in result"
+}

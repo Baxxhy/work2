@@ -1,0 +1,62 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "Args:\n    s (str): The escaped regular expression string to unescape.\n\nReturns:\n    str: The unescaped string with backslash escapes removed from metacharacters.",
+  "signature": "def unescape(s: str) -> str:",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [\"\\\\q\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\q\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\q\", \"input_is_str\": true, \"messages\": [], \"result\": \"\\\\q\", \"result_is_input\": true}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [\"\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\", \"input_is_str\": true, \"messages\": [], \"result\": \"\", \"result_is_input\": true}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [\"plain text\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"plain text\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"plain text\", \"input_is_str\": true, \"messages\": [], \"result\": \"plain text\", \"result_is_input\": true}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [\"\\\\{\\\\}\\\\(\\\\)\\\\+\\\\-\\\\.\\\\*\\\\?\\\\^\\\\$\\\\[\\\\]\\\\\\\\\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"{}()+-.*?^$[]\\\\\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\{\\\\}\\\\(\\\\)\\\\+\\\\-\\\\.\\\\*\\\\?\\\\^\\\\$\\\\[\\\\]\\\\\\\\\", \"input_is_str\": true, \"messages\": [], \"result\": \"{}()+-.*?^$[]\\\\\", \"result_is_input\": false}}"
+   },
+   "e4": {
+    "inputs": "{\"args\": [\"\\\\a\\\\q\\\\_\\\\/\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\a\\\\q\\\\_\\\\/\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\a\\\\q\\\\_\\\\/\", \"input_is_str\": true, \"messages\": [], \"result\": \"\\\\a\\\\q\\\\_\\\\/\", \"result_is_input\": true}}"
+   },
+   "e5": {
+    "inputs": "{\"args\": [\"\\\\\\\\.\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\.\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\\\\\.\", \"input_is_str\": true, \"messages\": [], \"result\": \"\\\\.\", \"result_is_input\": false}}"
+   },
+   "e6": {
+    "inputs": "{\"args\": [\"\\\\\\\\\\\\\\\\x\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\\\\\x\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\\\\\\\\\\\\\x\", \"input_is_str\": true, \"messages\": [], \"result\": \"\\\\\\\\x\", \"result_is_input\": false}}"
+   },
+   "e7": {
+    "inputs": "{\"args\": [\"\\\\ \\\\t\\\\n\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \" \\\\t\\\\n\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\ \\\\t\\\\n\", \"input_is_str\": true, \"messages\": [], \"result\": \" \\\\t\\\\n\", \"result_is_input\": false}}"
+   },
+   "e8": {
+    "inputs": "{\"args\": [\"a\\\\.b\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"a.b\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"a\\\\.b\", \"input_is_str\": true, \"messages\": [], \"result\": \"a.b\", \"result_is_input\": false}}"
+   },
+   "e9": {
+    "inputs": "{\"args\": [\"\\\\-\\\\+\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"-+\", \"exception\": null, \"messages\": [], \"o\": {\"error\": null, \"input\": \"\\\\-\\\\+\", \"input_is_str\": true, \"messages\": [], \"result\": \"-+\", \"result_is_input\": false}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e9",
+  "plan"
+ ]
+}

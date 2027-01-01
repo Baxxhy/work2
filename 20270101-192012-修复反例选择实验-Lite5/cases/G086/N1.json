@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "str: The unescaped string with backslash escapes removed from metacharacters.|observable|accept iff result equals the visible-source regex substitution output for the supplied string|reject iff result differs or raises for a string argument|",
+  "meta1": "backslash escapes removed from metacharacters|observable|accept iff every backslash before a metacharacter is removed|reject iff any such backslash remains|semantic difference",
+  "meta2": "The escaped regular expression string to unescape.|precondition|accept iff the input is a string and the output follows the specified substitution|reject iff a string input does not produce the specified output|semantic difference",
+  "observe": "def observe(case, result, error, messages):\n    s = case['args'][0] if case.get('args') else case.get('kwargs', {}).get('s')\n    return {'input': s, 'input_is_str': isinstance(s, str), 'result': result, 'result_is_input': result is s, 'error': None if error is None else type(error).__name__ + ': ' + str(error), 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if not o.get('input_is_str'): return None\n    import re\n    return o.get('error') is None and o.get('result') == re.sub(r'\\\\([{}()+-.*?^$\\[\\]\\s\\\\])', r'\\1', o['input'])",
+  "v2": "def v2(o):\n    if not o.get('input_is_str'): return None\n    import re\n    return o.get('error') is None and all(o['result'].count('\\') <= o['input'].count('\\') if isinstance(o.get('result'), str) else False for _ in [0]) and all(re.sub(r'\\\\([{}()+-.*?^$\\[\\]\\s\\\\])', r'\\1', o['input']) in o['result'] for _ in [0])",
+  "why1": "ordinary plain text should be preserved by V0; v1 accepts exact substitution, v2 accepts a permissive result containing expected output.",
+  "x1": "def make():\n    return {'args': ('plain text',), 'kwargs': {}}",
+  "why2": "escaped dot should lose its backslash; V0 and v1 accept exact output while v2 can accept a string containing it.",
+  "x2": "def make():\n    return {'args': (r'a\\.b',), 'kwargs': {}}",
+  "why3": "unknown escaped letters remain unchanged under V0; v1 accepts exact behavior and v2 allows extra result text.",
+  "x3": "def make():\n    return {'args': (r'\\q',), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 13483,
+  "output": 611,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 16.45
+ },
+ "start": 1798802600.8451166,
+ "end": 1798802619.508486,
+ "host": "local",
+ "attempt": 0
+}

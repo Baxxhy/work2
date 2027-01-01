@@ -1,0 +1,74 @@
+{
+ "x1": {
+  "id": "x1",
+  "key": "d5749b46d6774a7e34d61b02c86fc16cf30ea70060bd835b5fc673422061a49b",
+  "initial": "{\"args\": [\"plain text\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "plain text",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error": null,
+    "input": "plain text",
+    "input_is_str": true,
+    "messages": [],
+    "result": "plain text",
+    "result_is_input": true
+   }
+  },
+  "V1": "Pass",
+  "V2": "Error",
+  "v2error": "'v2'"
+ },
+ "x3": {
+  "id": "x3",
+  "key": "d8210a8fb7202eb3afde6bcc85d974f80216e3f5064b0b2e3ead58c215e0f67a",
+  "initial": "{\"args\": [\"\\\\q\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "\\q",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error": null,
+    "input": "\\q",
+    "input_is_str": true,
+    "messages": [],
+    "result": "\\q",
+    "result_is_input": true
+   }
+  },
+  "V1": "Pass",
+  "V2": "Error",
+  "v2error": "'v2'"
+ },
+ "x2": {
+  "id": "x2",
+  "key": "e335472d809d9daa9fde4799f33dcb26338cdcf19c733a6fa750816f4329982a",
+  "initial": "{\"args\": [\"a\\\\.b\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "a.b",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error": null,
+    "input": "a\\.b",
+    "input_is_str": true,
+    "messages": [],
+    "result": "a.b",
+    "result_is_input": false
+   }
+  },
+  "V1": "Pass",
+  "V2": "Error",
+  "v2error": "'v2'"
+ }
+}

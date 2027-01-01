@@ -1,0 +1,24 @@
+{
+ "reply": {
+  "e0": "Forbidden|Returns a copy of the Plot object|The input is a Plot and `x=\"row\"` matches the declared value type, but the observed result is the same object, not a copy.",
+  "e1": "Forbidden|Returns a copy of the Plot object|The empty call is valid, but the observed result is the same object, not a copy.",
+  "e2": "Forbidden|Returns a copy of the Plot object|The input is a Plot and `x=false` matches the declared value type, but the observed result is the same object, not a copy.",
+  "e3": "Forbidden|Returns a copy of the Plot object|Both values match the declared type, but the observed result is the same object, not a copy.",
+  "e4": "Forbidden|Returns a copy of the Plot object|Both values match the declared type, but the observed result is the same object, not a copy.",
+  "e5": "Forbidden|Returns a copy of the Plot object|The input is a Plot and both values match the declared type; the observed result is the same object, not a copy.",
+  "plan": "Test that valid calls return a distinct Plot copy while updating requested sharing specifications and preserving other plot state. These observations show the sharing values in the result, but do not establish whether state is otherwise copied or how any unobserved aliases or values behave."
+ },
+ "cost": {
+  "input": 11006,
+  "output": 381,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.17
+ },
+ "start": 1798802592.2785263,
+ "end": 1798802603.0033317,
+ "host": "qmx",
+ "attempt": 0
+}

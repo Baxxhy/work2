@@ -1,0 +1,22 @@
+{
+ "reply": {
+  "reason": "草稿只检查了输出内容，未验证要求明确规定的内部 _html_table 调用；可在单次目标调用中临时包装该 helper 记录调用，再检查结果。可见执行显示表格确由该 helper 产生，但不能证明其他输入下仍遵守要求。",
+  "code": "def check_case(case):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    calls = []\n    original = obj._html_table\n    def wrapped(*args, **kwargs):\n        calls.append((args, kwargs))\n        return original(*args, **kwargs)\n    obj._html_table = wrapped\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    finally:\n        obj._html_table = original\n    assert len(calls) == 1\n    assert calls[0][0] and calls[0][0][0] is obj\n    assert isinstance(result, str)\n    assert \"<div style='height: 300px'>\" in result\n    assert \"<div style='border-style: inset; border-width: 2px'>\" in result\n",
+  "extra1": "",
+  "extra2": "",
+  "extra3": ""
+ },
+ "cost": {
+  "input": 9468,
+  "output": 286,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 9.06
+ },
+ "start": 1798802598.2495558,
+ "end": 1798802607.8048935,
+ "host": "qmx",
+ "attempt": 0
+}

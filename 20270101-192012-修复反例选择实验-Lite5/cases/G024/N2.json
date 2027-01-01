@@ -1,0 +1,29 @@
+{
+ "reply": {
+  "e0": "Allowed|Maximum time in seconds to spend on all retry attempts combined.|The retry timeout is below the deployment timeout; the observation reports a warning consistent with the stated total-time bound.",
+  "e1": "Allowed|Maximum time in seconds to spend on all retry attempts combined.|The retry timeout is below the deployment timeout; the observation reports a warning consistent with the stated total-time bound.",
+  "e2": "Unknown||The requirement does not specify whether a retry timeout is meaningful or validated when deployment timeout is None.",
+  "e3": "Unknown||The requirement does not specify behavior when both values are None.",
+  "e4": "Unknown||The requirement does not specify behavior for a zero retry timeout when deployment timeout is None.",
+  "e5": "Unknown||The requirement does not specify validation behavior for zero deployment timeout.",
+  "e6": "Unknown||The requirement does not specify validation behavior for zero values.",
+  "e7": "Unknown||The requirement does not specify validation behavior for zero retry timeout.",
+  "e8": "Unknown||The requirement does not say whether equal deployment and retry timeouts require a message or otherwise define validation behavior.",
+  "e9": "Unknown||The requirement does not define behavior when retry timeout exceeds deployment timeout.",
+  "e10": "Unknown||The requirement does not specify validation behavior for zero deployment timeout.",
+  "plan": "Test supported integer/None combinations against the stated aggregate retry-time limit, including cases where retry timeout is None. The requirement alone does not define warnings, exact messages, zero/negative handling, or deployment-timeout interactions; observations cannot establish those as contract."
+ },
+ "cost": {
+  "input": 7559,
+  "output": 317,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 11.01
+ },
+ "start": 1798802563.4170225,
+ "end": 1798802574.8470266,
+ "host": "4x3090",
+ "attempt": 0
+}

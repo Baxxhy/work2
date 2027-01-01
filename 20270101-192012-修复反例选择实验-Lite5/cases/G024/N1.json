@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "assert bool(caught) == expected|timeout and retry values in eight cases|warning presence|accept iff warning presence exactly matches both-non-None and retry < timeout|reject iff warning presence differs from that predicate|—",
+  "meta1": "Maximum time in seconds to spend on all retry attempts combined.|non-None integer retry timeout and request timeout|warning presence|accept iff warning is emitted when retry timeout is less than request timeout, and absent otherwise|reject iff warning presence differs from that comparison|V1 requires no warning when retry timeout is equal to or greater than request timeout; V0 checks only the supplied cases",
+  "meta2": "If None, no retry timeout validation is performed.|retry timeout is None|warning presence|accept iff no warning is emitted|reject iff any warning is emitted|V2 treats None as disabling validation even if request timeout is present; V0's cases also have no warning for this condition",
+  "observe": "def observe(case, result, error, messages):\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'result_is_none': result is None, 'error': None if error is None else type(error).__name__, 'messages': list(messages)}",
+  "v1": "def v1(o):\n    t, r = o['args']\n    return o['error'] is None and bool(o['messages']) == (t is not None and r is not None and r < t)",
+  "v2": "def v2(o):\n    t, r = o['args']\n    return None if r is not None else o['error'] is None and not o['messages']",
+  "why1": "V0 and V1 agree; V2 differs.",
+  "x1": "def make():\n    return {'args': (3, 1), 'kwargs': {}}",
+  "why2": "V0 warns for timeout 4 and retry 2; V1 agrees, V2 is inapplicable because retry is non-None.",
+  "x2": "def make():\n    return {'args': (4, 2), 'kwargs': {}}",
+  "why3": "V0 emits no warning when timeout is None; V1 agrees, V2 rejects because retry is non-None and its comparison is inapplicable.",
+  "x3": "def make():\n    return {'args': (None, 5), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 7446,
+  "output": 610,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 16.46
+ },
+ "start": 1798802540.9491765,
+ "end": 1798802559.2276568,
+ "host": "4x3090",
+ "attempt": 0
+}

@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "Returns: Plot - Returns a copy of the Plot object with updated sharing specifications.|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta1": "Control sharing of axis limits and ticks across subplots.|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta2": "values can be boolean (to share across all subplots), or one of \"row\" or \"col\"|precondition|observable|accept iff|reject iff|semantic difference",
+  "observe": "def observe(case, result, error, messages):\n    r = case['args'][0] if case.get('args') else None\n    return {'args': case.get('args', ()), 'kwargs': case.get('kwargs', {}), 'receiver_type': type(r).__name__, 'receiver_shares': dict(r._shares) if isinstance(r, Plot) else None, 'result_type': type(result).__name__ if result is not None else None, 'same_object': result is r, 'result_shares': dict(result._shares) if isinstance(result, Plot) else None, 'error': repr(error) if error else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    return isinstance(o.get('result_shares'), dict) and o.get('error') is None",
+  "v2": "def v2(o):\n    if o.get('error') is not None or o.get('result_shares') is None or o.get('same_object'):\n        return False\n    kw = o.get('kwargs', {})\n    return all(isinstance(v, bool) for v in kw.values())",
+  "why1": "Input Plot() and x=False, operation share(x=False); V0 rejects because result is receiver, V1 accepts because it returns a Plot without error. Observable receiver shares becomes {'x': False}; V2 accepts too.",
+  "x1": "def make():\n    return {'args': (Plot(),), 'kwargs': {'x': False}}",
+  "why2": "Input Plot() and x='row', operation share(x='row'); V0 rejects because result is receiver, V1 accepts. V2 rejects because its stricter interpretation only permits booleans, so these decisions differ.",
+  "x2": "def make():\n    return {'args': (Plot(),), 'kwargs': {'x': 'row'}}",
+  "why3": "Input Plot() and x=True,y=False, operation share with both specifications; V0 rejects the same-object return, V1 accepts, and V2 accepts because both values are booleans.",
+  "x3": "def make():\n    return {'args': (Plot(),), 'kwargs': {'x': True, 'y': False}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 10984,
+  "output": 599,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 14.13
+ },
+ "start": 1798802573.0467474,
+ "end": 1798802587.6836565,
+ "host": "qmx",
+ "attempt": 0
+}

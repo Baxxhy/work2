@@ -1,0 +1,22 @@
+{
+ "reply": {
+  "reason": "现有草稿仅检查是否产生任意警告，未确保警告仅在两个值均非 None 且 retry 小于 timeout 时出现；也未验证警告内容与要求一致。执行记录只显示样例调用通过，不能证明这些行为。补充严格检查，同时保留原有输入。",
+  "code": "def check_case(case):\n    timeout, retry = case['args']\n    with warnings.catch_warnings(record=True) as caught:\n        warnings.simplefilter('always')\n        target(*case['args'], **case['kwargs'])\n    expected = timeout is not None and retry is not None and retry < timeout\n    assert len(caught) == (1 if expected else 0)\n    if expected:\n        message = str(caught[0].message)\n        assert f'({retry}s)' in message\n        assert f'({timeout}s)' in message\n        assert 'lower than' in message\n",
+  "extra1": "",
+  "extra2": "",
+  "extra3": ""
+ },
+ "cost": {
+  "input": 7058,
+  "output": 231,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.01
+ },
+ "start": 1798802574.8506565,
+ "end": 1798802586.8377256,
+ "host": "4x3090",
+ "attempt": 0
+}
