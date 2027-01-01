@@ -1,0 +1,13 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'result_is_none': result is None, 'error': None if error is None else type(error).__name__, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if len(o['args']) < 2: return None\n    timeout, retry = o['args'][:2]\n    return o['error'] is None and bool(o['warnings']) == (timeout is not None and retry is not None and retry < timeout)",
+  "v2": "def v2(o):\n    if len(o['args']) < 2: return None\n    timeout, retry = o['args'][:2]\n    expected = timeout is not None and retry is not None and retry < timeout and timeout > 0 and retry >= 0\n    return o['error'] is None and bool(o['warnings']) == expected",
+  "x1": "def make(): return {'args': (2, 0), 'kwargs': {}}",
+  "x2": "def make(): return {'args': (0, -1), 'kwargs': {}}",
+  "x3": "def make(): return {'args': (-1, -2), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "retry_timeout_seconds (int | None): Maximum time in seconds to spend on all retry attempts combined. If None, no retry timeout validation is performed.",
+ "actual_V0": "def check_case(case):\n    timeout, retry = case['args']\n    with warnings.catch_warnings(record=True) as caught:\n        warnings.simplefilter('always')\n        try:\n            target(*case['args'], **case['kwargs'])\n        except Exception as exc:\n            raise AssertionError('validation must not raise for the specified timeout values') from exc\n    expected = timeout is not None and retry is not None and (retry < timeout)\n    assert bool(caught) == expected"
+}

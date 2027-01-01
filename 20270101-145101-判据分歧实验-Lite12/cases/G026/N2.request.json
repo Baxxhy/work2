@@ -1,0 +1,42 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "Returns an empty string if grading_context_columns is None or empty. Empty or None grading_context_columns will result in an empty string return",
+  "signature": "def _format_args_string(grading_context_columns: list[str] | None, eval_values, indx) -> str:",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [[], {}, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [[], {}, 0], \"columns_is_none\": false, \"columns_len\": 0, \"error_text\": null, \"error_type\": null, \"kwargs\": {}, \"result\": \"\", \"warnings\": []}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [null, {}, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": [\"TypeError\", \"'NoneType' object is not iterable\"], \"messages\": [], \"o\": {\"args\": [null, {}, 0], \"columns_is_none\": true, \"columns_len\": null, \"error_text\": \"'NoneType' object is not iterable\", \"error_type\": \"TypeError\", \"kwargs\": {}, \"result\": null, \"warnings\": []}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [\"\", {}, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\", {}, 0], \"columns_is_none\": false, \"columns_len\": 0, \"error_text\": null, \"error_type\": null, \"kwargs\": {}, \"result\": \"\", \"warnings\": []}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [[\"ctx\"], {\"ctx\": \"['hello']\"}, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"Additional information used by the model:\\nkey: ctx\\nvalue:\\nhello\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [[\"ctx\"], {\"ctx\": [\"hello\"]}, 0], \"columns_is_none\": false, \"columns_len\": 1, \"error_text\": null, \"error_type\": null, \"kwargs\": {}, \"result\": \"Additional information used by the model:\\nkey: ctx\\nvalue:\\nhello\", \"warnings\": []}}"
+   },
+   "e4": {
+    "inputs": "{\"args\": [[\"ctx\"], {\"ctx\": \"xy\"}, 1], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"Additional information used by the model:\\nkey: ctx\\nvalue:\\ny\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [[\"ctx\"], {\"ctx\": \"xy\"}, 1], \"columns_is_none\": false, \"columns_len\": 1, \"error_text\": null, \"error_type\": null, \"kwargs\": {}, \"result\": \"Additional information used by the model:\\nkey: ctx\\nvalue:\\ny\", \"warnings\": []}}"
+   },
+   "e5": {
+    "inputs": "{\"args\": [[\"absent\"], {}, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": [\"MlflowException\", \"absent does not exist in the eval function [].\"], \"messages\": [], \"o\": {\"args\": [[\"absent\"], {}, 0], \"columns_is_none\": false, \"columns_len\": 1, \"error_text\": \"absent does not exist in the eval function [].\", \"error_type\": \"MlflowException\", \"kwargs\": {}, \"result\": null, \"warnings\": []}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "plan"
+ ]
+}

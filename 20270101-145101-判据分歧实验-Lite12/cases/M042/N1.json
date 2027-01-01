@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "`if \"extent\" in case[\"kwargs\"]:`|check_case checks only cases supplying extent|stores expected extent with tight coordinate reordering, otherwise unchanged|result._layout_spec.get(\"extent\") == expected|raises AssertionError on mismatch|No assertion checks cloning, engine, size, or other behavior.",
+  "meta1": "Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|The API accepts engine values including \"none\" and an extent tuple|extent specifies layout boundaries; for engine=\"none\" it excludes axis decorations|for any supplied extent, stored result extent equals supplied tuple without reordering|rejects if the stored extent differs, including under engine=\"tight\"|Unlike V0, treats extent tuple orientation uniformly across engines.",
+  "meta2": "Takes effect through the layout engine; exact results will vary across engines.|The API accepts engine values including \"tight\" and an extent tuple|extent takes effect through the engine and exact results can vary by engine|for any supplied extent, stored result extent equals supplied tuple unchanged|rejects if the stored extent differs, including under engine=\"tight\"|Unlike V0, does not require the tight-engine coordinate swap.",
+  "observe": "def observe(case, result, error, messages):\n    obj = case[\"args\"][0]\n    kw = case[\"kwargs\"]\n    return {\"kwargs\": dict(kw), \"result_is_input\": result is obj, \"input_layout\": dict(obj._layout_spec), \"result_layout\": dict(result._layout_spec) if result is not None else None, \"return_type\": type(result).__name__ if result is not None else None, \"error_type\": type(error).__name__ if error else None, \"error_text\": str(error) if error else None, \"warnings\": list(messages)}",
+  "v1": "def v1(o):\n    if o[\"error_type\"]: return False\n    kw=o[\"kwargs\"]\n    if \"extent\" not in kw: return None\n    return o[\"result_layout\"].get(\"extent\") == kw[\"extent\"]",
+  "v2": "def v2(o):\n    if o[\"error_type\"]: return False\n    kw=o[\"kwargs\"]\n    if \"extent\" not in kw: return None\n    return o[\"result_layout\"].get(\"extent\") == kw[\"extent\"]",
+  "why1": "",
+  "x1": "",
+  "why2": "",
+  "x2": "",
+  "why3": "",
+  "x3": "",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 11910,
+  "output": 564,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 14.22
+ },
+ "start": 1798786860.4290762,
+ "end": 1798786875.1225657,
+ "host": "qmx",
+ "attempt": 0
+}

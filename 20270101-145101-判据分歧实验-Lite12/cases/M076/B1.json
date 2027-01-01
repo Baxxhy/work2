@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The cases exercise the property with empty and nested dictionaries; execution shows each call returns the assigned value and passes. They do not verify behavior for non-dictionary values or that the returned data is used for environment generation.",
+  "assertions": "The dict-type assertion matches the stated requirement for the tested inputs. The exception wrapper adds little coverage because the property is a direct attribute return, and no assertion checks identity or preservation of the matrix configuration."
+ },
+ "cost": {
+  "input": 12810,
+  "output": 100,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 4.82
+ },
+ "start": 1798786927.1132176,
+ "end": 1798786932.6056433,
+ "host": "local",
+ "attempt": 0
+}

@@ -1,0 +1,16 @@
+{
+ "instruction": "Use only these data. The requirement is authoritative. Source and draft can be wrong. Keep existing target, no repository edits, no tools, no scoring speculation. Limit reasoning to about 1800 tokens per step. Self-Refine: review this critique against ordinary execution feedback and requirement. Prioritize sound concrete input and assertion edits. No substitute implementations. 500 words max.",
+ "data": {
+  "requirement": "The method resets: - Sub-module import tracking",
+  "draft": "from metaflow.cmd.develop.stub_generator import StubGenerator\n\ntarget = StubGenerator._reset\n\n\ndef build_cases():\n    for seed in (\n        set(),\n        {('alpha', 'Beta')},\n        {('pkg.mod', 'Thing'), ('other', 'Sub')},\n    ):\n        obj = StubGenerator('/tmp/s6-stub-output')\n        obj._sub_module_imports = set(seed)\n        yield {'args': (obj,), 'kwargs': {}}\n\n\ndef check_case(case):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    try:\n        target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('reset must complete normally') from exc\n    assert len(obj._sub_module_imports) == 0\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((<metaflow.cmd.develop.stub_generator.StubGenerator object at 0x7f358f420510>,), {})\", \"out\": \"None\", \"state\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integrations', '\"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"((<metaflow.cmd.develop.stub_generator.StubGenerator object at 0x7f358e5a5490>,), {})\", \"out\": \"None\", \"state\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integrations', '\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"((<metaflow.cmd.develop.stub_generator.StubGenerator object at 0x7f358f2933d0>,), {})\", \"out\": \"None\", \"state\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integrations', '\"}], \"status\": \"pass\"}]",
+  "review": {
+   "inputs": "The cases initialize `_sub_module_imports` as empty, singleton, and multi-entry sets, then invoke `_reset` and inspect the result.",
+   "assertions": "The assertion checks that `_reset` completes normally and leaves `_sub_module_imports` empty. All three execution cases pass. The visible source also shows `_sub_module_imports` initialized to an empty set; the trailing `` appears to be a source artifact."
+  },
+  "source_sha256": "24abfbc7265fddf8e6ce9fc9cf4f4952622e447950b1ef61581555edcdf5333d"
+ },
+ "fields": [
+  "plan"
+ ]
+}

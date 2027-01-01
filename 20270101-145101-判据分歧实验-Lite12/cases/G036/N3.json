@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 id：execution[0] 表明原样例调用成功并返回带 300px 外层高度及 inset 边框的 HTML；criteria 中两项要求分别涉及 helper 调用与一致样式。修订为保留单次 target 调用并检查返回值类型和已知包装样式，移除对未证实行格式、完整 table 标签和所有映射项逐一呈现的假设。仅凭输出无法验证是否实际调用 _html_table；在不依赖实现内省的约束下，此项仍不确定。",
+  "code": "def check_case(case):\n    result = target(*case['args'], **case['kwargs'])\n    assert isinstance(result, str)\n    assert result.startswith(\"<div style='height: 300px'>\")\n    assert \"<div style='border-style: inset; border-width: 2px'>\" in result\n    assert result.rstrip().endswith(\"</div>\")\n"
+ },
+ "cost": {
+  "input": 9532,
+  "output": 391,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 12.62
+ },
+ "start": 1798786889.7470324,
+ "end": 1798786902.90481,
+ "host": "qmx",
+ "attempt": 0
+}

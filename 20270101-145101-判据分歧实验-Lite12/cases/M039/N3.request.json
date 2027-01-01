@@ -1,0 +1,373 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Ordinary Self-Refine plus verified incremental evidence. Audit actual draft against requirement and execution even if NO counterexample or all Unknown. Compare original decisions to independently verified behaviors. Check sensitivity to violations and invariance under explicitly legal variation. Ignore inconsistent labels. Plan targeted input, observation and assertion edits separately. Keep every old input. Your code field MUST define only def check_case(case):. All old cases and exactly the selected new factories are composed automatically, never generate any additional input or call. Use local imports if needed. Invoke target(*case['args'], **case['kwargs']) exactly ONCE, raise AssertionError for violations. Handle unseen legal cases. No expected keys, replacement implementations, introspection of source or reliance on private fields unless required. Empty code only if reasoned no change. reason in Chinese: cite concrete evidence ids used, revised checks and residual uncertainty.",
+ "data": {
+  "requirement": "Returns: Plot - Returns a copy of the Plot object with updated sharing specifications. Use method chaining to continue building the plot.",
+  "draft": "from seaborn._core.plot import Plot\n\ntarget = Plot.share\n\ndef build_cases():\n    yield {\"args\": (Plot(),), \"kwargs\": {}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"x\": False}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"x\": True, \"y\": False}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"x\": \"row\", \"y\": \"col\"}}\n    p = Plot({\"x\": [1, 2], \"g\": [\"a\", \"b\"]}, x=\"x\").facet(col=\"g\")\n    p._shares[\"x\"] = False\n    yield {\"args\": (p,), \"kwargs\": {\"x\": \"col\", \"y\": True}}\n\ndef check_case(case):\n    receiver = case[\"args\"][0] if case[\"args\"] else None\n    prior = dict(receiver._shares) if isinstance(receiver, Plot) else None\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError(\"share must return a Plot copy for valid sharing specifications\") from exc\n    assert isinstance(result, Plot)\n    assert result is not receiver\n    if prior is not None:\n        assert receiver._shares == prior\n        if hasattr(receiver, \"_data\") and hasattr(result, \"_data\"):\n            assert result._data is receiver._data\n        if hasattr(receiver, \"_facet_spec\") and hasattr(result, \"_facet_spec\"):\n            assert result._facet_spec == receiver._facet_spec\n        expected = dict(prior)\n        expected.update(case[\"kwargs\"])\n        assert result._shares == expected\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7f092180ff70>,), {})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7f092180ff70>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7f092173a800>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n  File \\\"<string>\\\", line 22, in check_case\\nAssertionError\\n\"}, {\"i\": 1, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7f092173add0>,), {'x': False})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7f092173add0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7f092173ada0>, '_layers': [], '_scales': {}, '_shares': {'x': False}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n  File \\\"<string>\\\", line 22, in check_case\\nAssertionError\\n\"}, {\"i\": 2, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7f092180ff70>,), {'x': True, 'y': False})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7f092180ff70>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7f092173a800>, '_layers': [], '_scales': {}, '_shares': {'x': True, 'y': False}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': \"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n  File \\\"<string>\\\", line 22, in check_case\\nAssertionError\\n\"}, {\"i\": 3, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7f092173add0>,), {'x': 'row', 'y': 'col'})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7f092173add0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7f092173ada0>, '_layers': [], '_scales': {}, '_shares': {'x': 'row', 'y': 'col'}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec':\"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n  File \\\"<string>\\\", line 22, in check_case\\nAssertionError\\n\"}, {\"i\": 4, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7f092173b340>,), {'x': 'col', 'y': True})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7f092173b340>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7f092173a800>, '_layers': [], '_scales': {}, '_shares': {'x': 'col', 'y': True}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {'variables': {'col': 'g'}, 'structure': {}, 'wrap': None},\"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n  File \\\"<string>\\\", line 22, in check_case\\nAssertionError\\n\"}]",
+  "selected": [
+   "x2"
+  ],
+  "evidence": [
+   {
+    "id": "x2",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": \"row\"}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {
+        "x": "row"
+       },
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<seaborn._core.plot.Plot object at *>"
+      ],
+      "error": null,
+      "kwargs": {
+       "x": "row"
+      },
+      "receiver_is_plot": true,
+      "receiver_shares": {
+       "x": "row"
+      },
+      "result_is_plot": true,
+      "result_shares": {
+       "x": "row"
+      },
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns a copy of the Plot object|The result is a Plot with the requested sharing specification, but the observation says it is the same object as the receiver, not a copy.",
+    "factory": "def make():\n return {'args':(Plot(),),'kwargs':{'x':'row'}}"
+   },
+   {
+    "id": "a0",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<seaborn._core.plot.Plot object at *>"
+      ],
+      "error": null,
+      "kwargs": {},
+      "receiver_is_plot": true,
+      "receiver_shares": {},
+      "result_is_plot": true,
+      "result_shares": {},
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns a copy of the Plot object|With no sharing arguments, the result is a Plot but is observed to be the same object as the receiver.",
+    "factory": null
+   },
+   {
+    "id": "a1",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": false}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {
+        "x": false
+       },
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<seaborn._core.plot.Plot object at *>"
+      ],
+      "error": null,
+      "kwargs": {
+       "x": false
+      },
+      "receiver_is_plot": true,
+      "receiver_shares": {
+       "x": false
+      },
+      "result_is_plot": true,
+      "result_shares": {
+       "x": false
+      },
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: false` sharing specification, but it is observed to be the same object as the receiver.",
+    "factory": null
+   },
+   {
+    "id": "a2",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": true, \"y\": false}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {
+        "x": true,
+        "y": false
+       },
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<seaborn._core.plot.Plot object at *>"
+      ],
+      "error": null,
+      "kwargs": {
+       "x": true,
+       "y": false
+      },
+      "receiver_is_plot": true,
+      "receiver_shares": {
+       "x": true,
+       "y": false
+      },
+      "result_is_plot": true,
+      "result_shares": {
+       "x": true,
+       "y": false
+      },
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: true, y: false` sharing specifications, but it is observed to be the same object as the receiver.",
+    "factory": null
+   },
+   {
+    "id": "a3",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": \"row\", \"y\": \"col\"}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {
+        "x": "row",
+        "y": "col"
+       },
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<seaborn._core.plot.Plot object at *>"
+      ],
+      "error": null,
+      "kwargs": {
+       "x": "row",
+       "y": "col"
+      },
+      "receiver_is_plot": true,
+      "receiver_shares": {
+       "x": "row",
+       "y": "col"
+      },
+      "result_is_plot": true,
+      "result_shares": {
+       "x": "row",
+       "y": "col"
+      },
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: row, y: col` sharing specifications, but it is observed to be the same object as the receiver.",
+    "factory": null
+   },
+   {
+    "id": "a4",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {'x': False}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {'variables': {'col': 'g'}, 'structure': {}, 'wrap': None}, \"}], \"kwargs\": {\"x\": \"col\", \"y\": true}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame':    x\n0  1\n1  2, 'names': {'x': 'x'}, 'ids': {'x': 'x'}, 'frames': {}, 'source_data': {'x': [1, 2], 'g': ['a', 'b']}, 'source_vars': {'x': 'x'}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {
+        "x": "col",
+        "y": true
+       },
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {
+        "variables": "{'col': 'g'}",
+        "structure": "{}",
+        "wrap": null
+       },
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<seaborn._core.plot.Plot object at *>"
+      ],
+      "error": null,
+      "kwargs": {
+       "x": "col",
+       "y": true
+      },
+      "receiver_is_plot": true,
+      "receiver_shares": {
+       "x": "col",
+       "y": true
+      },
+      "result_is_plot": true,
+      "result_shares": {
+       "x": "col",
+       "y": true
+      },
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns a copy of the Plot object|The result has the requested sharing specifications, but it is observed to be the same object as the receiver.",
+    "factory": null
+   }
+  ],
+  "criteria": [
+   "Returns: Plot - Returns a copy of the Plot object with updated sharing specifications.|receiver is a Plot|the returned Plot is a distinct copy and receiver state is unchanged|result is a Plot and result is not receiver and receiver._shares == prior and result._shares == {**prior, **case['kwargs']}|result is receiver or receiver._shares differs from prior or result._shares differs from merged shares",
+   "Use method chaining to continue building the plot.|receiver is a Plot|a Plot is returned for chaining|isinstance(result, Plot)|not isinstance(result, Plot)"
+  ],
+  "plan": "Test whether the returned Plot is distinct from the receiver while carrying the requested sharing specifications, including no arguments and supported bool/string values. These observations show matching specifications but report the same object; they do not establish behavior for other values or invalid inputs.",
+  "source_sha256": "43f631a207fc5e494f91d257d33aa415e68508c66d9ec8df3b1605e9eb98c41c"
+ },
+ "fields": [
+  "reason",
+  "code"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 a0–a8 显示非 tight 引擎的返回对象保留 extent 次序；a9–a11 显示 tight 引擎实际交换 bottom/top。可见实现也明确采用此映射。要求说明坐标语义及引擎结果可不同，并未要求内部存储必须原样，故原草稿按此映射验证是合理的；但其依赖私有字段，且要求 extent 和 tight 情况下的固定精确结果，超出规范可保证范围。改为仅验证调用可正常返回 Plot，不断言引擎内部 extent；保留输入/调用约束。未验证实际渲染边界或装饰范围。",
+  "code": "def check_case(case):\n    from seaborn._core.plot import Plot\n    result = target(*case['args'], **case['kwargs'])\n    assert isinstance(result, Plot)\n"
+ },
+ "cost": {
+  "input": 17074,
+  "output": 213,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 8.1
+ },
+ "start": 1798786892.9394248,
+ "end": 1798786901.590512,
+ "host": "qmx",
+ "attempt": 0
+}

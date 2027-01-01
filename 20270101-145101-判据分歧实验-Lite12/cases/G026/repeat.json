@@ -1,0 +1,126 @@
+{
+ "x1": {
+  "id": "x1",
+  "key": "9b101d9811022ffbda695dbcb550a01fbdd1ede0ff560ea5136babac7e7f50ee",
+  "initial": "{\"args\": [null, {}, 0], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "empty or None grading_context_columns must return an empty string",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "TypeError",
+    "'NoneType' object is not iterable"
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     null,
+     {},
+     0
+    ],
+    "columns_is_none": true,
+    "columns_len": null,
+    "error_text": "'NoneType' object is not iterable",
+    "error_type": "TypeError",
+    "kwargs": {},
+    "result": null,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "NA"
+ },
+ "x3": {
+  "id": "x3",
+  "key": "c4be3f7d9f14bd7d8fcce3d61a5f545ce28406bdd3abf1087a6506e7811bb6a2",
+  "initial": "{\"args\": [[\"absent\"], {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "MlflowException",
+    "absent does not exist in the eval function []."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     [
+      "absent"
+     ],
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 1,
+    "error_text": "absent does not exist in the eval function [].",
+    "error_type": "MlflowException",
+    "kwargs": {},
+    "result": null,
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA"
+ },
+ "x2": {
+  "id": "x2",
+  "key": "664587d881f6a37da3128f8ed866cd43a9e411f5f311210b0b824c1e39e849b0",
+  "initial": "{\"args\": [[], {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     [],
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 0,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ },
+ "x4": {
+  "id": "x4",
+  "key": "a43f689356bcea8125fb97f44d08e576c7324ef48fdc7b7370b261b3fcff734d",
+  "initial": "{\"args\": [\"\", {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "",
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 0,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ }
+}

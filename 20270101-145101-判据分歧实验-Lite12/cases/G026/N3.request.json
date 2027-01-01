@@ -1,0 +1,52 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Ordinary Self-Refine plus verified incremental evidence. Audit actual draft against requirement and execution even if NO counterexample or all Unknown. Compare original decisions to independently verified behaviors. Check sensitivity to violations and invariance under explicitly legal variation. Ignore inconsistent labels. Plan targeted input, observation and assertion edits separately. Keep every old input. Your code field MUST define only def check_case(case):. All old cases and exactly the selected new factories are composed automatically, never generate any additional input or call. Use local imports if needed. Invoke target(*case['args'], **case['kwargs']) exactly ONCE, raise AssertionError for violations. Handle unseen legal cases. No expected keys, replacement implementations, introspection of source or reliance on private fields unless required. Empty code only if reasoned no change. reason in Chinese: cite concrete evidence ids used, revised checks and residual uncertainty.",
+ "data": {
+  "requirement": "Returns an empty string if grading_context_columns is None or empty. Empty or None grading_context_columns will result in an empty string return",
+  "draft": "from mlflow.metrics.genai.genai_metric import _format_args_string\n\n\ntarget = _format_args_string\n\n\ndef build_cases():\n    yield {\"args\": ([], {}, 0), \"kwargs\": {}}\n    yield {\"args\": (None, {}, 0), \"kwargs\": {}}\n    yield {\"args\": (\"\", {}, 0), \"kwargs\": {}}\n    yield {\"args\": ([\"ctx\"], {\"ctx\": [\"hello\"]}, 0), \"kwargs\": {}}\n    yield {\"args\": ([\"ctx\"], {\"ctx\": \"xy\"}, 1), \"kwargs\": {}}\n    yield {\"args\": ([\"absent\"], {}, 0), \"kwargs\": {}}\n\n\ndef check_case(case):\n    columns = case[\"args\"][0] if case[\"args\"] else case[\"kwargs\"].get(\"grading_context_columns\")\n    if columns is None or len(columns) == 0:\n        try:\n            result = target(*case[\"args\"], **case[\"kwargs\"])\n        except Exception as exc:\n            raise AssertionError(\"empty or None grading_context_columns must return an empty string\") from exc\n        assert result == \"\"\n    else:\n        try:\n            target(*case[\"args\"], **case[\"kwargs\"])\n        except Exception:\n            pass\n",
+  "execution": "[{\"i\": 1, \"calls\": [{\"in\": \"((None, {}, 0), {})\", \"exception\": \"TypeError(\\\"'NoneType' object is not iterable\\\")\"}], \"status\": \"reject\", \"detail\": \"\\\"/testbed/mlflow/metrics/genai/genai_metric.py\\\", line 52, in _format_args_string\\n    for arg in grading_context_columns:\\nTypeError: 'NoneType' object is not iterable\\n\\nThe above exception was the direct cause of the following exception:\\n\\nTraceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n        ^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<string>\\\", line 22, in check_case\\nAssertionError: empty or None grading_context_columns must return an empty string\\n\"}, {\"i\": 0, \"calls\": [{\"in\": \"(([], {}, 0), {})\", \"out\": \"''\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"(('', {}, 0), {})\", \"out\": \"''\"}], \"status\": \"pass\"}, {\"i\": 3, \"calls\": [{\"in\": \"((['ctx'], {'ctx': ['hello']}, 0), {})\", \"out\": \"'Additional information used by the model:\\\\nkey: ctx\\\\nvalue:\\\\nhello'\"}], \"status\": \"pass\"}, {\"i\": 4, \"calls\": [{\"in\": \"((['ctx'], {'ctx': 'xy'}, 1), {})\", \"out\": \"'Additional information used by the model:\\\\nkey: ctx\\\\nvalue:\\\\ny'\"}], \"status\": \"pass\"}, {\"i\": 5, \"calls\": [{\"in\": \"((['absent'], {}, 0), {})\", \"exception\": \"MlflowException('absent does not exist in the eval function [].')\"}], \"status\": \"pass\"}]",
+  "selected": [],
+  "evidence": [
+   {
+    "id": "a0",
+    "input": "{\"args\": [[], {}, 0], \"kwargs\": {}}",
+    "facts": {
+     "returned": "",
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       [],
+       {},
+       0
+      ],
+      "columns_is_none": false,
+      "columns_len": 0,
+      "error_text": null,
+      "error_type": null,
+      "kwargs": {},
+      "result": "",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|Returns an empty string if grading_context_columns is None or empty.|The columns list is empty and the observed return is an empty string, as required.",
+    "factory": null
+   }
+  ],
+  "criteria": [
+   "\"Empty or None grading_context_columns will result in an empty string return\"|columns None or length zero|return equals empty string|columns is None or len(columns)==0 and target returns \"\"|exception or nonempty return|same behavior as V0",
+   "\"Empty or None grading_context_columns will result in an empty string return\"|columns length zero|return equals empty string|len(columns)==0 and target returns \"\"|exception or nonempty return|permits None to raise rather than requiring empty string"
+  ],
+  "plan": "Test that None and an empty list return an empty string. The requirement does not establish expected behavior for nonempty columns or off-contract argument types.",
+  "source_sha256": "0d20a536025d0b69beb08ad42386b28c7c1facb97e74c92928d3f4595fc5df20"
+ },
+ "fields": [
+  "reason",
+  "code"
+ ]
+}

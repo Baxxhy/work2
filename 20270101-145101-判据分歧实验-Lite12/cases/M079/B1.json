@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The cases cover file locations, isolated and non-isolated environments, and two isolation-predicate gates; all five executions pass. However, `get_internal_env_config()` and `is_isolated_environment()` are imported from Hatch itself, so the expected behavior may track the same implementation under test rather than independently verify the requirement.",
+  "assertions": "Assertions verify both returned directories against the location and isolation branches, but the expected values reuse the production predicate. Consider validating isolation cases against explicit expected paths so an incorrect predicate cannot make the test pass. The builder/skip-install cases also derive expectations from that predicate, so they do not independently establish how those gates affect directory selection."
+ },
+ "cost": {
+  "input": 10928,
+  "output": 146,
+  "cached": 7808,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 6.72
+ },
+ "start": 1798786862.6544588,
+ "end": 1798786869.9255288,
+ "host": "qmx",
+ "attempt": 0
+}

@@ -1,0 +1,14 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    return {'args': case.get('args', ()), 'kwargs': case.get('kwargs', {}), 'result': result, 'error': None if error is None else type(error).__name__, 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None: return False\n    s = o['kwargs'].get('s', o['args'][0] if o['args'] else None)\n    if not isinstance(s, str) or not isinstance(o['result'], str): return False\n    import re\n    expected = re.sub(r'\\\\([{}()+-.*?^$\\[\\]\\s\\\\])', r'\\1', s)\n    return o['result'] == expected",
+  "v2": "def v2(o):\n    if o['error'] is not None: return False\n    s = o['kwargs'].get('s', o['args'][0] if o['args'] else None)\n    if not isinstance(s, str) or not isinstance(o['result'], str): return False\n    import re\n    return re.sub(r'\\\\(.)', r'\\1', s) == o['result']",
+  "x1": "def make(): return {'args': (r'\\a',), 'kwargs': {}}",
+  "x2": "def make(): return {'args': (r'\\.',), 'kwargs': {}}",
+  "x3": "def make(): return {'args': (r'\\q',), 'kwargs': {}}",
+  "x4": "def make(): return {'args': ('x\\\\',), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "Args:\n    s (str): The escaped regular expression string to unescape.\n\nReturns:\n    str: The unescaped string with backslash escapes removed from metacharacters.",
+ "actual_V0": "def check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as e:\n        raise AssertionError('unescape must return a string for a string argument') from e\n    s = case['args'][0] if case['args'] else case['kwargs'].get('s')\n    import re\n    expected = re.sub('\\\\\\\\([{}()+-.*?^$\\\\[\\\\]\\\\s\\\\\\\\])', '\\\\1', s)\n    assert result == expected"
+}

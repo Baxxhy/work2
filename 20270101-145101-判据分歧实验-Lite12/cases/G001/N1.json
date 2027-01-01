@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "assert len(obj._sub_module_imports) == 0|precondition|observable|accept iff|reject iff|",
+  "meta1": "- Sub-module import tracking|precondition|observable|accept iff|reject iff|V1 checks tracking was reset to an empty set",
+  "meta2": "|precondition|observable|accept iff|reject iff|",
+  "observe": "def observe(case, result, error, messages):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    value = getattr(obj, '_sub_module_imports', None)\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'same_empty_set': isinstance(value, set) and len(value) == 0, 'value': repr(value), 'result': repr(result), 'error': repr(error), 'messages': list(messages)}",
+  "v1": "def v1(o):\n    return o['same_empty_set']",
+  "v2": "def v2(o):\n    return None",
+  "why1": "Input starts with an empty set; call _reset. V0 and V1 both accept because the observed set is empty; V2 is inapplicable.",
+  "x1": "def make():\n    obj = StubGenerator('/tmp/s6-stub-output'); obj._sub_module_imports = set()\n    return {'args': (obj,), 'kwargs': {}}",
+  "why2": "Input starts with one tracked pair; call _reset. V0 and V1 accept if the result is empty; V2 is inapplicable.",
+  "x2": "def make():\n    obj = StubGenerator('/tmp/s6-stub-output'); obj._sub_module_imports = {('alpha', 'Beta')}\n    return {'args': (obj,), 'kwargs': {}}",
+  "why3": "Input starts with two tracked pairs; call _reset. V0 and V1 accept if the result is empty; V2 is inapplicable.",
+  "x3": "def make():\n    obj = StubGenerator('/tmp/s6-stub-output'); obj._sub_module_imports = {('pkg.mod', 'Thing'), ('other', 'Sub')}\n    return {'args': (obj,), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 13618,
+  "output": 507,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 12.63
+ },
+ "start": 1798786893.822219,
+ "end": 1798786907.2735379,
+ "host": "local",
+ "attempt": 0
+}

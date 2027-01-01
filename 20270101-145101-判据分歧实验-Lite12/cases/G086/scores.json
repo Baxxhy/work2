@@ -1,0 +1,58 @@
+{
+ "A": {
+  "case": "G086",
+  "category": "MP",
+  "project": "pytest-dev__pytest",
+  "spec": "S4",
+  "sha": "7eb6461735e254b605b8905426e8c1a8ea36a0f496ec549f6af46c06948cddca",
+  "net": 13264.0,
+  "faith": false,
+  "detect": false,
+  "cross": false,
+  "gold": false,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed"
+  ]
+ },
+ "B": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed"
+  ]
+ },
+ "N": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed"
+  ]
+ }
+}

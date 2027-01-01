@@ -1,0 +1,1 @@
+Returns an empty string if grading_context_columns is None or empty. Empty or None grading_context_columns will result in an empty string return

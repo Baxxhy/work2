@@ -1,0 +1,168 @@
+{
+ "G036": {
+  "id": "f3f16b1a0f91",
+  "verdict": {
+   "A": "漏检、对照误拒",
+   "Cold": "漏检、对照误拒",
+   "B": "通过",
+   "N": "漏检"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": [
+   "V1"
+  ]
+ },
+ "M042": {
+  "id": "21968104b5aa",
+  "verdict": {
+   "A": "漏检、原版误拒、对照误拒",
+   "Cold": "漏检、原版误拒、对照误拒",
+   "B": "漏检、原版误拒、对照误拒",
+   "N": "漏检"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": [
+   "V1"
+  ]
+ },
+ "M079": {
+  "id": "047270c0991c",
+  "verdict": {
+   "A": "漏检、原版误拒、对照误拒",
+   "Cold": "漏检、原版误拒、对照误拒",
+   "B": "漏检、原版误拒、对照误拒",
+   "N": "漏检、原版误拒、对照误拒"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": []
+ },
+ "G026": {
+  "id": "bc2d91ab1179",
+  "verdict": {
+   "A": "原版误拒、对照误拒",
+   "Cold": "原版误拒、对照误拒",
+   "B": "原版误拒、对照误拒",
+   "N": "原版误拒、对照误拒"
+  },
+  "selected": [],
+  "issues": [
+   "factory or invocation contract"
+  ],
+  "observably_distinct": []
+ },
+ "M009": {
+  "id": "bdbc31c4d91a",
+  "verdict": {
+   "A": "原版误拒、对照误拒",
+   "Cold": "原版误拒、对照误拒",
+   "B": "原版误拒、对照误拒",
+   "N": "原版误拒、对照误拒"
+  },
+  "selected": [],
+  "issues": [
+   "composition AssertionError()"
+  ],
+  "observably_distinct": [
+   "V1"
+  ]
+ },
+ "G024": {
+  "id": "0ba8f651df25",
+  "verdict": {
+   "A": "对照误拒",
+   "Cold": "对照误拒",
+   "B": "对照误拒",
+   "N": "通过"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": [
+   "V2"
+  ]
+ },
+ "G086": {
+  "id": "d1dde105cf27",
+  "verdict": {
+   "A": "漏检",
+   "Cold": "漏检",
+   "B": "漏检",
+   "N": "漏检"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": [
+   "V2"
+  ]
+ },
+ "G072": {
+  "id": "05cf360606e1",
+  "verdict": {
+   "A": "漏检",
+   "Cold": "漏检",
+   "B": "漏检",
+   "N": "漏检"
+  },
+  "selected": [],
+  "issues": [
+   "factory or invocation contract"
+  ],
+  "observably_distinct": []
+ },
+ "M076": {
+  "id": "4a454bde108c",
+  "verdict": {
+   "A": "漏检",
+   "Cold": "漏检",
+   "B": "漏检",
+   "N": "漏检"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": []
+ },
+ "G001": {
+  "id": "b8ebc6a50292",
+  "verdict": {
+   "A": "通过",
+   "Cold": "通过",
+   "B": "通过",
+   "N": "通过"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": []
+ },
+ "M034": {
+  "id": "7b7a80df98e1",
+  "verdict": {
+   "A": "通过",
+   "Cold": "通过",
+   "B": "通过",
+   "N": "通过"
+  },
+  "selected": [],
+  "issues": [],
+  "observably_distinct": [
+   "V2"
+  ]
+ },
+ "M039": {
+  "id": "bbbe8954ced2",
+  "verdict": {
+   "A": "通过",
+   "Cold": "通过",
+   "B": "通过",
+   "N": "通过"
+  },
+  "selected": [
+   "x2"
+  ],
+  "issues": [],
+  "observably_distinct": [
+   "V2"
+  ]
+ }
+}

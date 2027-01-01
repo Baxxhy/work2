@@ -1,0 +1,1187 @@
+[
+ {
+  "id": "a0",
+  "key": "cb0798e662260b45db9837d43a62d9655b377e1aafdedff0d3661d9894b53420",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": null, \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": null,
+      "extent": "(0.1, 0.2, 0.9, 0.8)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": null,
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": null,
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a1",
+  "key": "393031d9b0cf47f0a43c1a89abc8a795f2eef6838cea919a3f6f379cf9a841b6",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": null, \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": null,
+      "extent": "(0.0, 0.0, 1.0, 1.0)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": null,
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": null,
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a2",
+  "key": "d5167a73cd3554fb3ea45dfc803a7121a5f87d58b5a1fed98c1a4b4f63f38c1c",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": null, \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": null,
+      "extent": "(0.15, 0.25, 0.75, 0.85)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": null,
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": null,
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a3",
+  "key": "8796a597960a700b0827592c0810d71c258405c02df6aa3cd30b86fc1d20cdf3",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "none",
+      "extent": "(0.1, 0.2, 0.9, 0.8)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "none",
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "none",
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a4",
+  "key": "1f52cd0a8d960838c5fd9e9f39f72a31453350ae392414a6eda6ce7d8082596f",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "none",
+      "extent": "(0.0, 0.0, 1.0, 1.0)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "none",
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "none",
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a5",
+  "key": "a24c18449d8bfe3d742533263197e157310a963c72ffdb980098bb30fe3bd9f3",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "none",
+      "extent": "(0.15, 0.25, 0.75, 0.85)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "none",
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "none",
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a6",
+  "key": "a04cd7327f08a4b69f04401485f33919e7c7d67c8f1eaed27eac02cc080abd99",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "constrained",
+      "extent": "(0.1, 0.2, 0.9, 0.8)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "constrained",
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "constrained",
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a7",
+  "key": "3a35438769eab4ea4e05a88db2f3b0d1065f5ad293f6807fc6b29eb4d49f544f",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "constrained",
+      "extent": "(0.0, 0.0, 1.0, 1.0)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "constrained",
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "constrained",
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a8",
+  "key": "2ae61ca751d2ef1eb6eac298882f99824f30c35d3408a1a80cec98edca423d89",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "constrained",
+      "extent": "(0.15, 0.25, 0.75, 0.85)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "constrained",
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "constrained",
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a9",
+  "key": "19ccc0d3a7a43d54b69e205100f2888085fd1607b0617e06eb17405e102dd32b",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "tight",
+      "extent": "(0.1, 0.8, 0.9, 0.2)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "tight",
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "tight",
+     "extent": [
+      0.1,
+      0.8,
+      0.9,
+      0.2
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": true,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a10",
+  "key": "1c122f6d63527e0c0340bfdd2474b3a8b2274f57cd5c2b041ea05b6ab8891046",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "tight",
+      "extent": "(0.0, 1.0, 1.0, 0.0)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "tight",
+     "extent": [
+      0.0,
+      0.0,
+      1.0,
+      1.0
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "tight",
+     "extent": [
+      0.0,
+      1.0,
+      1.0,
+      0.0
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": true,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a11",
+  "key": "0d4025477a8741962bbd308c91d5189cc3d50db6dbd79eb07f6efcdaa8a4e08c",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "tight",
+      "extent": "(0.15, 0.85, 0.75, 0.25)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "tight",
+     "extent": [
+      0.15,
+      0.25,
+      0.75,
+      0.85
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "tight",
+     "extent": [
+      0.15,
+      0.85,
+      0.75,
+      0.25
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": true,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a12",
+  "key": "e9e09e05a447c88afaa9752dbc4a9721b3dedaf139cd39aff10e951d38218541",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "extent": "(0.1, 0.2, 0.9, 0.8)"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "extent": [
+      0.1,
+      0.2,
+      0.9,
+      0.8
+     ]
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a13",
+  "key": "2bd8f7afb40cbfb2b72b1936bd470760c39c5997dca5935e36b0c7d8573f571f",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {},
+    "result_is_input": false,
+    "result_layout": {},
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a14",
+  "key": "a956571917388f7dabbb9e983aeb08eb18786a234f960b5949452b382a05d95a",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\"}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "tight"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "tight"
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "tight"
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a15",
+  "key": "d5c639ef3198b9eeafc1843268307293a66aa1ad338c2058f9ea11a70fe8ad35",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\"}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {
+      "engine": "none"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "error_text": null,
+    "error_type": null,
+    "input_layout": {},
+    "kwargs": {
+     "engine": "none"
+    },
+    "result_is_input": false,
+    "result_layout": {
+     "engine": "none"
+    },
+    "return_type": "Plot",
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ }
+]

@@ -1,0 +1,29 @@
+{
+ "reply": {
+  "e0": "Unknown||A warning is observed for these inputs, but the requirement does not specify warning behavior or constraints relating timeout values.",
+  "e1": "Unknown||A warning is observed for these inputs, but the requirement does not specify warning behavior or constraints relating timeout values.",
+  "e2": "Unknown||A warning is observed for these inputs, but the requirement does not specify warning behavior or constraints relating timeout values.",
+  "e3": "Allowed|If None, no retry timeout validation is performed.|retry_timeout_seconds is None, so the stated no-validation condition applies.",
+  "e4": "Allowed|If None, no retry timeout validation is performed.|retry_timeout_seconds is None, so the stated no-validation condition applies.",
+  "e5": "Unknown||The requirement says a None retry timeout skips validation, but does not establish the behavior for timeout=0.",
+  "e6": "Unknown||The requirement does not define validation behavior for supplied numeric values.",
+  "e7": "Unknown||The requirement does not specify whether retry_timeout_seconds must be at least timeout.",
+  "e8": "Unknown||The requirement does not define validation behavior for supplied numeric values.",
+  "e9": "Unknown||The requirement does not define validation behavior for supplied numeric values.",
+  "e10": "Unknown||The requirement does not define validation behavior for supplied numeric values.",
+  "plan": "The evidence establishes only that retry_timeout_seconds=None skips retry-timeout validation. Test that condition directly; do not infer numeric bounds, comparisons with timeout, warning behavior, or other validation from the observations."
+ },
+ "cost": {
+  "input": 7712,
+  "output": 307,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 9.3
+ },
+ "start": 1798786878.878599,
+ "end": 1798786888.902607,
+ "host": "4x3090",
+ "attempt": 0
+}

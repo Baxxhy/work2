@@ -1,0 +1,37 @@
+{
+ "start": 1798786838.0959084,
+ "hosts": {
+  "4x3090": 30,
+  "qmx": 40,
+  "local": 20
+ },
+ "lanes": 4,
+ "model": "gpt-6-luna",
+ "effort": "medium",
+ "jobs": "d19db970ef832f77f858d2e19366dbfd9c5ae5adc9291d920c6987267d9266ee",
+ "scripts": {
+  "probe.py": "2f2128eaec35e3b022cc3dc70e73a88fdbc00c4ba6f3843ed3a114b64742cde9",
+  "method.py": "528f7eea563a78c9384d5846d7d3b653215b22cac95494570cd15e47bf5f7d00",
+  "freezecheck.py": "1b5d97c347f08263dc4305d9e9b870664898ee1c57b37df10617b3ed469d52e8",
+  "fleet.py": "c8714bb862683ed234f500653317c9b64273a37f697ed7e92add9ea350943f21",
+  "technical.py": "4977ca861107d75455d714a3cc32da24f95d099edf1863726a8475e13c581352",
+  "schedule.py": "b7179a632143be35d7fe7320fe4843ef224fb937f54615769777d1d18d01293f",
+  "worker.py": "4d24bbfa12dbe78a93709db0f7b9455142ae2cff0a6bd9d22e70b568589affa5",
+  "prepare.py": "2ed4aea6c852d6c5105734c43ce5c4dbef5e74f1ce70e2fac34fdb96b69c7c3d",
+  "pilot.py": "9b49b25631f0cb8cef5ca94575247054c03c8fac685eef017d7901a422f78003"
+ },
+ "slots": [
+  "f3f16b1a0f91",
+  "21968104b5aa",
+  "047270c0991c",
+  "bc2d91ab1179",
+  "bdbc31c4d91a",
+  "0ba8f651df25",
+  "d1dde105cf27",
+  "05cf360606e1",
+  "4a454bde108c",
+  "b8ebc6a50292",
+  "7b7a80df98e1",
+  "bbbe8954ced2"
+ ]
+}

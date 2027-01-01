@@ -1,0 +1,32 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "matrices: Dictionary containing matrix configuration data for environment generation",
+  "signature": "def matrices(self):",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'x': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_intern\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": {\"x\": {\"config\": {}, \"envs\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<hatch.project.config.ProjectConfig object at *>\"], \"error\": null, \"kwargs\": {}, \"matrices\": {\"x\": {\"config\": {}, \"envs\": {}}}, \"result\": {\"x\": {\"config\": {}, \"envs\": {}}}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_matrices': None, '_matrix_va\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": {}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<hatch.project.config.ProjectConfig object at *>\"], \"error\": null, \"kwargs\": {}, \"matrices\": {}, \"result\": {}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_in\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": {\"build\": {\"config\": {}, \"envs\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<hatch.project.config.ProjectConfig object at *>\"], \"error\": null, \"kwargs\": {}, \"matrices\": {\"build\": {\"config\": {}, \"envs\": {}}}, \"result\": {\"build\": {\"config\": {}, \"envs\": {}}}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": {\"test\": {\"config\": {\"python\": \"3.12\"}, \"envs\": {\"py312\": \"{'python': '3.12'}\"}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<hatch.project.config.ProjectConfig object at *>\"], \"error\": null, \"kwargs\": {}, \"matrices\": {\"test\": {\"config\": {\"python\": \"3.12\"}, \"envs\": {\"py312\": {\"python\": \"3.12\"}}}}, \"result\": {\"test\": {\"config\": {\"python\": \"3.12\"}, \"envs\": {\"py312\": {\"python\": \"3.12\"}}}}, \"same_object\": true, \"warnings\": []}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "plan"
+ ]
+}

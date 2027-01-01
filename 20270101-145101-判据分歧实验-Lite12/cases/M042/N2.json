@@ -1,0 +1,30 @@
+{
+ "reply": {
+  "e0": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+  "e1": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+  "e2": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+  "e3": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+  "e4": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+  "e5": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+  "e6": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+  "e7": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+  "e8": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+  "e9": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+  "e10": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+  "e11": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+  "plan": "Check that extent inputs follow (left, bottom, right, top), including engine=\"none\" behavior. Engine-dependent results are explicitly allowed to vary; these observations do not establish actual rendered plot boundaries or behavior with decorations."
+ },
+ "cost": {
+  "input": 13858,
+  "output": 572,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 13.8
+ },
+ "start": 1798786878.6066802,
+ "end": 1798786892.930707,
+ "host": "qmx",
+ "attempt": 0
+}

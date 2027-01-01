@@ -1,0 +1,580 @@
+[
+ {
+  "id": "a0",
+  "key": "2bd8f7afb40cbfb2b72b1936bd470760c39c5997dca5935e36b0c7d8573f571f",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {},
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "receiver_is_plot": true,
+    "receiver_shares": {},
+    "result_is_plot": true,
+    "result_shares": {},
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|Returns a copy of the Plot object|With no sharing arguments, the result is a Plot but is observed to be the same object as the receiver.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a1",
+  "key": "6f4fb0082b968e94c398cf480ab9f61aaed967688471188bfebc8312bdbdc6a5",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": false}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": false
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": false
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": false
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": false
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: false` sharing specification, but it is observed to be the same object as the receiver.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a2",
+  "key": "1f9eeff77d68e1f0f62dfeb68de1f1fbc84b4116bc03287b9a19aff1e79b7645",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": true, \"y\": false}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": true,
+      "y": false
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": true,
+     "y": false
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": true,
+     "y": false
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": true,
+     "y": false
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: true, y: false` sharing specifications, but it is observed to be the same object as the receiver.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a3",
+  "key": "c9b8ddfb1ea9d12ca7e0a74e4b2f04616e9367bb5d1588bdecd7edec5ead0df2",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": \"row\", \"y\": \"col\"}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": "row",
+      "y": "col"
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": "row",
+     "y": "col"
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": "row",
+     "y": "col"
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": "row",
+     "y": "col"
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: row, y: col` sharing specifications, but it is observed to be the same object as the receiver.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a4",
+  "key": "9be187abfa2c573810be837dceb6ab392463aef9c620bace6d552128ffe80cf2",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {'x': False}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {'variables': {'col': 'g'}, 'structure': {}, 'wrap': None}, \"}], \"kwargs\": {\"x\": \"col\", \"y\": true}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame':    x\n0  1\n1  2, 'names': {'x': 'x'}, 'ids': {'x': 'x'}, 'frames': {}, 'source_data': {'x': [1, 2], 'g': ['a', 'b']}, 'source_vars': {'x': 'x'}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": "col",
+      "y": true
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {
+      "variables": "{'col': 'g'}",
+      "structure": "{}",
+      "wrap": null
+     },
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": "col",
+     "y": true
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": "col",
+     "y": true
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": "col",
+     "y": true
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|Returns a copy of the Plot object|The result has the requested sharing specifications, but it is observed to be the same object as the receiver.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x1",
+  "key": "6f4fb0082b968e94c398cf480ab9f61aaed967688471188bfebc8312bdbdc6a5",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": false}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": false
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": false
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": false
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": false
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x2",
+  "key": "568fc713cb532e618567bf8ec35be1ccc64c3d406bdad76fcf22a81be82291e0",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": \"row\"}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": "row"
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": "row"
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": "row"
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": "row"
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": true,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 2,
+  "score": 1.0,
+  "judgment": "Forbidden|Returns a copy of the Plot object|The result is a Plot with the requested sharing specification, but the observation says it is the same object as the receiver, not a copy.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": true,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x3",
+  "key": "1f9eeff77d68e1f0f62dfeb68de1f1fbc84b4116bc03287b9a19aff1e79b7645",
+  "initial": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": true, \"y\": false}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "cls": "Plot",
+    "fields": {
+     "_data": {
+      "cls": "PlotData",
+      "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+     },
+     "_layers": [],
+     "_scales": {},
+     "_shares": {
+      "x": true,
+      "y": false
+     },
+     "_limits": {},
+     "_labels": {},
+     "_theme": {},
+     "_facet_spec": {},
+     "_pair_spec": {},
+     "_figure_spec": {},
+     "_subplot_spec": {},
+     "_layout_spec": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<seaborn._core.plot.Plot object at *>"
+    ],
+    "error": null,
+    "kwargs": {
+     "x": true,
+     "y": false
+    },
+    "receiver_is_plot": true,
+    "receiver_shares": {
+     "x": true,
+     "y": false
+    },
+    "result_is_plot": true,
+    "result_shares": {
+     "x": true,
+     "y": false
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ }
+]

@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "Keep the passing empty and nested-dictionary cases. Strengthen each assertion to check that the property returns the exact assigned matrix data (for example, `result is matrix_data`), confirming preservation rather than only dict type. The execution shows no failure for valid dictionaries. Add a non-dictionary case only if the requirement intends runtime rejection; the current direct-return property does not itself validate inputs. The exception wrapper is unnecessary for these successful cases."
+ },
+ "cost": {
+  "input": 12902,
+  "output": 321,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 9.0
+ },
+ "start": 1798786932.6061015,
+ "end": 1798786942.3185575,
+ "host": "local",
+ "attempt": 0
+}

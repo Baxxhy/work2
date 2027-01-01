@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "依据证据 a0、a1：retry_timeout_seconds 为 None 时调用正常返回且没有警告。原检查对非 None 数值推断了未由固定要求保证的警告规则；现仅在 retry_timeout_seconds 为 None 时检查没有警告，其余输入只验证调用可完成。对非 None 值的具体验证行为，固定要求未说明，仍有不确定性。",
+  "code": "def check_case(case):\n    import warnings\n\n    with warnings.catch_warnings(record=True) as caught:\n        warnings.simplefilter(\"always\")\n        target(*case['args'], **case['kwargs'])\n    if len(case['args']) > 1 and case['args'][1] is None:\n        assert not caught, \"retry_timeout_seconds=None must skip retry timeout validation\""
+ },
+ "cost": {
+  "input": 7450,
+  "output": 381,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.76
+ },
+ "start": 1798786888.9044797,
+ "end": 1798786900.0548933,
+ "host": "4x3090",
+ "attempt": 0
+}

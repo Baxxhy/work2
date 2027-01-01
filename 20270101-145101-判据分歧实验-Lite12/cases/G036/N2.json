@@ -1,0 +1,20 @@
+{
+ "reply": {
+  "e0": "Unknown||The returned HTML prefix shows a table and shared wrapper styling, but does not establish whether the internal _html_table helper generated its rows.",
+  "e1": "Unknown||The returned HTML prefix shows a table and shared wrapper styling, but does not establish whether the internal _html_table helper generated its rows.",
+  "plan": "Test whether _repr_html_ uses _html_table to generate rows and applies consistent display styling. These truncated observations do not establish the helper call or full rendered output."
+ },
+ "cost": {
+  "input": 10043,
+  "output": 276,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 8.55
+ },
+ "start": 1798786880.6961424,
+ "end": 1798786889.734991,
+ "host": "qmx",
+ "attempt": 0
+}

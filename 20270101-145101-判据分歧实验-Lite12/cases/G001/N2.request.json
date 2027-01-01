@@ -1,0 +1,27 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "The method resets: - Sub-module import tracking",
+  "signature": "def _reset(self):",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<metaflow.cmd.develop.stub_generator.StubGenerator object at *>\"], \"error\": \"None\", \"kwargs\": {}, \"messages\": [], \"result\": \"None\", \"same_empty_set\": true, \"value\": \"set()\"}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<metaflow.cmd.develop.stub_generator.StubGenerator object at *>\"], \"error\": \"None\", \"kwargs\": {}, \"messages\": [], \"result\": \"None\", \"same_empty_set\": true, \"value\": \"set()\"}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<metaflow.cmd.develop.stub_generator.StubGenerator object at *>\"], \"error\": \"None\", \"kwargs\": {}, \"messages\": [], \"result\": \"None\", \"same_empty_set\": true, \"value\": \"set()\"}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "plan"
+ ]
+}

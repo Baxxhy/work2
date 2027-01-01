@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The cases cover several engines and extents, but omit the documented `size` behavior and only exercise default engine/extent without checking outcomes.",
+  "assertions": "The assertion checks only the stored extent transformation for explicit extents. It does not verify that the returned plot is a clone, that the source remains unchanged, or that size and engine settings are stored correctly. Execution shows cases passing, but the captured state is truncated, so it does not establish those behaviors."
+ },
+ "cost": {
+  "input": 11334,
+  "output": 106,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.59
+ },
+ "start": 1798786860.4294362,
+ "end": 1798786866.5418184,
+ "host": "qmx",
+ "attempt": 0
+}

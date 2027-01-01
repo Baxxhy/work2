@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "\"Empty or None grading_context_columns will result in an empty string return\"|columns None or length zero|return equals empty string|columns is None or len(columns)==0 and target returns \"\"|exception or nonempty return|None columns are asserted to return empty string",
+  "meta1": "\"Empty or None grading_context_columns will result in an empty string return\"|columns None or length zero|return equals empty string|columns is None or len(columns)==0 and target returns \"\"|exception or nonempty return|same behavior as V0",
+  "meta2": "\"Empty or None grading_context_columns will result in an empty string return\"|columns length zero|return equals empty string|len(columns)==0 and target returns \"\"|exception or nonempty return|permits None to raise rather than requiring empty string",
+  "observe": "def observe(case, result, error, messages):\n    a = case.get('args', ())\n    k = case.get('kwargs', {})\n    cols = a[0] if a else k.get('grading_context_columns')\n    return {'args': a, 'kwargs': k, 'columns_is_none': cols is None, 'columns_len': len(cols) if cols is not None else None, 'result': result, 'error_type': type(error).__name__ if error is not None else None, 'error_text': str(error) if error is not None else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if o['columns_is_none'] or o['columns_len'] == 0:\n        return o['error_type'] is None and o['result'] == ''\n    return None",
+  "v2": "def v2(o):\n    if o['columns_is_none']:\n        return None\n    if o['columns_len'] == 0:\n        return o['error_type'] is None and o['result'] == ''\n    return None",
+  "why1": "Columns=None, eval_values={}, indx=0. V0 rejects on exception; V1 accepts only empty-string return; V2 is inapplicable, so this distinguishes V0 from V1.",
+  "x1": "def make():\n    return {'args': (None, {}, 0), 'kwargs': {}}",
+  "why2": "Columns=[], eval_values={}, indx=0. V0 accepts empty string; V1 accepts; V2 accepts. This is a concrete baseline empty-input case.",
+  "x2": "def make():\n    return {'args': ([], {}, 0), 'kwargs': {}}",
+  "why3": "Columns=['absent'], eval_values={}, indx=0. V0 makes no nonempty-column assertion; V1 and V2 are inapplicable. The target raises for the absent key.",
+  "x3": "def make():\n    return {'args': (['absent'], {}, 0), 'kwargs': {}}",
+  "why4": "Columns='', eval_values={}, indx=0. V0 accepts empty string; V1 and V2 accept because its length is zero; the result is empty string.",
+  "x4": "def make():\n    return {'args': ('', {}, 0), 'kwargs': {}}",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 7680,
+  "output": 760,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 17.3
+ },
+ "start": 1798786855.1739342,
+ "end": 1798786874.0617876,
+ "host": "4x3090",
+ "attempt": 0
+}

@@ -1,0 +1,4 @@
+﻿host,peak_slots,peak_model_calls,online,score,failed,model_calls,net,busy_span_s,task_seconds
+4x3090,4,8,4,4,0,24,150988,555.3,1652.3
+qmx,4,8,4,4,0,24,239591,278.9,713.5
+local,4,6,4,4,0,24,293456,445.4,1651.7

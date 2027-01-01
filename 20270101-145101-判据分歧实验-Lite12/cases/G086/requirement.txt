@@ -1,0 +1,5 @@
+Args:
+    s (str): The escaped regular expression string to unescape.
+
+Returns:
+    str: The unescaped string with backslash escapes removed from metacharacters.

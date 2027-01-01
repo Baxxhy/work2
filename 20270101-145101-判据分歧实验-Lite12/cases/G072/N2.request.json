@@ -1,0 +1,32 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "Initialize a BuildTargetConfig instance for a specific build target. Signature: `def __init__(self, name: str, config: dict[str, Any], global_config: BuildConfig) -> None`. name : str — The name of the build target (e.g., 'wheel', 'sdist', or custom target names). config : dict[str, Any] — The target-specific configuration dictionary. global_config : BuildConfig — The global build configuration instance that provides default values and shared settings across all build targets.",
+  "signature": "def __init__(self, name: str, config: dict[str, Any], global_config: BuildConfig) -> None:",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"custom\", {}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {'directory': 'out'}, '_BuildConfig__targets': {'directory': 'out'}}\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"config_arg\": {}, \"config_identity\": true, \"config_state\": {}, \"error\": null, \"global_arg\": \"<hatch.project.config.BuildConfig object at *>\", \"global_identity\": true, \"global_state\": \"<hatch.project.config.BuildConfig object at *>\", \"messages\": [], \"name_arg\": \"custom\", \"name_identity\": true, \"name_state\": \"custom\", \"returned_none\": true}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"sdist\", {\"a\": 1}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {}, '_BuildConfig__targets': {}}\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"config_arg\": {\"a\": 1}, \"config_identity\": true, \"config_state\": {\"a\": 1}, \"error\": null, \"global_arg\": \"<hatch.project.config.BuildConfig object at *>\", \"global_identity\": true, \"global_state\": \"<hatch.project.config.BuildConfig object at *>\", \"messages\": [], \"name_arg\": \"sdist\", \"name_identity\": true, \"name_state\": \"sdist\", \"returned_none\": true}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"wheel\", {\"x\": 1}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {}, '_BuildConfig__targets': {}}\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"config_arg\": {\"x\": 1}, \"config_identity\": true, \"config_state\": {\"x\": 1}, \"error\": null, \"global_arg\": \"<hatch.project.config.BuildConfig object at *>\", \"global_identity\": true, \"global_state\": \"<hatch.project.config.BuildConfig object at *>\", \"messages\": [], \"name_arg\": \"wheel\", \"name_identity\": true, \"name_state\": \"wheel\", \"returned_none\": true}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"custom\", {}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {'directory': 'out', 'dependencies': ['a']}, '_BuildConfig__targets': {'directory': 'out', 'dependencies': ['a']}}\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"config_arg\": {}, \"config_identity\": true, \"config_state\": {}, \"error\": null, \"global_arg\": \"<hatch.project.config.BuildConfig object at *>\", \"global_identity\": true, \"global_state\": \"<hatch.project.config.BuildConfig object at *>\", \"messages\": [], \"name_arg\": \"custom\", \"name_identity\": true, \"name_state\": \"custom\", \"returned_none\": true}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "plan"
+ ]
+}

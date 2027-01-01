@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "按反馈补充 size、engine、extent 映射与克隆不可变性检查；不对渲染几何作断言。",
+  "code": "from seaborn._core.plot import Plot\n\n\ntarget = Plot.layout\n\n\ndef build_cases():\n    extents = [\n        (0.1, 0.2, 0.9, 0.8),\n        (0.0, 0.0, 1.0, 1.0),\n        (0.15, 0.25, 0.75, 0.85),\n    ]\n    for engine in (None, \"none\", \"constrained\", \"tight\"):\n        for extent in extents:\n            yield {\"args\": (Plot(),), \"kwargs\": {\"engine\": engine, \"extent\": extent}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"size\": (8, 5), \"engine\": \"constrained\", \"extent\": extents[0]}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"extent\": extents[0]}}\n    yield {\"args\": (Plot(),), \"kwargs\": {}}\n    for engine in (\"tight\", \"none\"):\n        yield {\"args\": (Plot(),), \"kwargs\": {\"engine\": engine}}\n\n\ndef check_case(case):\n    source = case[\"args\"][0]\n    before = {\n        \"figure\": dict(source._figure_spec),\n        \"layout\": dict(source._layout_spec),\n    }\n    kwargs = case[\"kwargs\"]\n    result = target(*case[\"args\"], **kwargs)\n    if result is source:\n        raise AssertionError(\"layout must return a clone\")\n    if source._figure_spec != before[\"figure\"] or source._layout_spec != before[\"layout\"]:\n        raise AssertionError(\"layout must not mutate the source plot\")\n    if \"size\" in kwargs and result._figure_spec.get(\"figsize\") != kwargs[\"size\"]:\n        raise AssertionError(\"size must update the figure specification\")\n    if \"engine\" in kwargs and result._layout_spec.get(\"engine\") != kwargs[\"engine\"]:\n        raise AssertionError(\"engine must update the layout specification\")\n    if \"extent\" in kwargs:\n        extent = kwargs[\"extent\"]\n        expected = (extent[0], extent[3], extent[2], extent[1]) if kwargs.get(\"engine\") == \"tight\" else extent\n        if result._layout_spec.get(\"extent\") != expected:\n            raise AssertionError(\"extent must be stored with the engine-specific ordering\")\n"
+ },
+ "cost": {
+  "input": 11462,
+  "output": 616,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 14.68
+ },
+ "start": 1798786873.12269,
+ "end": 1798786888.3051198,
+ "host": "qmx",
+ "attempt": 0
+}

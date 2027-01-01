@@ -1,0 +1,92 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Ordinary Self-Refine plus verified incremental evidence. Audit actual draft against requirement and execution even if NO counterexample or all Unknown. Compare original decisions to independently verified behaviors. Check sensitivity to violations and invariance under explicitly legal variation. Ignore inconsistent labels. Plan targeted input, observation and assertion edits separately. Keep every old input. Your code field MUST define only def check_case(case):. All old cases and exactly the selected new factories are composed automatically, never generate any additional input or call. Use local imports if needed. Invoke target(*case['args'], **case['kwargs']) exactly ONCE, raise AssertionError for violations. Handle unseen legal cases. No expected keys, replacement implementations, introspection of source or reliance on private fields unless required. Empty code only if reasoned no change. reason in Chinese: cite concrete evidence ids used, revised checks and residual uncertainty.",
+ "data": {
+  "requirement": "matrices: Dictionary containing matrix configuration data for environment generation",
+  "draft": "from hatch.project.config import ProjectConfig\n\ntarget = ProjectConfig.matrices.fget\n\ndef build_cases():\n    for matrix_data in ({}, {\"build\": {\"config\": {}, \"envs\": {}}}, {\"test\": {\"config\": {\"python\": \"3.12\"}, \"envs\": {\"py312\": {\"python\": \"3.12\"}}}}):\n        project = ProjectConfig(\".\", {})\n        project._matrices = matrix_data\n        yield {\"args\": (project,), \"kwargs\": {}}\n\ndef check_case(case):\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError(\"matrices must provide matrix configuration data as a dictionary\") from exc\n    assert isinstance(result, dict), \"matrices must be a dictionary of matrix configuration data\"\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((<hatch.project.config.ProjectConfig object at 0x7fe851d061a0>,), {})\", \"out\": \"{}\", \"state\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_matrices': None, '_matrix_variables': \"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"((<hatch.project.config.ProjectConfig object at 0x7fe851d061d0>,), {})\", \"out\": \"{'build': {'config': {}, 'envs': {}}}\", \"state\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_mat\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"((<hatch.project.config.ProjectConfig object at 0x7fe851d061a0>,), {})\", \"out\": \"{'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}\", \"state\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': No\"}], \"status\": \"pass\"}]",
+  "selected": [],
+  "evidence": [
+   {
+    "id": "a0",
+    "input": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_matrices': None, '_matrix_va\"}], \"kwargs\": {}}",
+    "facts": {
+     "returned": {},
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<hatch.project.config.ProjectConfig object at *>"
+      ],
+      "error": null,
+      "kwargs": {},
+      "matrices": {},
+      "result": {},
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|matrices: Dictionary containing matrix configuration data for environment generation|An empty dictionary is matrix configuration data.",
+    "factory": null
+   },
+   {
+    "id": "a1",
+    "input": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_in\"}], \"kwargs\": {}}",
+    "facts": {
+     "returned": {
+      "build": {
+       "config": {},
+       "envs": {}
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "<hatch.project.config.ProjectConfig object at *>"
+      ],
+      "error": null,
+      "kwargs": {},
+      "matrices": {
+       "build": {
+        "config": {},
+        "envs": {}
+       }
+      },
+      "result": {
+       "build": {
+        "config": {},
+        "envs": {}
+       }
+      },
+      "same_object": true,
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|matrices: Dictionary containing matrix configuration data for environment generation|A dictionary with a build entry is matrix configuration data; no matrix-name restriction is stated.",
+    "factory": null
+   }
+  ],
+  "criteria": [
+   "matrices: Dictionary containing matrix configuration data for environment generation|precondition|observable|accept iff result is a dict|reject iff result is not a dict|V1 accepts only dict results, without checking identity or contents",
+   "matrices: Dictionary containing matrix configuration data for environment generation|precondition|observable|accept iff result is the stored _matrices object|reject iff result is not the stored _matrices object|V2 additionally requires the property to return the configured object itself"
+  ],
+  "plan": "Test that the property provides dictionary-shaped matrix configuration for environment generation, including empty and populated cases. The requirement does not establish object identity, mutation semantics, nested value transformations, or permitted matrix names.",
+  "source_sha256": "7a7c610bf9a800c5054ad6cc2fab71a837f75c5c3ad1053d92d4f70148c8a96b"
+ },
+ "fields": [
+  "reason",
+  "code"
+ ]
+}

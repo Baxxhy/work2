@@ -1,0 +1,1 @@
+@property span_id. The ID of the span. This is only unique within a trace. Returns: None: Always returns None for no-op spans since they don't have actual span IDs. This is a no-op implementation that returns None to maintain interface compatibility while indicating that no actual span tracking is occurring.

@@ -1,0 +1,24 @@
+{
+ "reply": {
+  "e0": "Forbidden|Returns a copy of the Plot object|The result is a Plot with the requested sharing specification, but the observation says it is the same object as the receiver, not a copy.",
+  "e1": "Forbidden|Returns a copy of the Plot object|With no sharing arguments, the result is a Plot but is observed to be the same object as the receiver.",
+  "e2": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: false` sharing specification, but it is observed to be the same object as the receiver.",
+  "e3": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: true, y: false` sharing specifications, but it is observed to be the same object as the receiver.",
+  "e4": "Forbidden|Returns a copy of the Plot object|The result has the requested `x: row, y: col` sharing specifications, but it is observed to be the same object as the receiver.",
+  "e5": "Forbidden|Returns a copy of the Plot object|The result has the requested sharing specifications, but it is observed to be the same object as the receiver.",
+  "plan": "Test whether the returned Plot is distinct from the receiver while carrying the requested sharing specifications, including no arguments and supported bool/string values. These observations show matching specifications but report the same object; they do not establish behavior for other values or invalid inputs."
+ },
+ "cost": {
+  "input": 11006,
+  "output": 415,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.98
+ },
+ "start": 1798786882.5552752,
+ "end": 1798786894.0640624,
+ "host": "qmx",
+ "attempt": 0
+}

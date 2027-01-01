@@ -1,0 +1,30 @@
+{
+ "reply": {
+  "e0": "Allowed|When width or precision are omitted and strict=False, default values are used based on the format type.|A has a documented default-width behavior and the observed tuple is consistent with it.",
+  "e1": "Allowed|For unspecified widths when strict=False, uses default values from ASCII_DEFAULT_WIDTHS.|I's observed width 10 is a permitted default value.",
+  "e2": "Unknown||The requirement allows a default width for J but does not provide its value or explicitly list J in ASCII_DEFAULT_WIDTHS.",
+  "e3": "Unknown||A floating format may use defaults when width or precision is omitted, but the requirement gives no default values for F.",
+  "e4": "Unknown||The stated precision rule concerns precision greater than or equal to total width, but this input has no explicit precision; the requirement does not specify whether an implied precision is chosen or how it is validated.",
+  "e5": "Unknown||The requirement does not specify the default precision used when an F width is explicit but precision is omitted.",
+  "e6": "Allowed|precision value is always zero unless the format is one of 'E', 'F', or 'D' (floating-point formats).|F is a floating-point format, so precision zero is permitted; the explicit width and precision are valid under the stated width relation.",
+  "e7": "Allowed|Format specifications can include width (e.g., 'A10', 'I6') and for floating-point types, precision (e.g., 'F8.2', 'E12.5').|F8.2 is an explicitly supported form and has precision less than width.",
+  "e8": "Unknown||The input has explicit width and precision, but the requirement does not state that precision must be positive or less than width—only that precision must be less than total width; here it is.",
+  "e9": "Allowed|Format specifications can include width (e.g., 'A10', 'I6') and for floating-point types, precision (e.g., 'F8.2', 'E12.5').|E12.5 is an explicitly supported form and satisfies precision less than width.",
+  "e10": "Unknown||D is listed as a supported floating-point format, but the examples do not specify whether this width/precision combination is valid beyond the stated precision-width relation.",
+  "e11": "Allowed|Also raised if width is not a positive integer|I0 has width zero and therefore must raise VerifyError.",
+  "plan": "Check each observation only against explicit format, default, strictness, and numeric constraints. Exact default values and unspecified parsing details cannot be concluded from the requirement; implementation behavior alone is not normative."
+ },
+ "cost": {
+  "input": 7817,
+  "output": 541,
+  "cached": 7814,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 31.11
+ },
+ "start": 1798786834.3518083,
+ "end": 1798786867.605295,
+ "host": "4x3090",
+ "attempt": 0
+}

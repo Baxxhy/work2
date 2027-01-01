@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "e0": "Forbidden|Returns: None: Always returns None for no-op spans since they don't have actual span IDs.|For the supplied NoOpSpan instance, the observed result is \"no-op\" rather than None, violating the stated return behavior.",
+  "plan": "Test span_id on valid NoOpSpan instances and verify it always returns None. This observation does not establish behavior for other span types or invalid inputs."
+ },
+ "cost": {
+  "input": 6398,
+  "output": 150,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.99
+ },
+ "start": 1798786881.8796794,
+ "end": 1798786888.656479,
+ "host": "4x3090",
+ "attempt": 0
+}

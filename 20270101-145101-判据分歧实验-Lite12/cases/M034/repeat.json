@@ -1,0 +1,14 @@
+{
+ "x1": {
+  "id": "x1",
+  "error": "TypeError: NoOpSpan.__init__() got an unexpected keyword argument 'name'"
+ },
+ "x3": {
+  "id": "x3",
+  "error": "TypeError: NoOpSpan.__init__() got an unexpected keyword argument 'name'"
+ },
+ "x2": {
+  "id": "x2",
+  "error": "TypeError: NoOpSpan.__init__() got an unexpected keyword argument 'name'"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "instruction": "Use only these data. The requirement is authoritative. Source and draft can be wrong. Keep existing target, no repository edits, no tools, no scoring speculation. Limit reasoning to about 1800 tokens per step. Self-Refine: review this critique against ordinary execution feedback and requirement. Prioritize sound concrete input and assertion edits. No substitute implementations. 500 words max.",
+ "data": {
+  "requirement": "matrices: Dictionary containing matrix configuration data for environment generation",
+  "draft": "from hatch.project.config import ProjectConfig\n\ntarget = ProjectConfig.matrices.fget\n\ndef build_cases():\n    for matrix_data in ({}, {\"build\": {\"config\": {}, \"envs\": {}}}, {\"test\": {\"config\": {\"python\": \"3.12\"}, \"envs\": {\"py312\": {\"python\": \"3.12\"}}}}):\n        project = ProjectConfig(\".\", {})\n        project._matrices = matrix_data\n        yield {\"args\": (project,), \"kwargs\": {}}\n\ndef check_case(case):\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError(\"matrices must provide matrix configuration data as a dictionary\") from exc\n    assert isinstance(result, dict), \"matrices must be a dictionary of matrix configuration data\"\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((<hatch.project.config.ProjectConfig object at 0x7fe851d061a0>,), {})\", \"out\": \"{}\", \"state\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_matrices': None, '_matrix_variables': \"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"((<hatch.project.config.ProjectConfig object at 0x7fe851d061d0>,), {})\", \"out\": \"{'build': {'config': {}, 'envs': {}}}\", \"state\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_mat\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"((<hatch.project.config.ProjectConfig object at 0x7fe851d061a0>,), {})\", \"out\": \"{'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}\", \"state\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': No\"}], \"status\": \"pass\"}]",
+  "review": {
+   "inputs": "The cases exercise the property with empty and nested dictionaries; execution shows each call returns the assigned value and passes. They do not verify behavior for non-dictionary values or that the returned data is used for environment generation.",
+   "assertions": "The dict-type assertion matches the stated requirement for the tested inputs. The exception wrapper adds little coverage because the property is a direct attribute return, and no assertion checks identity or preservation of the matrix configuration."
+  },
+  "source_sha256": "7a7c610bf9a800c5054ad6cc2fab71a837f75c5c3ad1053d92d4f70148c8a96b"
+ },
+ "fields": [
+  "plan"
+ ]
+}

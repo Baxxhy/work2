@@ -1,0 +1,9 @@
+{
+ "input": 15717,
+ "output": 992,
+ "cached": 0,
+ "text_only": true,
+ "model": "gpt-6-luna",
+ "effort": "medium",
+ "seconds": 21.61
+}

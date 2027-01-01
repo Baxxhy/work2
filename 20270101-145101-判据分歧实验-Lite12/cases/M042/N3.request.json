@@ -1,0 +1,801 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Ordinary Self-Refine plus verified incremental evidence. Audit actual draft against requirement and execution even if NO counterexample or all Unknown. Compare original decisions to independently verified behaviors. Check sensitivity to violations and invariance under explicitly legal variation. Ignore inconsistent labels. Plan targeted input, observation and assertion edits separately. Keep every old input. Your code field MUST define only def check_case(case):. All old cases and exactly the selected new factories are composed automatically, never generate any additional input or call. Use local imports if needed. Invoke target(*case['args'], **case['kwargs']) exactly ONCE, raise AssertionError for violations. Handle unseen legal cases. No expected keys, replacement implementations, introspection of source or reliance on private fields unless required. Empty code only if reasoned no change. reason in Chinese: cite concrete evidence ids used, revised checks and residual uncertainty.",
+ "data": {
+  "requirement": "Parameters: extent : (left, bottom, right, top) - Boundaries of the plot layout, in fractions of the figure size. Takes effect through the layout engine; exact results will vary across engines. Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.",
+  "draft": "from seaborn._core.plot import Plot\n\n\ntarget = Plot.layout\n\n\ndef build_cases():\n    extents = [\n        (0.1, 0.2, 0.9, 0.8),\n        (0.0, 0.0, 1.0, 1.0),\n        (0.15, 0.25, 0.75, 0.85),\n    ]\n    for engine in (None, \"none\", \"constrained\", \"tight\"):\n        for extent in extents:\n            yield {\"args\": (Plot(),), \"kwargs\": {\"engine\": engine, \"extent\": extent}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"extent\": extents[0]}}\n    yield {\"args\": (Plot(),), \"kwargs\": {}}\n    for engine in (\"tight\", \"none\"):\n        yield {\"args\": (Plot(),), \"kwargs\": {\"engine\": engine}}\n\n\ndef check_case(case):\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError(\"layout must accept a valid extent and engine\") from exc\n    if \"extent\" in case[\"kwargs\"]:\n        extent = case[\"kwargs\"][\"extent\"]\n        engine = case[\"kwargs\"].get(\"engine\")\n        expected = (extent[0], extent[3], extent[2], extent[1]) if engine == \"tight\" else extent\n        assert result._layout_spec.get(\"extent\") == expected\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536c80>,), {'engine': None, 'extent': (0.1, 0.2, 0.9, 0.8)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536fb0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536d70>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536fb0>,), {'engine': None, 'extent': (0.0, 0.0, 1.0, 1.0)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536c80>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536f80>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536c80>,), {'engine': None, 'extent': (0.15, 0.25, 0.75, 0.85)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536fb0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536d70>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 3, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536fb0>,), {'engine': 'none', 'extent': (0.1, 0.2, 0.9, 0.8)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536c80>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536f80>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 4, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536c80>,), {'engine': 'none', 'extent': (0.0, 0.0, 1.0, 1.0)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536fb0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536d70>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 5, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536fb0>,), {'engine': 'none', 'extent': (0.15, 0.25, 0.75, 0.85)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536c80>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536f80>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 6, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536c80>,), {'engine': 'constrained', 'extent': (0.1, 0.2, 0.9, 0.8)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536fb0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536d70>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 7, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536fb0>,), {'engine': 'constrained', 'extent': (0.0, 0.0, 1.0, 1.0)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536c80>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536f80>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 8, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536c80>,), {'engine': 'constrained', 'extent': (0.15, 0.25, 0.75, 0.85)})\", \"out\": \"<seaborn._core.plot.Plot object at 0x7fa764536fb0>\", \"state\": \"{'_data': <seaborn._core.data.PlotData object at 0x7fa764536d70>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layout_spec': {\"}], \"status\": \"pass\"}, {\"i\": 9, \"calls\": [{\"in\": \"((<seaborn._core.plot.Plot object at 0x7fa764536fb0>,), {'engine': 'tight', 'extent': (0.1, 0.2, 0.9, 0.8)}",
+  "selected": [],
+  "evidence": [
+   {
+    "id": "a9",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "tight",
+        "extent": "(0.1, 0.8, 0.9, 0.2)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "tight",
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "tight",
+       "extent": [
+        0.1,
+        0.8,
+        0.9,
+        0.2
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Reject",
+     "Reject"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+    "factory": null
+   },
+   {
+    "id": "a10",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "tight",
+        "extent": "(0.0, 1.0, 1.0, 0.0)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "tight",
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "tight",
+       "extent": [
+        0.0,
+        1.0,
+        1.0,
+        0.0
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Reject",
+     "Reject"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+    "factory": null
+   },
+   {
+    "id": "a11",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"tight\", \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "tight",
+        "extent": "(0.15, 0.85, 0.75, 0.25)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "tight",
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "tight",
+       "extent": [
+        0.15,
+        0.85,
+        0.75,
+        0.25
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Reject",
+     "Reject"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|extent : (left, bottom, right, top)|The returned extent swaps bottom and top for engine=\"tight\", contrary to the specified ordering.",
+    "factory": null
+   },
+   {
+    "id": "a0",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": null, \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": null,
+        "extent": "(0.1, 0.2, 0.9, 0.8)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": null,
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": null,
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+    "factory": null
+   },
+   {
+    "id": "a1",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": null, \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": null,
+        "extent": "(0.0, 0.0, 1.0, 1.0)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": null,
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": null,
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+    "factory": null
+   },
+   {
+    "id": "a2",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": null, \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": null,
+        "extent": "(0.15, 0.25, 0.75, 0.85)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": null,
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": null,
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|extent : (left, bottom, right, top)|With no layout engine, the returned extent preserves the specified order.",
+    "factory": null
+   },
+   {
+    "id": "a3",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "none",
+        "extent": "(0.1, 0.2, 0.9, 0.8)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "none",
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "none",
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+    "factory": null
+   },
+   {
+    "id": "a4",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "none",
+        "extent": "(0.0, 0.0, 1.0, 1.0)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "none",
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "none",
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+    "factory": null
+   },
+   {
+    "id": "a5",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"none\", \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "none",
+        "extent": "(0.15, 0.25, 0.75, 0.85)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "none",
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "none",
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|extent : (left, bottom, right, top)|With engine=\"none\", the returned extent preserves the specified order.",
+    "factory": null
+   },
+   {
+    "id": "a6",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.1, 0.2, 0.9, 0.8]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "constrained",
+        "extent": "(0.1, 0.2, 0.9, 0.8)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "constrained",
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "constrained",
+       "extent": [
+        0.1,
+        0.2,
+        0.9,
+        0.8
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+    "factory": null
+   },
+   {
+    "id": "a7",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.0, 0.0, 1.0, 1.0]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "constrained",
+        "extent": "(0.0, 0.0, 1.0, 1.0)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "constrained",
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "constrained",
+       "extent": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+    "factory": null
+   },
+   {
+    "id": "a8",
+    "input": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"engine\": \"constrained\", \"extent\": [0.15, 0.25, 0.75, 0.85]}}",
+    "facts": {
+     "returned": {
+      "cls": "Plot",
+      "fields": {
+       "_data": {
+        "cls": "PlotData",
+        "fields": "{'frame': Empty DataFrame\nColumns: []\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}"
+       },
+       "_layers": [],
+       "_scales": {},
+       "_shares": {},
+       "_limits": {},
+       "_labels": {},
+       "_theme": {},
+       "_facet_spec": {},
+       "_pair_spec": {},
+       "_figure_spec": {},
+       "_subplot_spec": {},
+       "_layout_spec": {
+        "engine": "constrained",
+        "extent": "(0.15, 0.25, 0.75, 0.85)"
+       }
+      }
+     },
+     "exception": null,
+     "messages": [],
+     "o": {
+      "error_text": null,
+      "error_type": null,
+      "input_layout": {},
+      "kwargs": {
+       "engine": "constrained",
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "result_is_input": false,
+      "result_layout": {
+       "engine": "constrained",
+       "extent": [
+        0.15,
+        0.25,
+        0.75,
+        0.85
+       ]
+      },
+      "return_type": "Plot",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Pass",
+     "Pass",
+     "Pass"
+    ],
+    "label": "Allowed",
+    "reason": "Allowed|exact results will vary across engines|The constrained engine preserves the specified order; the requirement allows engine-dependent results.",
+    "factory": null
+   }
+  ],
+  "criteria": [
+   "Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.|The API accepts engine values including \"none\" and an extent tuple|extent specifies layout boundaries; for engine=\"none\" it excludes axis decorations|for any supplied extent, stored result extent equals supplied tuple without reordering|rejects if the stored extent differs, including under engine=\"tight\"|Unlike V0, treats extent tuple orientation uniformly across engines.",
+   "Takes effect through the layout engine; exact results will vary across engines.|The API accepts engine values including \"tight\" and an extent tuple|extent takes effect through the engine and exact results can vary by engine|for any supplied extent, stored result extent equals supplied tuple unchanged|rejects if the stored extent differs, including under engine=\"tight\"|Unlike V0, does not require the tight-engine coordinate swap."
+  ],
+  "plan": "Check that extent inputs follow (left, bottom, right, top), including engine=\"none\" behavior. Engine-dependent results are explicitly allowed to vary; these observations do not establish actual rendered plot boundaries or behavior with decorations.",
+  "source_sha256": "4afb1e61ff46354d31738a739ed573f50039dd87ff59624bfbdb35254f29c390"
+ },
+ "fields": [
+  "reason",
+  "code"
+ ]
+}

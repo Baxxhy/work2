@@ -1,0 +1,21 @@
+{
+ "reply": {
+  "e0": "Allowed|- Sub-module import tracking|The observed empty set is consistent with resetting sub-module import tracking.",
+  "e1": "Allowed|- Sub-module import tracking|The observed empty set is consistent with resetting sub-module import tracking.",
+  "e2": "Allowed|- Sub-module import tracking|The observed empty set is consistent with resetting sub-module import tracking.",
+  "plan": "Test that _reset clears sub-module import tracking from a populated state. The requirement does not specify other state changes or the return value."
+ },
+ "cost": {
+  "input": 12814,
+  "output": 264,
+  "cached": 12811,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 29.59
+ },
+ "start": 1798786920.5207028,
+ "end": 1798786950.7622292,
+ "host": "local",
+ "attempt": 0
+}

@@ -1,0 +1,15 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    receiver = case['args'][0] if case.get('args') else None\n    return {'args': case.get('args'), 'kwargs': case.get('kwargs'), 'receiver_type': type(receiver).__name__ if receiver is not None else None, 'receiver_span': getattr(receiver, '_span', None), 'receiver_attributes': getattr(receiver, '_attributes', None), 'result': result, 'is_result_none': result is None, 'error': type(error).__name__ if error is not None else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None:\n        return False\n    return o['is_result_none']",
+  "v2": "def v2(o):\n    if o['error'] is not None:\n        return False\n    return o['result'] == 'no-op'",
+  "x1": "def make():\n    return {'args': (NoOpSpan(name='scene-one'),), 'kwargs': {}}",
+  "x2": "def make():\n    return {'args': (NoOpSpan(name='scene-two'),), 'kwargs': {}}",
+  "x3": "def make():\n    return {'args': (NoOpSpan(name='scene-three'),), 'kwargs': {}}"
+ },
+ "errors": {
+  "v2_meta": "Untrusted rationale. Use full R, never treat as label."
+ },
+ "requirement": "@property span_id. The ID of the span. This is only unique within a trace. Returns: None: Always returns None for no-op spans since they don't have actual span IDs. This is a no-op implementation that returns None to maintain interface compatibility while indicating that no actual span tracking is occurring.",
+ "actual_V0": "def check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('span_id must return None') from exc\n    assert result is None"
+}

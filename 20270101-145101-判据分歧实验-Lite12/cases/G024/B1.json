@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The cases cover `None`, zero, and retry values below, equal to, and above the request timeout. Execution shows no exceptions in these cases.",
+  "assertions": "The warning expectation matches the visible source: warn only when both values are non-None and retry timeout is less than request timeout. `bool(caught)` does not verify warning type or message, so those details remain unchecked."
+ },
+ "cost": {
+  "input": 6870,
+  "output": 92,
+  "cached": 4864,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.06
+ },
+ "start": 1798786855.8153465,
+ "end": 1798786861.8132725,
+ "host": "4x3090",
+ "attempt": 0
+}

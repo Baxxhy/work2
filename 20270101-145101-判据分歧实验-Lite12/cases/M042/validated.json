@@ -1,0 +1,10 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    obj = case[\"args\"][0]\n    kw = case[\"kwargs\"]\n    return {\"kwargs\": dict(kw), \"result_is_input\": result is obj, \"input_layout\": dict(obj._layout_spec), \"result_layout\": dict(result._layout_spec) if result is not None else None, \"return_type\": type(result).__name__ if result is not None else None, \"error_type\": type(error).__name__ if error else None, \"error_text\": str(error) if error else None, \"warnings\": list(messages)}",
+  "v1": "def v1(o):\n    if o[\"error_type\"]: return False\n    kw=o[\"kwargs\"]\n    if \"extent\" not in kw: return None\n    return o[\"result_layout\"].get(\"extent\") == kw[\"extent\"]",
+  "v2": "def v2(o):\n    if o[\"error_type\"]: return False\n    kw=o[\"kwargs\"]\n    if \"extent\" not in kw: return None\n    return o[\"result_layout\"].get(\"extent\") == kw[\"extent\"]"
+ },
+ "errors": {},
+ "requirement": "Parameters: extent : (left, bottom, right, top) - Boundaries of the plot layout, in fractions of the figure size. Takes effect through the layout engine; exact results will vary across engines. Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine=\"none\"`.",
+ "actual_V0": "def check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('layout must accept a valid extent and engine') from exc\n    if 'extent' in case['kwargs']:\n        extent = case['kwargs']['extent']\n        engine = case['kwargs'].get('engine')\n        expected = (extent[0], extent[3], extent[2], extent[1]) if engine == 'tight' else extent\n        assert result._layout_spec.get('extent') == expected"
+}

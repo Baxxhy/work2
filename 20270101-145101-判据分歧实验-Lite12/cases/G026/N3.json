@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 a0 确认空列表返回空字符串；执行记录显示 None 实际抛出 TypeError，与固定要求冲突。修订为仅调用目标一次并断言 None 与空序列均返回空字符串；非空列行为不作判断。",
+  "code": "def check_case(case):\n    result = target(*case['args'], **case['kwargs'])\n    columns = case['args'][0] if case['args'] else case['kwargs'].get('grading_context_columns')\n    if columns is None or len(columns) == 0:\n        if result != \"\":\n            raise AssertionError(\"empty or None grading_context_columns must return an empty string\")"
+ },
+ "cost": {
+  "input": 7554,
+  "output": 165,
+  "cached": 4864,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 6.79
+ },
+ "start": 1798786890.5375044,
+ "end": 1798786897.6165156,
+ "host": "4x3090",
+ "attempt": 0
+}

@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The `None` case fails because the source iterates over `grading_context_columns` before checking whether it is `None`. Empty list and empty string cases return `\"\"`.",
+  "assertions": "The draft’s empty/None assertion is valid, and execution confirms a failure for `None`. Non-empty cases are only invoked without validating their expected outputs or exceptions, so those cases do not meaningfully assert behavior."
+ },
+ "cost": {
+  "input": 7104,
+  "output": 97,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 4.95
+ },
+ "start": 1798786855.1740224,
+ "end": 1798786861.7078369,
+ "host": "4x3090",
+ "attempt": 0
+}

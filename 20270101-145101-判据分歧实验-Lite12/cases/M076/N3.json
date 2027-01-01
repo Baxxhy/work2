@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 a0、a1 表明空及含 build 配置的字典均原样返回；要求只规定字典形状，未要求身份或校验嵌套结构。原检查符合该要求，保留；残余不确定性是未给出其他输入约束。",
+  "code": "def check_case(case):\n    result = target(*case['args'], **case['kwargs'])\n    assert isinstance(result, dict), 'matrices must be a dictionary of matrix configuration data'\n"
+ },
+ "cost": {
+  "input": 13593,
+  "output": 126,
+  "cached": 11520,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.55
+ },
+ "start": 1798786959.3478656,
+ "end": 1798786965.7801309,
+ "host": "local",
+ "attempt": 0
+}

@@ -1,0 +1,42 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "Returns: Plot - Returns a copy of the Plot object with updated sharing specifications. Use method chaining to continue building the plot.",
+  "signature": "def share(self, **shares: bool | str) -> Plot:",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": \"row\"}}",
+    "observation": "{\"returned\": {\"cls\": \"Plot\", \"fields\": {\"_data\": {\"cls\": \"PlotData\", \"fields\": \"{'frame': Empty DataFrame\\nColumns: []\\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}\"}, \"_layers\": [], \"_scales\": {}, \"_shares\": {\"x\": \"row\"}, \"_limits\": {}, \"_labels\": {}, \"_theme\": {}, \"_facet_spec\": {}, \"_pair_spec\": {}, \"_figure_spec\": {}, \"_subplot_spec\": {}, \"_layout_spec\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<seaborn._core.plot.Plot object at *>\"], \"error\": null, \"kwargs\": {\"x\": \"row\"}, \"receiver_is_plot\": true, \"receiver_shares\": {\"x\": \"row\"}, \"result_is_plot\": true, \"result_shares\": {\"x\": \"row\"}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": {\"cls\": \"Plot\", \"fields\": {\"_data\": {\"cls\": \"PlotData\", \"fields\": \"{'frame': Empty DataFrame\\nColumns: []\\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}\"}, \"_layers\": [], \"_scales\": {}, \"_shares\": {}, \"_limits\": {}, \"_labels\": {}, \"_theme\": {}, \"_facet_spec\": {}, \"_pair_spec\": {}, \"_figure_spec\": {}, \"_subplot_spec\": {}, \"_layout_spec\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<seaborn._core.plot.Plot object at *>\"], \"error\": null, \"kwargs\": {}, \"receiver_is_plot\": true, \"receiver_shares\": {}, \"result_is_plot\": true, \"result_shares\": {}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": false}}",
+    "observation": "{\"returned\": {\"cls\": \"Plot\", \"fields\": {\"_data\": {\"cls\": \"PlotData\", \"fields\": \"{'frame': Empty DataFrame\\nColumns: []\\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}\"}, \"_layers\": [], \"_scales\": {}, \"_shares\": {\"x\": false}, \"_limits\": {}, \"_labels\": {}, \"_theme\": {}, \"_facet_spec\": {}, \"_pair_spec\": {}, \"_figure_spec\": {}, \"_subplot_spec\": {}, \"_layout_spec\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<seaborn._core.plot.Plot object at *>\"], \"error\": null, \"kwargs\": {\"x\": false}, \"receiver_is_plot\": true, \"receiver_shares\": {\"x\": false}, \"result_is_plot\": true, \"result_shares\": {\"x\": false}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": true, \"y\": false}}",
+    "observation": "{\"returned\": {\"cls\": \"Plot\", \"fields\": {\"_data\": {\"cls\": \"PlotData\", \"fields\": \"{'frame': Empty DataFrame\\nColumns: []\\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}\"}, \"_layers\": [], \"_scales\": {}, \"_shares\": {\"x\": true, \"y\": false}, \"_limits\": {}, \"_labels\": {}, \"_theme\": {}, \"_facet_spec\": {}, \"_pair_spec\": {}, \"_figure_spec\": {}, \"_subplot_spec\": {}, \"_layout_spec\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<seaborn._core.plot.Plot object at *>\"], \"error\": null, \"kwargs\": {\"x\": true, \"y\": false}, \"receiver_is_plot\": true, \"receiver_shares\": {\"x\": true, \"y\": false}, \"result_is_plot\": true, \"result_shares\": {\"x\": true, \"y\": false}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e4": {
+    "inputs": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {}, '_pair_spec': {}, '_figure_spec': {}, '_subplot_spec': {}, '_layou\"}], \"kwargs\": {\"x\": \"row\", \"y\": \"col\"}}",
+    "observation": "{\"returned\": {\"cls\": \"Plot\", \"fields\": {\"_data\": {\"cls\": \"PlotData\", \"fields\": \"{'frame': Empty DataFrame\\nColumns: []\\nIndex: [], 'names': {}, 'ids': {}, 'frames': {}, 'source_data': None, 'source_vars': {}}\"}, \"_layers\": [], \"_scales\": {}, \"_shares\": {\"x\": \"row\", \"y\": \"col\"}, \"_limits\": {}, \"_labels\": {}, \"_theme\": {}, \"_facet_spec\": {}, \"_pair_spec\": {}, \"_figure_spec\": {}, \"_subplot_spec\": {}, \"_layout_spec\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<seaborn._core.plot.Plot object at *>\"], \"error\": null, \"kwargs\": {\"x\": \"row\", \"y\": \"col\"}, \"receiver_is_plot\": true, \"receiver_shares\": {\"x\": \"row\", \"y\": \"col\"}, \"result_is_plot\": true, \"result_shares\": {\"x\": \"row\", \"y\": \"col\"}, \"same_object\": true, \"warnings\": []}}"
+   },
+   "e5": {
+    "inputs": "{\"args\": [{\"cls\": \"Plot\", \"fields\": \"{'_data': <seaborn._core.data.PlotData object at *>, '_layers': [], '_scales': {}, '_shares': {'x': False}, '_limits': {}, '_labels': {}, '_theme': {}, '_facet_spec': {'variables': {'col': 'g'}, 'structure': {}, 'wrap': None}, \"}], \"kwargs\": {\"x\": \"col\", \"y\": true}}",
+    "observation": "{\"returned\": {\"cls\": \"Plot\", \"fields\": {\"_data\": {\"cls\": \"PlotData\", \"fields\": \"{'frame':    x\\n0  1\\n1  2, 'names': {'x': 'x'}, 'ids': {'x': 'x'}, 'frames': {}, 'source_data': {'x': [1, 2], 'g': ['a', 'b']}, 'source_vars': {'x': 'x'}}\"}, \"_layers\": [], \"_scales\": {}, \"_shares\": {\"x\": \"col\", \"y\": true}, \"_limits\": {}, \"_labels\": {}, \"_theme\": {}, \"_facet_spec\": {\"variables\": \"{'col': 'g'}\", \"structure\": \"{}\", \"wrap\": null}, \"_pair_spec\": {}, \"_figure_spec\": {}, \"_subplot_spec\": {}, \"_layout_spec\": {}}}, \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"<seaborn._core.plot.Plot object at *>\"], \"error\": null, \"kwargs\": {\"x\": \"col\", \"y\": true}, \"receiver_is_plot\": true, \"receiver_shares\": {\"x\": \"col\", \"y\": true}, \"result_is_plot\": true, \"result_shares\": {\"x\": \"col\", \"y\": true}, \"same_object\": true, \"warnings\": []}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "plan"
+ ]
+}

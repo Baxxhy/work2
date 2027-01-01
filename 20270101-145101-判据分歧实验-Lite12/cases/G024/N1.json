@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "assert bool(caught) == expected|timeout and retry values in the listed cases|bool(caught)|warning iff both values are not None and retry < timeout|no warning in all other listed cases|none",
+  "meta1": "retry_timeout_seconds (int | None): Maximum time in seconds to spend on all retry attempts combined.|input values are integers or None|warnings emitted by the validator|warn iff both values are integers and retry < timeout, including zero and negative integers|otherwise do not warn|same boundary, broader input domain",
+  "meta2": "If None, no retry timeout validation is performed.|retry_timeout_seconds is None|warnings emitted by the validator|never warn when retry is None, even if timeout is supplied|warn when retry is less than a non-None timeout|accepts negative retry values as ordinary integers",
+  "observe": "def observe(case, result, error, messages):\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'result_is_none': result is None, 'error': None if error is None else type(error).__name__, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if len(o['args']) < 2: return None\n    timeout, retry = o['args'][:2]\n    return o['error'] is None and bool(o['warnings']) == (timeout is not None and retry is not None and retry < timeout)",
+  "v2": "def v2(o):\n    if len(o['args']) < 2: return None\n    timeout, retry = o['args'][:2]\n    expected = timeout is not None and retry is not None and retry < timeout and timeout > 0 and retry >= 0\n    return o['error'] is None and bool(o['warnings']) == expected",
+  "why1": "timeout=2, retry=0; call validator. V0 and V1 warn; V2 does not, because V2 requires retry >= 0.",
+  "x1": "def make(): return {'args': (2, 0), 'kwargs': {}}",
+  "why2": "timeout=0, retry=-1; call validator. V0 and V1 warn; V2 does not, because V2 requires a positive timeout and nonnegative retry.",
+  "x2": "def make(): return {'args': (0, -1), 'kwargs': {}}",
+  "why3": "timeout=-1, retry=-2; call validator. V0 and V1 warn; V2 does not, because its extra domain restriction rejects negative values.",
+  "x3": "def make(): return {'args': (-1, -2), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 7446,
+  "output": 655,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 15.17
+ },
+ "start": 1798786855.815149,
+ "end": 1798786871.9292037,
+ "host": "4x3090",
+ "attempt": 0
+}

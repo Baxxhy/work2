@@ -1,0 +1,16 @@
+{
+ "instruction": "Use only these data. The requirement is authoritative. Source and draft can be wrong. Keep existing target, no repository edits, no tools, no scoring speculation. Limit reasoning to about 1800 tokens per step. Self-Refine: review this critique against ordinary execution feedback and requirement. Prioritize sound concrete input and assertion edits. No substitute implementations. 500 words max.",
+ "data": {
+  "requirement": "The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.",
+  "draft": "import sys\nsys.path.insert(0, \"/testbed\")\nfrom seaborn._core.plot import ThemeConfig\n\ntarget = ThemeConfig._repr_html_\n\ndef build_cases():\n    yield {\"args\": (ThemeConfig(),), \"kwargs\": {}}\n\ndef check_case(case):\n    obj = case[\"args\"][0] if case[\"args\"] else case[\"kwargs\"].get(\"self\")\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError(\"HTML representation must be produced\") from exc\n    assert isinstance(result, str)\n    assert \"<div style='height: 300px'>\" in result\n    assert \"<div style='border-style: inset; border-width: 2px'>\" in result\n    assert result.startswith(\"<div style='height: 300px'>\")\n    assert result.rstrip().endswith(\"</div>\")\n    assert \"<table>\" in result and \"</table>\" in result\n    assert obj is not None\n    for k, v in obj.items():\n        row = f\"<tr><td>{k}:</td><td style='text-align:left'>{v!r}</td></tr>\"\n        assert row in result\n\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((ThemeConfig({'axes.autolimit_mode': 'data',\\n             'axes.axisbelow': True,\\n             'axes.edgecolor': 'white',\\n             'axes.facecolor': '#EAEAF2',\\n             'axes.formatter.limits': [-5, 6],\\n             'axes.formatter.min_expon\", \"out\": \"\\\"<div style='height: 300px'>\\\\n<div style='border-style: inset; border-width: 2px'>\\\\n<table>\\\\n<tr><td>axes.autolimit_mode:</td><td style='text-align:left'>'data'</td></tr>\\\\n<tr><td>axes.axisbelow:</td><td style='text-align:left'>True</td></tr>\\\\n<tr><t\", \"state\": \"{}\"}], \"status\": \"pass\"}]",
+  "review": {
+   "inputs": "The case passes and confirms the returned HTML is a string with the expected wrappers and table rows. It does not directly verify that `_html_table` was used; a different implementation could produce the same HTML. The generic closing-tag check only confirms the final `</div>`, not that wrapper tags are balanced.",
+   "assertions": "Add a focused check that `_html_table` is called and its returned rows are included. The current assertions do not fully establish consistent styling for all displayed content; they check the two wrapper styles and only require table tags and rows."
+  },
+  "source_sha256": "760276d55a5e3a69d329636a8ba366c50cc58891a326c965c69b5d3bff5ccd41"
+ },
+ "fields": [
+  "plan"
+ ]
+}

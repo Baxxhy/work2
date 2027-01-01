@@ -1,0 +1,95 @@
+[
+ {
+  "id": "a0",
+  "key": "2cb2ce0bc663a7fca06bd8a424cf99f258bc62b4ba5fd3c63d13e7df5e95d4bb",
+  "initial": "{\"args\": [{\"cls\": \"NoOpSpan\", \"fields\": \"{'_span': NonRecordingSpan(None), '_attributes': {}}\"}], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "no-op",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "NoOpSpan(name=None, trace_id='MLFLOW_NO_OP_SPAN_TRACE_ID', span_id='no-op', parent_id=None)"
+    ],
+    "error": null,
+    "is_result_none": false,
+    "kwargs": {},
+    "receiver_attributes": {},
+    "receiver_span": "NonRecordingSpan(None)",
+    "receiver_type": "NoOpSpan",
+    "result": "no-op",
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V2",
+   "V1-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Forbidden|Returns: None: Always returns None for no-op spans since they don't have actual span IDs.|For the supplied NoOpSpan instance, the observed result is \"no-op\" rather than None, violating the stated return behavior.",
+  "label": "Forbidden",
+  "expected": "Reject",
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x1",
+  "error": "TypeError: NoOpSpan.__init__() got an unexpected keyword argument 'name'",
+  "new": true,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": null,
+  "matched": false,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x2",
+  "error": "TypeError: NoOpSpan.__init__() got an unexpected keyword argument 'name'",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": null,
+  "matched": false,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x3",
+  "error": "TypeError: NoOpSpan.__init__() got an unexpected keyword argument 'name'",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": null,
+  "matched": false,
+  "fixed": false,
+  "regressed": false
+ }
+]

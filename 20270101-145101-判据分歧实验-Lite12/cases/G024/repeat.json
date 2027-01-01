@@ -1,0 +1,89 @@
+{
+ "x1": {
+  "id": "x1",
+  "key": "3555865df1c0b8a4c22b68038a6659602d4c6fb6b79b8a92d5f00707f8e0f047",
+  "initial": "{\"args\": [2, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": null,
+   "messages": [
+    "MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (0s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (2s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLOW"
+   ],
+   "o": {
+    "args": [
+     2,
+     0
+    ],
+    "error": null,
+    "kwargs": {},
+    "result_is_none": true,
+    "warnings": [
+     "MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (0s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (2s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLOW"
+    ]
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ },
+ "x3": {
+  "id": "x3",
+  "key": "061e0e7bd93b80487a2c09b8b1608f431ccf480761d8ec233289181a84b73223",
+  "initial": "{\"args\": [-1, -2], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": null,
+   "messages": [
+    "MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-2s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (-1s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFL"
+   ],
+   "o": {
+    "args": [
+     -1,
+     -2
+    ],
+    "error": null,
+    "kwargs": {},
+    "result_is_none": true,
+    "warnings": [
+     "MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-2s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (-1s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFL"
+    ]
+   }
+  },
+  "V1": "Pass",
+  "V2": "Reject"
+ },
+ "x2": {
+  "id": "x2",
+  "key": "d4708d3adc32972dc188108ffd9dcbd420399c70b5e28ee4a5cfba60b8d4bcd5",
+  "initial": "{\"args\": [0, -1], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": null,
+   "messages": [
+    "MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-1s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (0s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLO"
+   ],
+   "o": {
+    "args": [
+     0,
+     -1
+    ],
+    "error": null,
+    "kwargs": {},
+    "result_is_none": true,
+    "warnings": [
+     "MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-1s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (0s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLO"
+    ]
+   }
+  },
+  "V1": "Pass",
+  "V2": "Reject"
+ }
+}

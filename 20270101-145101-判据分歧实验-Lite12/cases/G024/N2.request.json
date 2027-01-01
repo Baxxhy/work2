@@ -1,0 +1,67 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "retry_timeout_seconds (int | None): Maximum time in seconds to spend on all retry attempts combined. If None, no retry timeout validation is performed.",
+  "signature": "def validate_deployment_timeout_config(timeout: int | None, retry_timeout_seconds: int | None):",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [0, -1], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-1s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (0s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLO\"], \"o\": {\"args\": [0, -1], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-1s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (0s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLO\"]}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [-1, -2], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-2s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (-1s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFL\"], \"o\": {\"args\": [-1, -2], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (-2s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (-1s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFL\"]}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [2, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (0s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (2s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLOW\"], \"o\": {\"args\": [2, 0], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (0s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (2s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLOW\"]}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [null, null], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [null, null], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   },
+   "e4": {
+    "inputs": "{\"args\": [null, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [null, 0], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   },
+   "e5": {
+    "inputs": "{\"args\": [0, null], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [0, null], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   },
+   "e6": {
+    "inputs": "{\"args\": [0, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [0, 0], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   },
+   "e7": {
+    "inputs": "{\"args\": [1, 0], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (0s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (1s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLOW\"], \"o\": {\"args\": [1, 0], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": [\"MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT (0s) is set lower than MLFLOW_DEPLOYMENT_PREDICT_TIMEOUT (1s). This means the total retry timeout could expire before a single request completes, causing premature failures. For long-running predictions, ensure MLFLOW_DEPLOYMENT_PREDICT_TOTAL_TIMEOUT >= MLFLOW\"]}}"
+   },
+   "e8": {
+    "inputs": "{\"args\": [1, 1], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [1, 1], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   },
+   "e9": {
+    "inputs": "{\"args\": [1, 2], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [1, 2], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   },
+   "e10": {
+    "inputs": "{\"args\": [0, 1], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": null, \"messages\": [], \"o\": {\"args\": [0, 1], \"error\": null, \"kwargs\": {}, \"result_is_none\": true, \"warnings\": []}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e9",
+  "e10",
+  "plan"
+ ]
+}

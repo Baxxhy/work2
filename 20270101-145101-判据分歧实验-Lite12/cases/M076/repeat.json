@@ -1,0 +1,141 @@
+{
+ "x1": {
+  "id": "x1",
+  "key": "92d8b0e56c49659f8b328a063be6ad13caa5bd538d4b339110c5973bc391dcbe",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'x': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_intern\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "x": {
+     "config": {},
+     "envs": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "x": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "result": {
+     "x": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ },
+ "x3": {
+  "id": "x3",
+  "key": "192ba1d259c025d775635de5b956da7f80089348c513eca1c3ff67eea63fb70f",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "test": {
+     "config": {
+      "python": "3.12"
+     },
+     "envs": {
+      "py312": "{'python': '3.12'}"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "test": {
+      "config": {
+       "python": "3.12"
+      },
+      "envs": {
+       "py312": {
+        "python": "3.12"
+       }
+      }
+     }
+    },
+    "result": {
+     "test": {
+      "config": {
+       "python": "3.12"
+      },
+      "envs": {
+       "py312": {
+        "python": "3.12"
+       }
+      }
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ },
+ "x2": {
+  "id": "x2",
+  "key": "0c350dc3c5d4ff2d39bd8e20ee7c53cdd52ab1a25de3ab75b237e79ab0e04058",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_in\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "build": {
+     "config": {},
+     "envs": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "build": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "result": {
+     "build": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ }
+}

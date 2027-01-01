@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "Strengthen the checks to assert the three initialized private attributes match the supplied name, config, and global_config for each case; keep the existing valid inputs and successful-return check. Execution already confirms this behavior for both examples, so no implementation change is indicated."
+ },
+ "cost": {
+  "input": 12830,
+  "output": 65,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 4.63
+ },
+ "start": 1798786931.319616,
+ "end": 1798786936.6346216,
+ "host": "local",
+ "attempt": 0
+}

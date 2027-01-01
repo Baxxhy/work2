@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The case correctly exercises the property getter on a `NoOpSpan` instance.",
+  "assertions": "The assertion matches the requirement, but execution rejects it: the getter returns `'no-op'`, not `None`. The visible source therefore contradicts the requirement."
+ },
+ "cost": {
+  "input": 6420,
+  "output": 103,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.3
+ },
+ "start": 1798786857.367241,
+ "end": 1798786863.662791,
+ "host": "4x3090",
+ "attempt": 0
+}

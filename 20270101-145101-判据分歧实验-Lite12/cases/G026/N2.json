@@ -1,0 +1,24 @@
+{
+ "reply": {
+  "e0": "Allowed|Returns an empty string if grading_context_columns is None or empty.|The columns list is empty and the observed return is an empty string, as required.",
+  "e1": "Forbidden|Returns an empty string if grading_context_columns is None or empty.|The columns value is None, but the function raises TypeError instead of returning an empty string.",
+  "e2": "Inapplicable||The columns argument is an empty string, not a list or None as specified by the signature; this is off-contract input.",
+  "e3": "Unknown||The columns list is nonempty, and the requirement does not specify the expected result for that case.",
+  "e4": "Unknown||The columns list is nonempty, and the requirement does not specify the expected result for that case.",
+  "e5": "Unknown||The columns list is nonempty, and the requirement does not specify behavior when a requested column is absent from eval_values.",
+  "plan": "Test that None and an empty list return an empty string. The requirement does not establish expected behavior for nonempty columns or off-contract argument types."
+ },
+ "cost": {
+  "input": 7003,
+  "output": 378,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.92
+ },
+ "start": 1798786878.8246253,
+ "end": 1798786890.534591,
+ "host": "4x3090",
+ "attempt": 0
+}

@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "The cases initialize `_sub_module_imports` as empty, singleton, and multi-entry sets, then invoke `_reset` and inspect the result.",
+  "assertions": "The assertion checks that `_reset` completes normally and leaves `_sub_module_imports` empty. All three execution cases pass. The visible source also shows `_sub_module_imports` initialized to an empty set; the trailing `` appears to be a source artifact."
+ },
+ "cost": {
+  "input": 13042,
+  "output": 98,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.46
+ },
+ "start": 1798786893.8226213,
+ "end": 1798786900.1773162,
+ "host": "local",
+ "attempt": 0
+}

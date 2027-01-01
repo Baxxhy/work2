@@ -1,0 +1,64 @@
+{
+ "A": {
+  "case": "G024",
+  "category": "DF",
+  "project": "mlflow__mlflow",
+  "spec": "S33",
+  "sha": "1f3f3240ea0f5627fd0babec891fb018dde0ccb7fa7f64814579667948936e87",
+  "net": 18141.0,
+  "faith": false,
+  "detect": true,
+  "cross": true,
+  "gold": false,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": true,
+  "gold": false,
+  "cross": true,
+  "valid": true,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "assertion",
+   "assertion",
+   "passed"
+  ]
+ },
+ "B": {
+  "detect": true,
+  "gold": false,
+  "cross": true,
+  "valid": true,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "assertion",
+   "assertion",
+   "passed"
+  ]
+ },
+ "N": {
+  "detect": true,
+  "gold": false,
+  "cross": false,
+  "valid": true,
+  "faith": true,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ }
+}

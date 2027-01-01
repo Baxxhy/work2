@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "保留原有 target，仅将校验改为显式期望值，区分转义空白与普通字符。",
+  "code": "from _pytest.raises import unescape\n\ntarget = unescape\n\ndef build_cases():\n    samples = [\n        ('', ''),\n        ('plain text', 'plain text'),\n        (r'\\{\\}\\(\\)\\+\\-\\.\\*\\?\\^\\$\\[\\]\\\\', '{}()+-.*?^$[]\\\\'),\n        (r'\\a\\q\\_\\/', r'\\a\\q\\_\\/'),\n        (r'\\\\.', r'\\.'),\n        (r'\\\\\\\\x', r'\\\\x'),\n        (r'\\ \\t\\n', ' \\\\t\\\\n'),\n        ('\\\\ ' + '\\\\' + '\\t' + '\\\\' + '\\n', ' \\t\\n'),\n        (r'a\\.b', 'a.b'),\n        (r'\\-\\+', '-+'),\n    ]\n    for s, expected in samples:\n        yield {'args': (s, expected), 'kwargs': {}}\n\ndef check_case(case):\n    s, expected = case['args']\n    result = target(s)\n    if not isinstance(result, str) or result != expected:\n        raise AssertionError(f'unescape({s!r}) returned {result!r}; expected {expected!r}')\n"
+ },
+ "cost": {
+  "input": 13048,
+  "output": 353,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 9.36
+ },
+ "start": 1798786907.8314695,
+ "end": 1798786917.8388708,
+ "host": "local",
+ "attempt": 0
+}

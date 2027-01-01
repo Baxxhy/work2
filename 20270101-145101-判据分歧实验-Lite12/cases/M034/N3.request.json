@@ -1,0 +1,51 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Ordinary Self-Refine plus verified incremental evidence. Audit actual draft against requirement and execution even if NO counterexample or all Unknown. Compare original decisions to independently verified behaviors. Check sensitivity to violations and invariance under explicitly legal variation. Ignore inconsistent labels. Plan targeted input, observation and assertion edits separately. Keep every old input. Your code field MUST define only def check_case(case):. All old cases and exactly the selected new factories are composed automatically, never generate any additional input or call. Use local imports if needed. Invoke target(*case['args'], **case['kwargs']) exactly ONCE, raise AssertionError for violations. Handle unseen legal cases. No expected keys, replacement implementations, introspection of source or reliance on private fields unless required. Empty code only if reasoned no change. reason in Chinese: cite concrete evidence ids used, revised checks and residual uncertainty.",
+ "data": {
+  "requirement": "@property span_id. The ID of the span. This is only unique within a trace. Returns: None: Always returns None for no-op spans since they don't have actual span IDs. This is a no-op implementation that returns None to maintain interface compatibility while indicating that no actual span tracking is occurring.",
+  "draft": "from mlflow.entities.span import NoOpSpan\n\ntarget = NoOpSpan.span_id.fget\n\ndef build_cases():\n    yield {\"args\": (NoOpSpan(),), \"kwargs\": {}}\n\n\ndef check_case(case):\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError('span_id must return None') from exc\n    assert result is None\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((NoOpSpan(name=None, trace_id='MLFLOW_NO_OP_SPAN_TRACE_ID', span_id='no-op', parent_id=None),), {})\", \"out\": \"'no-op'\", \"state\": \"{'_span': NonRecordingSpan(None), '_attributes': {}}\"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n        ^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<string>\\\", line 14, in check_case\\nAssertionError\\n\"}]",
+  "selected": [],
+  "evidence": [
+   {
+    "id": "a0",
+    "input": "{\"args\": [{\"cls\": \"NoOpSpan\", \"fields\": \"{'_span': NonRecordingSpan(None), '_attributes': {}}\"}], \"kwargs\": {}}",
+    "facts": {
+     "returned": "no-op",
+     "exception": null,
+     "messages": [],
+     "o": {
+      "args": [
+       "NoOpSpan(name=None, trace_id='MLFLOW_NO_OP_SPAN_TRACE_ID', span_id='no-op', parent_id=None)"
+      ],
+      "error": null,
+      "is_result_none": false,
+      "kwargs": {},
+      "receiver_attributes": {},
+      "receiver_span": "NonRecordingSpan(None)",
+      "receiver_type": "NoOpSpan",
+      "result": "no-op",
+      "warnings": []
+     }
+    },
+    "verdicts": [
+     "Reject",
+     "Reject",
+     "Pass"
+    ],
+    "label": "Forbidden",
+    "reason": "Forbidden|Returns: None: Always returns None for no-op spans since they don't have actual span IDs.|For the supplied NoOpSpan instance, the observed result is \"no-op\" rather than None, violating the stated return behavior.",
+    "factory": null
+   }
+  ],
+  "criteria": [
+   "Returns: None: Always returns None for no-op spans since they don't have actual span IDs.|precondition|observable|accept iff|reject iff|semantic difference",
+   "    def span_id(self):\n        return \"no-op\"|precondition|observable|accept iff|reject iff|semantic difference"
+  ],
+  "plan": "Test span_id on valid NoOpSpan instances and verify it always returns None. This observation does not establish behavior for other span types or invalid inputs.",
+  "source_sha256": "b2e3584c0542d553868dbab7fa26b22606eb08e16c38cbd277ade0c921b17fb6"
+ },
+ "fields": [
+  "reason",
+  "code"
+ ]
+}

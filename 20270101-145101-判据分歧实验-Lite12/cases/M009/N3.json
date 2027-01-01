@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 a1、a8 表明无宽度时存在格式相关默认值，但需求未规定具体数值；a14、a15、a17 证明浮点精度可为零或正数。a20 验证宽度为零应拒绝。草稿的模式和预期值硬编码了未由需求保证的默认值，并错误处理了非浮点精度；改为仅验证成功结果的格式码为大写、非浮点精度为零、宽度为正整数，以及浮点精度小于宽度。每个 case 仅调用目标一次。残余不确定性：需求未明确所有格式拼写、默认值及边界解析细节。",
+  "code": "def check_case(case):\n    from astropy.io.fits.column import _parse_ascii_tformat\n    from astropy.io.fits.verify import VerifyError\n\n    result = _parse_ascii_tformat(*case['args'], **case['kwargs'])\n    assert isinstance(result, tuple) and len(result) == 3, 'expected (format, width, precision)'\n    fmt, width, precision = result\n    assert isinstance(fmt, str) and fmt == fmt.upper(), 'format must be uppercase'\n    assert isinstance(width, int) and width > 0, 'width must be a positive integer'\n    assert isinstance(precision, int), 'precision must be an integer'\n    assert precision >= 0, 'precision cannot be negative'\n    if fmt not in ('E', 'F', 'D'):\n        assert precision == 0, 'non-floating format precision must be zero'\n    else:\n        assert precision < width, 'floating precision must be less than width'\n"
+ },
+ "cost": {
+  "input": 10847,
+  "output": 388,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.71
+ },
+ "start": 1798786867.6110222,
+ "end": 1798786880.2179708,
+ "host": "4x3090",
+ "attempt": 0
+}

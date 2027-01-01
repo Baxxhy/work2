@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "result is not receiver|prior is a dict copy of receiver._shares when receiver is a Plot|the result must be distinct from the receiver|result is not receiver|result is receiver",
+  "meta1": "Returns: Plot - Returns a copy of the Plot object with updated sharing specifications.|receiver is a Plot|the returned Plot is a distinct copy and receiver state is unchanged|result is a Plot and result is not receiver and receiver._shares == prior and result._shares == {**prior, **case['kwargs']}|result is receiver or receiver._shares differs from prior or result._shares differs from merged shares",
+  "meta2": "Use method chaining to continue building the plot.|receiver is a Plot|a Plot is returned for chaining|isinstance(result, Plot)|not isinstance(result, Plot)",
+  "observe": "def observe(case, result, error, messages):\n r=case['args'][0] if case.get('args') else None\n return {'args':case.get('args',()),'kwargs':case.get('kwargs',{}),'receiver_is_plot':isinstance(r,Plot),'receiver_shares':dict(r._shares) if isinstance(r,Plot) else None,'result_is_plot':isinstance(result,Plot),'same_object':bool(result is r),'result_shares':dict(result._shares) if isinstance(result,Plot) else None,'error':None if error is None else type(error).__name__,'warnings':list(messages)}",
+  "v1": "def v1(o):\n if not o['receiver_is_plot'] or o['error'] is not None: return None\n return o['result_is_plot'] and not o['same_object'] and o['receiver_shares']=={} and o['result_shares']==o['kwargs']",
+  "v2": "def v2(o):\n if o['error'] is not None: return None\n return o['result_is_plot']",
+  "why1": "Fresh Plot, kwargs x=False; call share. V0/V1: V0 rejects because result is receiver; V1 rejects for same-object and mutated receiver. V0/V2: V0 rejects, V2 accepts because a Plot is returned for chaining.",
+  "x1": "def make():\n return {'args':(Plot(),),'kwargs':{'x':False}}",
+  "why2": "Fresh Plot, kwargs x='row'; call share. V0/V1: V0 rejects the identity assertion and V1 rejects aliasing/mutation; V0/V2: V0 rejects while V2 accepts the returned Plot.",
+  "x2": "def make():\n return {'args':(Plot(),),'kwargs':{'x':'row'}}",
+  "why3": "Fresh Plot, kwargs x=True,y=False; call share. V0/V1: both reject the copy requirement, since the implementation returns the receiver and updates its shares. V0/V2: V0 rejects and V2 accepts a Plot result.",
+  "x3": "def make():\n return {'args':(Plot(),),'kwargs':{'x':True,'y':False}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 10984,
+  "output": 729,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 16.64
+ },
+ "start": 1798786860.624603,
+ "end": 1798786877.7790167,
+ "host": "qmx",
+ "attempt": 0
+}

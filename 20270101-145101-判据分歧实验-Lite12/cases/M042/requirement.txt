@@ -1,0 +1,1 @@
+Parameters: extent : (left, bottom, right, top) - Boundaries of the plot layout, in fractions of the figure size. Takes effect through the layout engine; exact results will vary across engines. Note: the extent includes axis decorations when using a layout engine, but it is exclusive of them when `engine="none"`.

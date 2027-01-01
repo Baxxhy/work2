@@ -1,0 +1,72 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "Parse the TFORMn keywords for ASCII tables into a (format, width, precision) tuple.\n\nThis function parses ASCII table column format specifications from FITS headers. The precision value is always zero unless the format is one of 'E', 'F', or 'D' (floating-point formats).\n\nParameters: tform (str) - The TFORMn keyword value from a FITS header, specifying the format of an ASCII table column. Examples include 'A10', 'I6', 'F8.2', 'E12.5'. strict (bool, optional) - If True, requires unambiguous format specification with explicit width and precision values. If False (default), uses default values when width or precision are not specified.\n\nReturns: format (str) - Single character format code ('A', 'I', 'J', 'F', 'E', or 'D'). Always returned in uppercase. width (int) - Field width in characters. For unspecified widths when strict=False, uses default values from ASCII_DEFAULT_WIDTHS. precision (int) - Number of decimal places for floating-point formats ('E', 'F', 'D'). Always 0 for non-floating-point formats.\n\nRaises: VerifyError if the format string is not recognized as a valid ASCII table format, or if strict=True and the format is ambiguous (missing width/precision). Also raised if width is not a positive integer or if precision is greater than or equal to the total width.\n\nASCII table formats supported: 'A': Character string, 'I': Integer (32-bit), 'J': Integer (64-bit, non-standard extension), 'F': Float (64-bit, fixed decimal notation), 'E': Float (64-bit, exponential notation), 'D': Float (64-bit, exponential notation, always 64-bit by convention). Format specifications can include width (e.g., 'A10', 'I6') and for floating-point types, precision (e.g., 'F8.2', 'E12.5'). When width or precision are omitted and strict=False, default values are used based on the format type.",
+  "signature": "def _parse_ascii_tformat(tform, strict=False):",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [\"A\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"A\", 1, 0], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"A\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"A\", 1, 0]}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [\"I\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"I\", 10, 0], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"I\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"I\", 10, 0]}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [\"J\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"J\", 15, 0], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"J\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"J\", 15, 0]}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [\"F\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"F\", 16, 7], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"F\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"F\", 16, 7]}}"
+   },
+   "e4": {
+    "inputs": "{\"args\": [\"F1\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": [\"VerifyError\", \"Format 'F1' not valid--the number of decimal digits must be less than the format's total width 1.\"], \"messages\": [], \"o\": {\"args\": [\"F1\"], \"error\": \"VerifyError\", \"kwargs\": {}, \"messages\": [], \"result\": null}}"
+   },
+   "e5": {
+    "inputs": "{\"args\": [\"F8\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"F\", 8, 1], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"F8\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"F\", 8, 1]}}"
+   },
+   "e6": {
+    "inputs": "{\"args\": [\"F8.0\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"F\", 8, 0], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"F8.0\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"F\", 8, 0]}}"
+   },
+   "e7": {
+    "inputs": "{\"args\": [\"F8.2\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"F\", 8, 2], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"F8.2\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"F\", 8, 2]}}"
+   },
+   "e8": {
+    "inputs": "{\"args\": [\"F2.1\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"F\", 2, 1], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"F2.1\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"F\", 2, 1]}}"
+   },
+   "e9": {
+    "inputs": "{\"args\": [\"E12.5\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"E\", 12, 5], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"E12.5\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"E\", 12, 5]}}"
+   },
+   "e10": {
+    "inputs": "{\"args\": [\"D25.17\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": [\"D\", 25, 17], \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"D25.17\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": [\"D\", 25, 17]}}"
+   },
+   "e11": {
+    "inputs": "{\"args\": [\"I0\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": null, \"exception\": [\"VerifyError\", \"Format 'I0' not valid--field width must be a positive integeter.\"], \"messages\": [], \"o\": {\"args\": [\"I0\"], \"error\": \"VerifyError\", \"kwargs\": {}, \"messages\": [], \"result\": null}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e9",
+  "e10",
+  "e11",
+  "plan"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "inputs": "Cases cover empty/plain text, supported escaped metacharacters, unsupported escapes, and mixed sequences. The execution output shows all cases passed.",
+  "assertions": "The assertion recomputes expected output using the same regex as the visible source, so it checks implementation agreement but is not an independent test of the requirement. Add an explicit expected-value check for whitespace escapes: the current case uses literal backslash-t and backslash-n, not tab and newline. No execution failures are shown."
+ },
+ "cost": {
+  "input": 12907,
+  "output": 109,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.51
+ },
+ "start": 1798786893.7507606,
+ "end": 1798786899.9925435,
+ "host": "local",
+ "attempt": 0
+}

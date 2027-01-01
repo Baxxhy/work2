@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 x2、a0–a4 均显示 result 与 receiver 是同一对象；尽管 _shares 合并结果符合参数，仍违反“返回副本”且会影响接收者。修订为仅对有效 Plot 调用一次，并断言类型、对象身份、接收者状态未变及结果 shares 合并正确。保留旧输入；非坐标变量行为未定义，因此不增加对其语义的检查。",
+  "code": "def check_case(case):\n    from seaborn._core.plot import Plot\n    receiver = case['args'][0] if case.get('args') else None\n    assert isinstance(receiver, Plot)\n    prior = dict(receiver._shares)\n    result = target(*case['args'], **case['kwargs'])\n    assert isinstance(result, Plot)\n    assert result is not receiver\n    assert receiver._shares == prior\n    expected = dict(prior)\n    expected.update(case['kwargs'])\n    assert result._shares == expected"
+ },
+ "cost": {
+  "input": 13174,
+  "output": 230,
+  "cached": 4864,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 7.28
+ },
+ "start": 1798786894.0695357,
+ "end": 1798786901.8608296,
+ "host": "qmx",
+ "attempt": 0
+}

@@ -1,0 +1,64 @@
+{
+ "A": {
+  "case": "G001",
+  "category": "DP",
+  "project": "Netflix__metaflow",
+  "spec": "S6",
+  "sha": "47503a38c2949329b0e2e64b4f465a52573b8e11d3b74ebcc6f9c8572f6e504c",
+  "net": 16933.0,
+  "faith": true,
+  "detect": true,
+  "cross": false,
+  "gold": false,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": true,
+  "gold": false,
+  "cross": false,
+  "valid": true,
+  "faith": true,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ },
+ "B": {
+  "detect": true,
+  "gold": false,
+  "cross": false,
+  "valid": true,
+  "faith": true,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ },
+ "N": {
+  "detect": true,
+  "gold": false,
+  "cross": false,
+  "valid": true,
+  "faith": true,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "assert result.data_directory == expected_data|project location is a file or environment isolated or ordinary|result.data_directory and result.isolated_data_directory|accept iff both returned directories equal the computed expected directories|reject iff either directory differs|none",
+  "meta1": "if project.location.is_file():|project location is a file|both data-directory attributes|accept iff both directories are under app.data_dir/env/type for file locations, otherwise use isolated/user directory selection|reject iff returned directories differ from this routing|requires file-location routing to override isolation",
+  "meta2": "elif is_isolated_environment(result.name, cfg):|project location is a directory and environment is isolated|both data-directory attributes|accept iff an isolated environment uses app.data_dir/env/.internal/name|reject iff isolated environment uses another directory|requires isolated-directory routing for directory locations",
+  "observe": "def observe(case, result, error, messages):\n p=case['args'][0] if case.get('args') else case['kwargs']['self']\n return {'args':case.get('args',()),'kwargs':case.get('kwargs',{}),'location_is_file':p.location.is_file(),'name':getattr(result,'name',None),'data_directory':str(result.data_directory) if result is not None else None,'isolated_data_directory':str(result.isolated_data_directory) if result is not None else None,'data_isolated_same':bool(result is not None and result.data_directory == result.isolated_data_directory),'error':None if error is None else type(error).__name__,'messages':list(messages)}",
+  "v1": "def v1(o):\n if o['error']: return False\n p=o['args'][0]\n cfg=p.config.internal_envs.get(o['name'],p.config.envs.get(o['name']))\n kind=cfg['type']; base=p.app.data_dir/'env'\n if o['location_is_file']:\n  a=b=base/kind\n elif is_isolated_environment(o['name'],cfg):\n  a=b=base/'.internal'/o['name']\n else:\n  a=p.app.get_env_directory(kind); b=base/kind\n return o['data_directory']==str(a) and o['isolated_data_directory']==str(b)",
+  "v2": "def v2(o):\n if o['error']: return False\n p=o['args'][0]; cfg=p.config.internal_envs.get(o['name'],p.config.envs.get(o['name'])); kind=cfg['type']; base=p.app.data_dir/'env'\n if is_isolated_environment(o['name'],cfg): a=b=base/'.internal'/o['name']\n elif o['location_is_file']: a=b=base/kind\n else: a=p.app.get_env_directory(kind); b=base/kind\n return o['data_directory']==str(a) and o['isolated_data_directory']==str(b)",
+  "why1": "Directory location with isolated internal config; invoke get_environment; V0/V1 accept isolated paths, V2 accepts the same here; no divergence because both clauses apply the isolated route.",
+  "x1": "def make():\n with TemporaryDirectory() as td:\n  r=Path(td); (r/'p').mkdir(); d=r/'d'; e=r/'e'; d.mkdir(); e.mkdir(); c=get_internal_env_config()['hatch-static-analysis'].copy(); c['type']='capture'; p=_project(r/'p','hatch-static-analysis',c,_App(d,e)); return {'args':(p,'hatch-static-analysis'),'kwargs':{}}",
+  "why2": "File location with isolated config; invoke get_environment; V0/V1 accept type-level paths; V2 accepts the isolated-name path instead and rejects, because its isolated test precedes the file override.",
+  "x2": "def make():\n with TemporaryDirectory() as td:\n  r=Path(td); f=r/'p.toml'; f.write_text(''); d=r/'d'; e=r/'e'; d.mkdir(); e.mkdir(); c=get_internal_env_config()['hatch-static-analysis'].copy(); c['type']='capture'; p=_project(f,'hatch-static-analysis',c,_App(d,e)); return {'args':(p,'hatch-static-analysis'),'kwargs':{}}",
+  "why3": "Directory location with normal non-isolated config; invoke get_environment; V0/V1/V2 accept user env directory plus type-level isolated directory; this exercises the third route with distinct output paths.",
+  "x3": "def make():\n with TemporaryDirectory() as td:\n  r=Path(td); (r/'p').mkdir(); d=r/'d'; e=r/'e'; d.mkdir(); e.mkdir(); c={'type':'capture','dependencies':['x']}; p=_project(r/'p','custom',c,_App(d,e)); return {'args':(p,'custom'),'kwargs':{}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 11504,
+  "output": 1120,
+  "cached": 8448,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 24.83
+ },
+ "start": 1798786862.6538563,
+ "end": 1798786887.999593,
+ "host": "qmx",
+ "attempt": 0
+}

@@ -1,0 +1,29 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Extract the actual draft check V0. Devise at most TWO genuinely different plausible competing acceptance criteria about the same observable behavior, not restatements. IMPORTANT meta0 describes ONLY assertions actually present, not what they should be. meta1 belongs to v1 and meta2 to v2. For each meta0/meta1/meta2 write 'literal contiguous quote from requirement|precondition|observable|accept iff|reject iff|semantic difference' (no embedded pipes). Use empty strings for absent rivals.\nWrite raw Python fields:\nobserve: def observe(case, result, error, messages): return a small JSON dict of objective facts, input arguments, relevant receiver state AFTER, return data, warnings or exception. messages is list of warning strings; error exception object or None. Include no verdicts or predicted outputs. Use data only, never call target. \nv1 and v2: each a separate def v1(o): or def v2(o): returning a bool accepting or rejecting from this dict. Return None if inapplicable. V0 runs the unmodified draft check. All code has draft imports and helpers available.\nInvert the competing predicates: derive concrete NEW reachable input and initial state that would satisfy one and falsify another on this visible API. For up to six nonredundant new scenes give x1..x6 as raw Python each defining only def make(): returning ONE fresh dict exactly {'args':tuple,'kwargs':dict}. It must bind target's public signature. Use draft helpers, valid setup, no target invocation until check, no source edits, no mock replacement of target. Each why1..why6 must specify input/state, operation, pair V0/V1/V2, predicted observable and opposite decisions with reason. No generic edge lists. Try at least three concrete inputs, even if divergence is uncertain. To expose overly strict criteria test symmetry, scale, alternate legal representations and combinations. Compute identity as boolean in observe before serialization. Use literal quotes including original spacing. Empty strings for unused scenes. Never use filesystem or process tools beyond existing fixture patterns. Pair predictions must be opposite: at least one competitor should disagree with actual V0 on an API-reachable outcome. Include competing overstrict or permissive interpretations even for a simple contract. Never repeat an old input. Include literal raw facts, not judgments. Prefer compact code. No markdown.",
+ "data": {
+  "requirement": "@property span_id. The ID of the span. This is only unique within a trace. Returns: None: Always returns None for no-op spans since they don't have actual span IDs. This is a no-op implementation that returns None to maintain interface compatibility while indicating that no actual span tracking is occurring.",
+  "draft": "from mlflow.entities.span import NoOpSpan\n\ntarget = NoOpSpan.span_id.fget\n\ndef build_cases():\n    yield {\"args\": (NoOpSpan(),), \"kwargs\": {}}\n\n\ndef check_case(case):\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError('span_id must return None') from exc\n    assert result is None\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((NoOpSpan(name=None, trace_id='MLFLOW_NO_OP_SPAN_TRACE_ID', span_id='no-op', parent_id=None),), {})\", \"out\": \"'no-op'\", \"state\": \"{'_span': NonRecordingSpan(None), '_attributes': {}}\"}], \"status\": \"reject\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"/tmp/cf.py\\\", line 30, in <module>\\n    try:ns['check_case'](case)\\n        ^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"<string>\\\", line 14, in check_case\\nAssertionError\\n\"}]",
+  "source_sha256": "b2e3584c0542d553868dbab7fa26b22606eb08e16c38cbd277ade0c921b17fb6"
+ },
+ "fields": [
+  "meta0",
+  "meta1",
+  "meta2",
+  "observe",
+  "v1",
+  "v2",
+  "why1",
+  "x1",
+  "why2",
+  "x2",
+  "why3",
+  "x3",
+  "why4",
+  "x4",
+  "why5",
+  "x5",
+  "why6",
+  "x6"
+ ]
+}

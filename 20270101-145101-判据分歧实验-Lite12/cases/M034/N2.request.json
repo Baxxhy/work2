@@ -1,0 +1,17 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "@property span_id. The ID of the span. This is only unique within a trace. Returns: None: Always returns None for no-op spans since they don't have actual span IDs. This is a no-op implementation that returns None to maintain interface compatibility while indicating that no actual span tracking is occurring.",
+  "signature": "def span_id(self):",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [{\"cls\": \"NoOpSpan\", \"fields\": \"{'_span': NonRecordingSpan(None), '_attributes': {}}\"}], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"no-op\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"NoOpSpan(name=None, trace_id='MLFLOW_NO_OP_SPAN_TRACE_ID', span_id='no-op', parent_id=None)\"], \"error\": null, \"is_result_none\": false, \"kwargs\": {}, \"receiver_attributes\": {}, \"receiver_span\": \"NonRecordingSpan(None)\", \"receiver_type\": \"NoOpSpan\", \"result\": \"no-op\", \"warnings\": []}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "plan"
+ ]
+}

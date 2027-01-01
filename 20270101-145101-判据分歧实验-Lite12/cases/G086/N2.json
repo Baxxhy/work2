@@ -1,0 +1,30 @@
+{
+ "reply": {
+  "e0": "Unknown||The requirement only specifies escapes removed from metacharacters; whether `a` is a metacharacter is not stated.",
+  "e1": "Unknown||The requirement does not specify whether an escaped non-metacharacter such as `q` is preserved.",
+  "e2": "Allowed|The unescaped string with backslash escapes removed from metacharacters.|The escaped period is a metacharacter and its backslash is removed.",
+  "e3": "Unknown||The requirement does not specify how to handle a trailing backslash.",
+  "e4": "Unknown||The requirement does not identify the metacharacter set or specify treatment of escaped non-metacharacters.",
+  "e5": "Unknown||Whitespace and character escapes are not specified as metacharacters or otherwise described.",
+  "e6": "Allowed|The unescaped string with backslash escapes removed from metacharacters.|Empty input has no escapes to remove and is returned unchanged.",
+  "e7": "Allowed|The unescaped string with backslash escapes removed from metacharacters.|Plain text has no backslash escapes to remove.",
+  "e8": "Unknown||The requirement does not enumerate which characters count as metacharacters, so this full set cannot be evaluated from the stated contract.",
+  "e9": "Unknown||The requirement does not specify how repeated backslashes interact with escaped metacharacters.",
+  "e10": "Unknown||The handling of runs of backslashes is unspecified.",
+  "e11": "Allowed|The unescaped string with backslash escapes removed from metacharacters.|The escaped period is a metacharacter and its backslash is removed.",
+  "plan": "Test behavior only where the contract is explicit: unescaped text and escaped characters established as metacharacters. The metacharacter set, non-metacharacter escapes, trailing backslashes, and runs of backslashes are unspecified; observations alone do not establish requirements."
+ },
+ "cost": {
+  "input": 13410,
+  "output": 377,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 10.17
+ },
+ "start": 1798786919.6616135,
+ "end": 1798786930.5611126,
+ "host": "local",
+ "attempt": 0
+}

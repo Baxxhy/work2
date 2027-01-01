@@ -1,0 +1,19 @@
+{
+ "full": 291,
+ "lite": 100,
+ "reserved": 191,
+ "sdk": {
+  "historical": 238,
+  "locks": 476,
+  "lite": 86,
+  "outside_lite": 152,
+  "unseen_in_this_run": 39
+ },
+ "eval": {
+  "historical": 238,
+  "locks": 474,
+  "lite": 86,
+  "outside_lite": 152,
+  "unseen_in_this_run": 39
+ }
+}

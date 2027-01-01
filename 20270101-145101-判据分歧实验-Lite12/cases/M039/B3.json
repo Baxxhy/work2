@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "按反馈将测试聚焦于副本语义及分享规格更新；实现通过 copy 后更新副本。",
+  "code": "from seaborn._core.plot import Plot\n\ntarget = Plot.share\n\ndef build_cases():\n    yield {\"args\": (Plot(),), \"kwargs\": {}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"x\": False}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"x\": True, \"y\": False}}\n    yield {\"args\": (Plot(),), \"kwargs\": {\"x\": \"row\", \"y\": \"col\"}}\n    p = Plot({\"x\": [1, 2], \"g\": [\"a\", \"b\"]}, x=\"x\").facet(col=\"g\")\n    p._shares[\"x\"] = False\n    yield {\"args\": (p,), \"kwargs\": {\"x\": \"col\", \"y\": True}}\n\ndef check_case(case):\n    receiver = case[\"args\"][0]\n    prior = dict(receiver._shares)\n    result = target(*case[\"args\"], **case[\"kwargs\"])\n    if not isinstance(result, Plot):\n        raise AssertionError(\"share must return a Plot\")\n    if result is receiver:\n        raise AssertionError(\"share must return a copy\")\n    if receiver._shares != prior:\n        raise AssertionError(\"share must not mutate the receiver\")\n    expected = dict(prior)\n    expected.update(case[\"kwargs\"])\n    if result._shares != expected:\n        raise AssertionError(\"returned copy has incorrect sharing specifications\")\n"
+ },
+ "cost": {
+  "input": 10597,
+  "output": 381,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 11.91
+ },
+ "start": 1798786888.1631768,
+ "end": 1798786900.5809894,
+ "host": "qmx",
+ "attempt": 0
+}

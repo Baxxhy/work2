@@ -1,0 +1,58 @@
+{
+ "A": {
+  "case": "M009",
+  "category": "DF",
+  "project": "astropy__astropy",
+  "spec": "S15",
+  "sha": "8e717c15a21d6b90ff054d7f214183b89206d912407b84574efb556d304920df",
+  "net": 44402.0,
+  "faith": false,
+  "detect": true,
+  "cross": true,
+  "gold": true,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": true,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "assertion",
+  "controls": [
+   "assertion"
+  ]
+ },
+ "B": {
+  "detect": true,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "assertion",
+  "controls": [
+   "assertion"
+  ]
+ },
+ "N": {
+  "detect": true,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "assertion",
+  "controls": [
+   "assertion"
+  ]
+ }
+}

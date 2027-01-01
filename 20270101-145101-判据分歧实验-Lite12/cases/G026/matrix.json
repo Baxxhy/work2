@@ -1,0 +1,450 @@
+[
+ {
+  "id": "a0",
+  "key": "664587d881f6a37da3128f8ed866cd43a9e411f5f311210b0b824c1e39e849b0",
+  "initial": "{\"args\": [[], {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     [],
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 0,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|Returns an empty string if grading_context_columns is None or empty.|The columns list is empty and the observed return is an empty string, as required.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a1",
+  "key": "9b101d9811022ffbda695dbcb550a01fbdd1ede0ff560ea5136babac7e7f50ee",
+  "initial": "{\"args\": [null, {}, 0], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "empty or None grading_context_columns must return an empty string",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "TypeError",
+    "'NoneType' object is not iterable"
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     null,
+     {},
+     0
+    ],
+    "columns_is_none": true,
+    "columns_len": null,
+    "error_text": "'NoneType' object is not iterable",
+    "error_type": "TypeError",
+    "kwargs": {},
+    "result": null,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Forbidden|Returns an empty string if grading_context_columns is None or empty.|The columns value is None, but the function raises TypeError instead of returning an empty string.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a2",
+  "key": "a43f689356bcea8125fb97f44d08e576c7324ef48fdc7b7370b261b3fcff734d",
+  "initial": "{\"args\": [\"\", {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "",
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 0,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Inapplicable||The columns argument is an empty string, not a list or None as specified by the signature; this is off-contract input.",
+  "label": "Inapplicable",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a3",
+  "key": "e216e0f4721017a270c12d2d8a60eee19c84aa7f9dcf7276cfa3df847d7be8bc",
+  "initial": "{\"args\": [[\"ctx\"], {\"ctx\": \"['hello']\"}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "Additional information used by the model:\nkey: ctx\nvalue:\nhello",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     [
+      "ctx"
+     ],
+     {
+      "ctx": [
+       "hello"
+      ]
+     },
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 1,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "Additional information used by the model:\nkey: ctx\nvalue:\nhello",
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Unknown||The columns list is nonempty, and the requirement does not specify the expected result for that case.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a4",
+  "key": "3008bf49da6061db572a6f61b6123235e62a67a3ecc4abd4e729a0b205f636cb",
+  "initial": "{\"args\": [[\"ctx\"], {\"ctx\": \"xy\"}, 1], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "Additional information used by the model:\nkey: ctx\nvalue:\ny",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     [
+      "ctx"
+     ],
+     {
+      "ctx": "xy"
+     },
+     1
+    ],
+    "columns_is_none": false,
+    "columns_len": 1,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "Additional information used by the model:\nkey: ctx\nvalue:\ny",
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Unknown||The columns list is nonempty, and the requirement does not specify the expected result for that case.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a5",
+  "key": "c4be3f7d9f14bd7d8fcce3d61a5f545ce28406bdd3abf1087a6506e7811bb6a2",
+  "initial": "{\"args\": [[\"absent\"], {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "MlflowException",
+    "absent does not exist in the eval function []."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     [
+      "absent"
+     ],
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 1,
+    "error_text": "absent does not exist in the eval function [].",
+    "error_type": "MlflowException",
+    "kwargs": {},
+    "result": null,
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Unknown||The columns list is nonempty, and the requirement does not specify behavior when a requested column is absent from eval_values.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x1",
+  "key": "9b101d9811022ffbda695dbcb550a01fbdd1ede0ff560ea5136babac7e7f50ee",
+  "initial": "{\"args\": [null, {}, 0], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "empty or None grading_context_columns must return an empty string",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "TypeError",
+    "'NoneType' object is not iterable"
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     null,
+     {},
+     0
+    ],
+    "columns_is_none": true,
+    "columns_len": null,
+    "error_text": "'NoneType' object is not iterable",
+    "error_type": "TypeError",
+    "kwargs": {},
+    "result": null,
+    "warnings": []
+   }
+  },
+  "V1": "Reject",
+  "V2": "NA",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x2",
+  "key": "664587d881f6a37da3128f8ed866cd43a9e411f5f311210b0b824c1e39e849b0",
+  "initial": "{\"args\": [[], {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     [],
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 0,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x3",
+  "key": "c4be3f7d9f14bd7d8fcce3d61a5f545ce28406bdd3abf1087a6506e7811bb6a2",
+  "initial": "{\"args\": [[\"absent\"], {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "MlflowException",
+    "absent does not exist in the eval function []."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     [
+      "absent"
+     ],
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 1,
+    "error_text": "absent does not exist in the eval function [].",
+    "error_type": "MlflowException",
+    "kwargs": {},
+    "result": null,
+    "warnings": []
+   }
+  },
+  "V1": "NA",
+  "V2": "NA",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x4",
+  "key": "a43f689356bcea8125fb97f44d08e576c7324ef48fdc7b7370b261b3fcff734d",
+  "initial": "{\"args\": [\"\", {}, 0], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": "",
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "",
+     {},
+     0
+    ],
+    "columns_is_none": false,
+    "columns_len": 0,
+    "error_text": null,
+    "error_type": null,
+    "kwargs": {},
+    "result": "",
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ }
+]

@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "Initialize a BuildTargetConfig instance for a specific build target.|precondition: name: str, config: dict[str, Any], global_config: BuildConfig|observable: constructor returns None without raising for valid arguments|accept iff: call succeeds and returns None|reject iff: call raises or returns a non-None value|semantic difference: none",
+  "meta1": "name : str — The name of the build target (e.g., 'wheel', 'sdist', or custom target names).|precondition: valid arguments include target names|observable: instance state after initialization|accept iff: stored name equals supplied name|reject iff: stored name differs|semantic difference: additionally checks the name field",
+  "meta2": "global_config : BuildConfig — The global build configuration instance that provides default values and shared settings across all build targets.|precondition: global_config is a BuildConfig|observable: instance state after initialization|accept iff: stored global config is the supplied object|reject iff: stored global config is not the supplied object|semantic difference: additionally checks global-config identity",
+  "observe": "def observe(case, result, error, messages):\n    self, name, config, global_config = case['args']\n    d = getattr(self, '__dict__', {})\n    return {'name_arg': name, 'config_arg': config, 'global_arg': global_config, 'name_state': d.get('_BuildTargetConfig__name'), 'config_state': d.get('_BuildTargetConfig__config'), 'global_state': d.get('_BuildTargetConfig__global_config'), 'name_identity': d.get('_BuildTargetConfig__name') is name, 'config_identity': d.get('_BuildTargetConfig__config') is config, 'global_identity': d.get('_BuildTargetConfig__global_config') is global_config, 'returned_none': result is None, 'error': None if error is None else type(error).__name__, 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None or not o['returned_none']: return False\n    return o['name_state'] == o['name_arg']",
+  "v2": "def v2(o):\n    if o['error'] is not None or not o['returned_none']: return False\n    return o['global_identity']",
+  "why1": "Inputs: name='wheel', config={'x':1}, global_config=BuildConfig({}); call __init__. V0/V1/V2: pass/pass/pass. State stores supplied name and global object; no divergence.",
+  "x1": "def make():\n    g = BuildConfig({})\n    return {'args': (object.__new__(BuildTargetConfig), 'wheel', {'x': 1}, g), 'kwargs': {}}",
+  "why2": "Inputs: name='custom', config={}, global_config=BuildConfig({'directory':'out'}); call __init__. V0/V1/V2: pass/pass/pass. State stores supplied name and identical global object.",
+  "x2": "def make():\n    g = BuildConfig({'directory': 'out'})\n    return {'args': (object.__new__(BuildTargetConfig), 'custom', {}, g), 'kwargs': {}}",
+  "why3": "Inputs: name='sdist', config={'a':1}, global_config=BuildConfig({}); call __init__. V0/V1/V2: pass/pass/pass; supplied values are stored.",
+  "x3": "def make():\n    g = BuildConfig({})\n    return {'args': (object.__new__(BuildTargetConfig), 'sdist', {'a': 1}, g), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 13316,
+  "output": 794,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 17.55
+ },
+ "start": 1798786925.6624563,
+ "end": 1798786943.9482415,
+ "host": "local",
+ "attempt": 0
+}

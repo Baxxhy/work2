@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "`assert result == expected`|precondition: string argument|observable: result equals regex substitution|accept iff result equals expected|reject iff result differs|semantic difference: none",
+  "meta1": "|precondition: string argument|observable: only documented metacharacter escapes are removed|accept iff documented escapes are removed and other content is preserved|reject iff a documented escape is not removed|semantic difference: V1 does not require exact equality to the implementation regex",
+  "meta2": "|precondition: string argument|observable: all backslash escapes are removed|accept iff every backslash escape is unescaped|reject iff any backslash escape remains|semantic difference: V2 interprets escapes more broadly than the stated metacharacter behavior",
+  "observe": "def observe(case, result, error, messages):\n    return {'args': case.get('args', ()), 'kwargs': case.get('kwargs', {}), 'result': result, 'error': None if error is None else type(error).__name__, 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None: return False\n    s = o['kwargs'].get('s', o['args'][0] if o['args'] else None)\n    if not isinstance(s, str) or not isinstance(o['result'], str): return False\n    import re\n    expected = re.sub(r'\\\\([{}()+-.*?^$\\[\\]\\s\\\\])', r'\\1', s)\n    return o['result'] == expected",
+  "v2": "def v2(o):\n    if o['error'] is not None: return False\n    s = o['kwargs'].get('s', o['args'][0] if o['args'] else None)\n    if not isinstance(s, str) or not isinstance(o['result'], str): return False\n    import re\n    return re.sub(r'\\\\(.)', r'\\1', s) == o['result']",
+  "why1": "Input r'\\a'; V0 accepts and V1 accepts, V2 rejects: the unrecognized escape remains, matching the exact stated metacharacter-only behavior.",
+  "x1": "def make(): return {'args': (r'\\a',), 'kwargs': {}}",
+  "why2": "Input r'\\.'; V0 accepts and V1 accepts, V2 accepts: the metacharacter escape is removed; no divergence.",
+  "x2": "def make(): return {'args': (r'\\.',), 'kwargs': {}}",
+  "why3": "Input r'\\q'; V0 accepts and V1 accepts, V2 rejects because V2 removes the backslash from an unrecognized escape.",
+  "x3": "def make(): return {'args': (r'\\q',), 'kwargs': {}}",
+  "why4": "Input 'x\\\\'; V0 accepts and V1 accepts, V2 accepts because a trailing backslash is not matched by V2's single-character pattern.",
+  "x4": "def make(): return {'args': ('x\\\\',), 'kwargs': {}}",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 13483,
+  "output": 673,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 16.03
+ },
+ "start": 1798786893.7508545,
+ "end": 1798786910.6048439,
+ "host": "local",
+ "attempt": 0
+}

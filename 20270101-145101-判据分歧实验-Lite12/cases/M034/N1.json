@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "assert result is None|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta1": "Returns: None: Always returns None for no-op spans since they don't have actual span IDs.|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta2": "    def span_id(self):\n        return \"no-op\"|precondition|observable|accept iff|reject iff|semantic difference",
+  "observe": "def observe(case, result, error, messages):\n    receiver = case['args'][0] if case.get('args') else None\n    return {'args': case.get('args'), 'kwargs': case.get('kwargs'), 'receiver_type': type(receiver).__name__ if receiver is not None else None, 'receiver_span': getattr(receiver, '_span', None), 'receiver_attributes': getattr(receiver, '_attributes', None), 'result': result, 'is_result_none': result is None, 'error': type(error).__name__ if error is not None else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None:\n        return False\n    return o['is_result_none']",
+  "v2": "def v2(o):\n    if o['error'] is not None:\n        return False\n    return o['result'] == 'no-op'",
+  "why1": "A fresh NoOpSpan(name='scene-one') is passed as the getter receiver. V0 rejects because the getter returns 'no-op', V1 rejects because it is not None, and V2 accepts because it equals 'no-op'; these disagreeing decisions follow the requirement's None return versus the literal visible implementation value.",
+  "x1": "def make():\n    return {'args': (NoOpSpan(name='scene-one'),), 'kwargs': {}}",
+  "why2": "A fresh NoOpSpan(name='scene-two') is passed as receiver. V0 rejects the string result; V1 rejects because it is non-None; V2 accepts the exact 'no-op' result. Changing the span name does not alter the visible constant getter result.",
+  "x2": "def make():\n    return {'args': (NoOpSpan(name='scene-two'),), 'kwargs': {}}",
+  "why3": "A fresh NoOpSpan(name='scene-three') is passed as receiver. V0 rejects and V1 rejects the non-None result; V2 accepts the visible constant 'no-op' string, demonstrating the competing exact-string criterion on a distinct receiver input.",
+  "x3": "def make():\n    return {'args': (NoOpSpan(name='scene-three'),), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 6996,
+  "output": 866,
+  "cached": 4992,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 18.96
+ },
+ "start": 1798786857.3670068,
+ "end": 1798786877.3139799,
+ "host": "4x3090",
+ "attempt": 0
+}

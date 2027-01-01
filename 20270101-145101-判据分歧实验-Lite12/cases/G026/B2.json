@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "The review is accurate. The concrete requirement failure is `None`: `_format_args_string` iterates before checking emptiness, so it raises `TypeError` instead of returning `\"\"`. Empty list and empty string already return `\"\"` as shown. Strengthen the draft’s non-empty cases by asserting expected formatted strings and the missing-column exception rather than merely calling the target. Keep the target unchanged."
+ },
+ "cost": {
+  "input": 7193,
+  "output": 97,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.86
+ },
+ "start": 1798786861.708569,
+ "end": 1798786868.2719812,
+ "host": "4x3090",
+ "attempt": 0
+}

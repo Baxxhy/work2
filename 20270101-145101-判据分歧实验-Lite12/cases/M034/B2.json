@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "The input is appropriate: it invokes the property getter on a NoOpSpan instance. Keep the assertion that the result is None, as required. Execution shows the current implementation returns 'no-op', so it fails the requirement; do not change the assertion to match the source."
+ },
+ "cost": {
+  "input": 6477,
+  "output": 69,
+  "cached": 4864,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 4.72
+ },
+ "start": 1798786863.6635973,
+ "end": 1798786871.2028935,
+ "host": "4x3090",
+ "attempt": 0
+}

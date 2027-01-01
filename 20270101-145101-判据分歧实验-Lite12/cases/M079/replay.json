@@ -1,0 +1,735 @@
+{
+ "rows": [
+  {
+   "id": "a0",
+   "key": "d6b17f9991c747bbf0dd11743a68a365761874868d6f6590d0a2b332c2fe9617",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project.toml'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(en\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/data/env/capture",
+     "data_isolated_same": true,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": true,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "a1",
+   "key": "db5a1eb9546c8ccbe00e3bdff164e1f9a3a1b3391595c46d329f80e3671d0ebc",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/data/env/.internal/hatch-static-analysis",
+     "data_isolated_same": true,
+     "error": null,
+     "isolated_data_directory": "*/data/env/.internal/hatch-static-analysis",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "a2",
+   "key": "af71454271b6d3cfc411e5020a1c1a385216fdad9f2f6ff21b8c2f25d8cb595c",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"custom\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "custom",
+      "config": {
+       "type": "capture",
+       "dependencies": "['example']"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "custom"
+     ],
+     "data_directory": "*/user-env/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "custom"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "a3",
+   "key": "db5a1eb9546c8ccbe00e3bdff164e1f9a3a1b3391595c46d329f80e3671d0ebc",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture",
+       "builder": true
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/user-env/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "a4",
+   "key": "db5a1eb9546c8ccbe00e3bdff164e1f9a3a1b3391595c46d329f80e3671d0ebc",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/user-env/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "r0",
+   "key": "d6b17f9991c747bbf0dd11743a68a365761874868d6f6590d0a2b332c2fe9617",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project.toml'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(en\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/data/env/capture",
+     "data_isolated_same": true,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": true,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "r1",
+   "key": "db5a1eb9546c8ccbe00e3bdff164e1f9a3a1b3391595c46d329f80e3671d0ebc",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/data/env/.internal/hatch-static-analysis",
+     "data_isolated_same": true,
+     "error": null,
+     "isolated_data_directory": "*/data/env/.internal/hatch-static-analysis",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "r2",
+   "key": "af71454271b6d3cfc411e5020a1c1a385216fdad9f2f6ff21b8c2f25d8cb595c",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"custom\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "custom",
+      "config": {
+       "type": "capture",
+       "dependencies": "['example']"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "custom"
+     ],
+     "data_directory": "*/user-env/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "custom"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "r3",
+   "key": "db5a1eb9546c8ccbe00e3bdff164e1f9a3a1b3391595c46d329f80e3671d0ebc",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture",
+       "builder": true
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/user-env/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "r4",
+   "key": "db5a1eb9546c8ccbe00e3bdff164e1f9a3a1b3391595c46d329f80e3671d0ebc",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/project'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environ\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/user-env/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/data/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "x1",
+   "key": "8519529b97a817d966b6806b19422cf889914297c7c02169cd3300a6e554ae85",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/p'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environment=<\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/d/env/.internal/hatch-static-analysis",
+     "data_isolated_same": true,
+     "error": null,
+     "isolated_data_directory": "*/d/env/.internal/hatch-static-analysis",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "x2",
+   "key": "20bf324eae8c52cb510d3ea793ddf2417616a5fa9b9ffdf6b9596786647157e0",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/p.toml'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environm\"}, \"hatch-static-analysis\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "hatch-static-analysis",
+      "config": {
+       "skip-install": true,
+       "installer": "uv",
+       "dependencies": "['ruff==0.13.2']",
+       "scripts": "{'format-check': 'ruff format{env:HATCH_FMT_ARGS:} --check --diff {args:.}', 'format-fix': 'ruff format{env:HATCH_FMT_ARGS:} {args:.}', 'lint-check': 'ruff check{env:HATCH_FMT_ARGS:} {args:.}', 'lint-fix': 'ruff check{env:HATCH_FMT_ARGS:} -",
+       "template": "hatch-static-analysis",
+       "type": "capture"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "hatch-static-analysis"
+     ],
+     "data_directory": "*/d/env/.internal/hatch-static-analysis",
+     "data_isolated_same": true,
+     "error": null,
+     "isolated_data_directory": "*/d/env/.internal/hatch-static-analysis",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "hatch-static-analysis"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  },
+  {
+   "id": "x3",
+   "key": "43b26519b717546e0caf12dcd524e3d7e6019342719e44f60fbb95753130bfa0",
+   "initial": "{\"args\": [{\"cls\": \"Project\", \"fields\": \"{'_path': Path('*/p'), 'chosen_name': None, '_Project__app': <_App object at *>, '_project_file_path': None, '_root_searched': False, '_root': None, '_raw_config': None, '_plugin_manager': namespace(environment=<\"}, \"custom\"], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": {
+     "cls": "_CaptureEnvironment",
+     "fields": {
+      "location": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "metadata": "<object object at *>",
+      "name": "custom",
+      "config": {
+       "type": "capture",
+       "dependencies": "['x']"
+      },
+      "data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      },
+      "isolated_data_directory": {
+       "cls": "Path",
+       "fields": "{}"
+      }
+     }
+    },
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<hatch.project.core.Project object at *>",
+      "custom"
+     ],
+     "data_directory": "*/e/capture",
+     "data_isolated_same": false,
+     "error": null,
+     "isolated_data_directory": "*/d/env/capture",
+     "kwargs": {},
+     "location_is_file": false,
+     "messages": [],
+     "name": "custom"
+    }
+   },
+   "V1": "Error",
+   "v1error": "'str' object has no attribute 'config'",
+   "V2": "Error",
+   "v2error": "'str' object has no attribute 'config'"
+  }
+ ],
+ "issues": [],
+ "selected": []
+}

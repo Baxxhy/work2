@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "Execution passes for the sample case: it returns HTML with the expected wrappers and rendered rows. The critique is sound: output-only checks cannot prove `_html_table` was called, and checking only the last closing `</div>` does not establish balanced wrappers. Strengthen the test by spying on or mocking `obj._html_table`, asserting it is called with `obj`, and confirming its returned rows appear in the result. Keep checks for both wrapper styles and balanced opening/closing wrappers; avoid requiring an exact row format beyond the helper’s output."
+ },
+ "cost": {
+  "input": 9397,
+  "output": 202,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 7.99
+ },
+ "start": 1798786866.206642,
+ "end": 1798786874.6756482,
+ "host": "qmx",
+ "attempt": 0
+}

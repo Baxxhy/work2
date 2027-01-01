@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "The cases exercise documented inputs appropriately. The execution feedback consistently shows the current implementation returns and mutates the receiver, so the failure is real against the authoritative requirement—not a reason to weaken the test. Keep assertions that the result is a distinct Plot, the receiver’s prior sharing specs remain unchanged, and the returned copy has prior specs updated by the supplied kwargs. Avoid asserting undocumented internals such as data identity or facet-state equality unless they are necessary to the copy contract. The source needs an implementation change to satisfy the requirement; do not alter the target or substitute a workaround."
+ },
+ "cost": {
+  "input": 10539,
+  "output": 204,
+  "cached": 10536,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 19.28
+ },
+ "start": 1798786868.4056993,
+ "end": 1798786888.1619313,
+ "host": "qmx",
+ "attempt": 0
+}

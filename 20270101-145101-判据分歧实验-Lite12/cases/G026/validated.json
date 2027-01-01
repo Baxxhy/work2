@@ -1,0 +1,14 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    a = case.get('args', ())\n    k = case.get('kwargs', {})\n    cols = a[0] if a else k.get('grading_context_columns')\n    return {'args': a, 'kwargs': k, 'columns_is_none': cols is None, 'columns_len': len(cols) if cols is not None else None, 'result': result, 'error_type': type(error).__name__ if error is not None else None, 'error_text': str(error) if error is not None else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if o['columns_is_none'] or o['columns_len'] == 0:\n        return o['error_type'] is None and o['result'] == ''\n    return None",
+  "v2": "def v2(o):\n    if o['columns_is_none']:\n        return None\n    if o['columns_len'] == 0:\n        return o['error_type'] is None and o['result'] == ''\n    return None",
+  "x1": "def make():\n    return {'args': (None, {}, 0), 'kwargs': {}}",
+  "x2": "def make():\n    return {'args': ([], {}, 0), 'kwargs': {}}",
+  "x3": "def make():\n    return {'args': (['absent'], {}, 0), 'kwargs': {}}",
+  "x4": "def make():\n    return {'args': ('', {}, 0), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "Returns an empty string if grading_context_columns is None or empty. Empty or None grading_context_columns will result in an empty string return",
+ "actual_V0": "def check_case(case):\n    columns = case['args'][0] if case['args'] else case['kwargs'].get('grading_context_columns')\n    if columns is None or len(columns) == 0:\n        try:\n            result = target(*case['args'], **case['kwargs'])\n        except Exception as exc:\n            raise AssertionError('empty or None grading_context_columns must return an empty string') from exc\n        assert result == ''\n    else:\n        try:\n            target(*case['args'], **case['kwargs'])\n        except Exception:\n            pass"
+}

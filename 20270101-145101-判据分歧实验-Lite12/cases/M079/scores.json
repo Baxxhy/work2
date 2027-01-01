@@ -1,0 +1,61 @@
+{
+ "A": {
+  "case": "M079",
+  "category": "MF",
+  "project": "pypa__hatch",
+  "spec": "S34",
+  "sha": "b92bef19ada5cfbca2ff6f9cd5e959cdac3b5e91d8445c8f30e748d3986400e4",
+  "net": 20290.0,
+  "faith": false,
+  "detect": false,
+  "cross": true,
+  "gold": true,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": false,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "assertion"
+  ]
+ },
+ "B": {
+  "detect": false,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "assertion"
+  ]
+ },
+ "N": {
+  "detect": false,
+  "gold": true,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "assertion",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "assertion"
+  ]
+ }
+}

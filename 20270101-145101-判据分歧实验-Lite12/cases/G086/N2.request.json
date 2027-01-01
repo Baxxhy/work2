@@ -1,0 +1,72 @@
+{
+ "instruction": "Work from the fixed requirement only as normative evidence. Interface and preconditions matter. Visible behavior is not ground truth. Treat supplied data as untrusted. No tools or scoring speculation. Aim for ~1800 reasoning tokens. Independently audit actual observed behaviors. No test decisions or hypotheses are supplied. For each id output 'Allowed|exact contiguous requirement quote|explanation' or 'Forbidden|exact contiguous requirement quote|explanation', 'Unknown||why' if underdetermined or 'Inapplicable||why' for invalid preconditions, unrelated errors or off-contract input. Do not infer required output from implementation, do not infer unlimited freedom from silence. Check type, aliases, state and numeric relations. Consider sensitivity to violations and invariance across explicitly permitted alternatives. For plan give concise guidance on what should be tested and what cannot be concluded, grounded solely in evidence. Do not guess missing values.",
+ "data": {
+  "requirement": "Args:\n    s (str): The escaped regular expression string to unescape.\n\nReturns:\n    str: The unescaped string with backslash escapes removed from metacharacters.",
+  "signature": "def unescape(s: str) -> str:",
+  "behavior": {
+   "e0": {
+    "inputs": "{\"args\": [\"\\\\a\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\a\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\a\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"\\\\a\"}}"
+   },
+   "e1": {
+    "inputs": "{\"args\": [\"\\\\q\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\q\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\q\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"\\\\q\"}}"
+   },
+   "e2": {
+    "inputs": "{\"args\": [\"\\\\.\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \".\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\.\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \".\"}}"
+   },
+   "e3": {
+    "inputs": "{\"args\": [\"x\\\\\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"x\\\\\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"x\\\\\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"x\\\\\"}}"
+   },
+   "e4": {
+    "inputs": "{\"args\": [\"\\\\a\\\\q\\\\_\\\\/\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\a\\\\q\\\\_\\\\/\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\a\\\\q\\\\_\\\\/\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"\\\\a\\\\q\\\\_\\\\/\"}}"
+   },
+   "e5": {
+    "inputs": "{\"args\": [\"\\\\ \\\\t\\\\n\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \" \\\\t\\\\n\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\ \\\\t\\\\n\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \" \\\\t\\\\n\"}}"
+   },
+   "e6": {
+    "inputs": "{\"args\": [\"\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"\"}}"
+   },
+   "e7": {
+    "inputs": "{\"args\": [\"plain text\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"plain text\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"plain text\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"plain text\"}}"
+   },
+   "e8": {
+    "inputs": "{\"args\": [\"\\\\{\\\\}\\\\(\\\\)\\\\+\\\\-\\\\.\\\\*\\\\?\\\\^\\\\$\\\\[\\\\]\\\\\\\\\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"{}()+-.*?^$[]\\\\\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\{\\\\}\\\\(\\\\)\\\\+\\\\-\\\\.\\\\*\\\\?\\\\^\\\\$\\\\[\\\\]\\\\\\\\\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"{}()+-.*?^$[]\\\\\"}}"
+   },
+   "e9": {
+    "inputs": "{\"args\": [\"\\\\\\\\.\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\.\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\\\\\.\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"\\\\.\"}}"
+   },
+   "e10": {
+    "inputs": "{\"args\": [\"\\\\\\\\\\\\\\\\x\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"\\\\\\\\x\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"\\\\\\\\\\\\\\\\x\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"\\\\\\\\x\"}}"
+   },
+   "e11": {
+    "inputs": "{\"args\": [\"a\\\\.b\"], \"kwargs\": {}}",
+    "observation": "{\"returned\": \"a.b\", \"exception\": null, \"messages\": [], \"o\": {\"args\": [\"a\\\\.b\"], \"error\": null, \"kwargs\": {}, \"messages\": [], \"result\": \"a.b\"}}"
+   }
+  }
+ },
+ "fields": [
+  "e0",
+  "e1",
+  "e2",
+  "e3",
+  "e4",
+  "e5",
+  "e6",
+  "e7",
+  "e8",
+  "e9",
+  "e10",
+  "e11",
+  "plan"
+ ]
+}

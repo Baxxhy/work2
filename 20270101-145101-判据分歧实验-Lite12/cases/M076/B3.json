@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "按反馈保留有效用例，并验证属性原样返回所赋矩阵数据。",
+  "code": "from hatch.project.config import ProjectConfig\n\ntarget = ProjectConfig.matrices.fget\n\ndef build_cases():\n    for matrix_data in ({}, {\"build\": {\"config\": {}, \"envs\": {}}}, {\"test\": {\"config\": {\"python\": \"3.12\"}, \"envs\": {\"py312\": {\"python\": \"3.12\"}}}}):\n        project = ProjectConfig(\".\", {})\n        project._matrices = matrix_data\n        yield {\"args\": (project, matrix_data), \"kwargs\": {}}\n\ndef check_case(case):\n    project, matrix_data = case[\"args\"]\n    result = target(project)\n    if not isinstance(result, dict) or result is not matrix_data:\n        raise AssertionError(\"matrices must return the exact assigned dictionary of matrix configuration data\")"
+ },
+ "cost": {
+  "input": 12973,
+  "output": 226,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 7.36
+ },
+ "start": 1798786942.319017,
+ "end": 1798786950.6803656,
+ "host": "local",
+ "attempt": 0
+}

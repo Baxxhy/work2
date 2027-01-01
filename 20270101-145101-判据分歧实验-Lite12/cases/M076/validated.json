@@ -1,0 +1,13 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    project = case['args'][0]\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'matrices': project._matrices, 'result': result, 'same_object': result is project._matrices if error is None else None, 'error': repr(error) if error is not None else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None: return False\n    return isinstance(o['result'], dict)",
+  "v2": "def v2(o):\n    if o['error'] is not None: return False\n    return isinstance(o['result'], dict) and o['same_object']",
+  "x1": "def make():\n    from hatch.project.config import ProjectConfig\n    p=ProjectConfig('.', {})\n    d={'x': {'config': {}, 'envs': {}}}\n    p._matrices=d\n    return {'args': (p,), 'kwargs': {}}",
+  "x2": "def make():\n    from hatch.project.config import ProjectConfig\n    p=ProjectConfig('.', {})\n    d={'build': {'config': {}, 'envs': {}}}\n    p._matrices=d\n    return {'args': (p,), 'kwargs': {}}",
+  "x3": "def make():\n    from hatch.project.config import ProjectConfig\n    p=ProjectConfig('.', {})\n    d={'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}\n    p._matrices=d\n    return {'args': (p,), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "matrices: Dictionary containing matrix configuration data for environment generation",
+ "actual_V0": "def check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('matrices must provide matrix configuration data as a dictionary') from exc\n    assert isinstance(result, dict), 'matrices must be a dictionary of matrix configuration data'"
+}

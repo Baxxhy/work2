@@ -1,0 +1,97 @@
+{
+ "x1": {
+  "id": "x1",
+  "key": "544ecfbb0e4519005e9e02315e0bf00ba5d85f5d5186f8d0d5f131e8afccbb05",
+  "initial": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"wheel\", {\"x\": 1}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {}, '_BuildConfig__targets': {}}\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": null,
+   "messages": [],
+   "o": {
+    "config_arg": {
+     "x": 1
+    },
+    "config_identity": true,
+    "config_state": {
+     "x": 1
+    },
+    "error": null,
+    "global_arg": "<hatch.project.config.BuildConfig object at *>",
+    "global_identity": true,
+    "global_state": "<hatch.project.config.BuildConfig object at *>",
+    "messages": [],
+    "name_arg": "wheel",
+    "name_identity": true,
+    "name_state": "wheel",
+    "returned_none": true
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ },
+ "x3": {
+  "id": "x3",
+  "key": "a46d43cfd53229491f93e0cb8447576cf9dc1b6130d8761672c9f21a8ca1ca0e",
+  "initial": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"sdist\", {\"a\": 1}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {}, '_BuildConfig__targets': {}}\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": null,
+   "messages": [],
+   "o": {
+    "config_arg": {
+     "a": 1
+    },
+    "config_identity": true,
+    "config_state": {
+     "a": 1
+    },
+    "error": null,
+    "global_arg": "<hatch.project.config.BuildConfig object at *>",
+    "global_identity": true,
+    "global_state": "<hatch.project.config.BuildConfig object at *>",
+    "messages": [],
+    "name_arg": "sdist",
+    "name_identity": true,
+    "name_state": "sdist",
+    "returned_none": true
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ },
+ "x2": {
+  "id": "x2",
+  "key": "8619393be37654c4050d669abd6d1c1ff94062225518f39b8a9a754c1728b0d1",
+  "initial": "{\"args\": [{\"cls\": \"BuildTargetConfig\", \"fields\": \"{}\"}, \"custom\", {}, {\"cls\": \"BuildConfig\", \"fields\": \"{'_BuildConfig__config': {'directory': 'out'}, '_BuildConfig__targets': {'directory': 'out'}}\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": null,
+   "messages": [],
+   "o": {
+    "config_arg": {},
+    "config_identity": true,
+    "config_state": {},
+    "error": null,
+    "global_arg": "<hatch.project.config.BuildConfig object at *>",
+    "global_identity": true,
+    "global_state": "<hatch.project.config.BuildConfig object at *>",
+    "messages": [],
+    "name_arg": "custom",
+    "name_identity": true,
+    "name_state": "custom",
+    "returned_none": true
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass"
+ }
+}

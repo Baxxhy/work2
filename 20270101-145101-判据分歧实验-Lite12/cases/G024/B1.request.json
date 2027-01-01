@@ -1,0 +1,13 @@
+{
+ "instruction": "Use only these data. The requirement is authoritative. Source and draft can be wrong. Keep existing target, no repository edits, no tools, no scoring speculation. Limit reasoning to about 1800 tokens per step. Critique current inputs and assertions using ordinary execution feedback. Up to three short findings each, 750 words total. Do not construct substitute implementations.",
+ "data": {
+  "requirement": "retry_timeout_seconds (int | None): Maximum time in seconds to spend on all retry attempts combined. If None, no retry timeout validation is performed.",
+  "draft": "import warnings\nfrom mlflow.utils.rest_utils import validate_deployment_timeout_config\n\ntarget = validate_deployment_timeout_config\n\ndef build_cases():\n    for timeout, retry in [(None, None), (None, 0), (0, None), (0, 0), (1, 0), (1, 1), (1, 2), (0, 1)]:\n        yield {'args': (timeout, retry), 'kwargs': {}}\n\ndef check_case(case):\n    timeout, retry = case['args']\n    with warnings.catch_warnings(record=True) as caught:\n        warnings.simplefilter('always')\n        try:\n            target(*case['args'], **case['kwargs'])\n        except Exception as exc:\n            raise AssertionError('validation must not raise for the specified timeout values') from exc\n    expected = timeout is not None and retry is not None and retry < timeout\n    assert bool(caught) == expected\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((None, None), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"((None, 0), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"((0, None), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 3, \"calls\": [{\"in\": \"((0, 0), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 4, \"calls\": [{\"in\": \"((1, 0), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 5, \"calls\": [{\"in\": \"((1, 1), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 6, \"calls\": [{\"in\": \"((1, 2), {})\", \"out\": \"None\"}], \"status\": \"pass\"}, {\"i\": 7, \"calls\": [{\"in\": \"((0, 1), {})\", \"out\": \"None\"}], \"status\": \"pass\"}]",
+  "source_sha256": "c5a8a05b823af330d5fc1a8e1c8fcf986e40e4f2498e9cd4f9e7060a0c701e7a"
+ },
+ "fields": [
+  "inputs",
+  "assertions"
+ ]
+}

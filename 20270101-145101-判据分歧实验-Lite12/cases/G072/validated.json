@@ -1,0 +1,13 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n    self, name, config, global_config = case['args']\n    d = getattr(self, '__dict__', {})\n    return {'name_arg': name, 'config_arg': config, 'global_arg': global_config, 'name_state': d.get('_BuildTargetConfig__name'), 'config_state': d.get('_BuildTargetConfig__config'), 'global_state': d.get('_BuildTargetConfig__global_config'), 'name_identity': d.get('_BuildTargetConfig__name') is name, 'config_identity': d.get('_BuildTargetConfig__config') is config, 'global_identity': d.get('_BuildTargetConfig__global_config') is global_config, 'returned_none': result is None, 'error': None if error is None else type(error).__name__, 'messages': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None or not o['returned_none']: return False\n    return o['name_state'] == o['name_arg']",
+  "v2": "def v2(o):\n    if o['error'] is not None or not o['returned_none']: return False\n    return o['global_identity']",
+  "x1": "def make():\n    g = BuildConfig({})\n    return {'args': (object.__new__(BuildTargetConfig), 'wheel', {'x': 1}, g), 'kwargs': {}}",
+  "x2": "def make():\n    g = BuildConfig({'directory': 'out'})\n    return {'args': (object.__new__(BuildTargetConfig), 'custom', {}, g), 'kwargs': {}}",
+  "x3": "def make():\n    g = BuildConfig({})\n    return {'args': (object.__new__(BuildTargetConfig), 'sdist', {'a': 1}, g), 'kwargs': {}}"
+ },
+ "errors": {},
+ "requirement": "Initialize a BuildTargetConfig instance for a specific build target. Signature: `def __init__(self, name: str, config: dict[str, Any], global_config: BuildConfig) -> None`. name : str — The name of the build target (e.g., 'wheel', 'sdist', or custom target names). config : dict[str, Any] — The target-specific configuration dictionary. global_config : BuildConfig — The global build configuration instance that provides default values and shared settings across all build targets.",
+ "actual_V0": "def check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('constructor must initialize successfully for valid arguments') from exc\n    assert result is None"
+}

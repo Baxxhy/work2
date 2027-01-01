@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "按反馈补充对三个私有属性的检查，并保留现有有效输入。",
+  "code": "from hatch.project.config import BuildConfig, BuildTargetConfig\n\ntarget = BuildTargetConfig.__init__\n\ndef build_cases():\n    g = BuildConfig({})\n    obj = object.__new__(BuildTargetConfig)\n    config = {'x': 1}\n    yield {'args': (obj, 'wheel', config, g), 'kwargs': {}}\n    g = BuildConfig({'directory': 'out', 'dependencies': ['a']})\n    obj = object.__new__(BuildTargetConfig)\n    config = {}\n    yield {'args': (obj, 'custom', config, g), 'kwargs': {}}\n\ndef check_case(case):\n    args = case['args']\n    name, config, global_config = args[1:]\n    result = target(*args, **case['kwargs'])\n    if result is not None:\n        raise AssertionError('constructor must return None')\n    obj = args[0]\n    if obj._BuildTargetConfig__name != name:\n        raise AssertionError('name was not initialized correctly')\n    if obj._BuildTargetConfig__config is not config:\n        raise AssertionError('config was not initialized correctly')\n    if obj._BuildTargetConfig__global_config is not global_config:\n        raise AssertionError('global_config was not initialized correctly')"
+ },
+ "cost": {
+  "input": 12866,
+  "output": 331,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 8.53
+ },
+ "start": 1798786936.635562,
+ "end": 1798786946.3190928,
+ "host": "local",
+ "attempt": 0
+}

@@ -1,0 +1,2049 @@
+[
+ {
+  "id": "a0",
+  "key": "52203c5136866396cdd494007507b00a7f81b1386cdc8af8f2fec0b4853a5a4f",
+  "initial": "{\"args\": [\"A9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'A9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "A99999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a1",
+  "key": "15bca562a95aebfba7b7e852fd1d651b3fc61375d4b6746dea4dd2e9b72ded65",
+  "initial": "{\"args\": [\"A\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    1,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     1,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Allowed|When width or precision are omitted and strict=False, default values are used based on the format type.|A has a documented default-width behavior and the observed tuple is consistent with it.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a2",
+  "key": "262b8cf1bbeabc7fa54c8ac272469b830414a2b01588c567fbbad100957ce7d9",
+  "initial": "{\"args\": [\"A1\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'A1' not valid--the number of decimal digits must be less than the format's total width 1."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "A1"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a3",
+  "key": "4e51d9fb44aeb649c32db0713a6374ecc6ddb027245cc3c755aba77acba78117",
+  "initial": "{\"args\": [\"A0001\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'A0001' not valid--the number of decimal digits must be less than the format's total width 1."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "A0001"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a4",
+  "key": "97bdff514d97e03b56176ff9ebba5c8fab69e83f1618faf8d647fe4d96272d9f",
+  "initial": "{\"args\": [\"A10\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "('A10', ('A', 10, 1), ('A', 10, 0))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    10,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A10"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     10,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a5",
+  "key": "1cc8fd2a1b56d8b1e4fa9d573bfde01a59b31a0bbd062c9424d70f2f77fe7061",
+  "initial": "{\"args\": [\" a4 \"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format ' a4 ' is not recognized."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     " a4 "
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a6",
+  "key": "270fa7078ae83f1a51d74c05770df4322dee78cd69d70ed9d7ac5e390af4cf3e",
+  "initial": "{\"args\": [\"i6\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'i6' is not recognized."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "i6"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a7",
+  "key": "ed9be9ecb2e7ffc4ed7acba624b79b5b771c2e86b0dbe04df606471b90ad2ab6",
+  "initial": "{\"args\": [\"j20\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'j20' is not recognized."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "j20"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a8",
+  "key": "3cdce2a17c9880b7f0ae22f8f42bd9f729529597e5ebf800c88a7e3633ac01e5",
+  "initial": "{\"args\": [\"I\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "I",
+    10,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "I"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "I",
+     10,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Allowed|For unspecified widths when strict=False, uses default values from ASCII_DEFAULT_WIDTHS.|I's observed width 10 is a permitted default value.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a9",
+  "key": "dacd5a640b66e53a5efc971a54c5aa608d7a1978964eeedecc3eafd1e091172f",
+  "initial": "{\"args\": [\"I6\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "('I6', ('I', 6, 1), ('I', 6, 0))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "I",
+    6,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "I6"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "I",
+     6,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a10",
+  "key": "ee5263002a7c7e177a93bccd1ce799d214448c88ee972c89070478e98ec0a6c1",
+  "initial": "{\"args\": [\"J\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "J",
+    15,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "J"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "J",
+     15,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Unknown||The requirement allows a default width for J but does not provide its value or explicitly list J in ASCII_DEFAULT_WIDTHS.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a11",
+  "key": "ca9d2f6922fff922e67298ffa0d38a4dd873dad544111e2353894fc15391691d",
+  "initial": "{\"args\": [\"F\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    16,
+    7
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     16,
+     7
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Unknown||A floating format may use defaults when width or precision is omitted, but the requirement gives no default values for F.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a12",
+  "key": "d3ab9d9b5db253d146890a2597d549b2832c3c71f0838ee6e284cab2e5c22d12",
+  "initial": "{\"args\": [\"F1\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'F1' not valid--the number of decimal digits must be less than the format's total width 1."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F1"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Unknown||The stated precision rule concerns precision greater than or equal to total width, but this input has no explicit precision; the requirement does not specify whether an implied precision is chosen or how it is validated.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a13",
+  "key": "e8fcddb109fa808bb35ee94ce19702dfafd16a6a07a7efac662b03b1e605dd8c",
+  "initial": "{\"args\": [\"F8\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Unknown||The requirement does not specify the default precision used when an F width is explicit but precision is omitted.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a14",
+  "key": "161c9e3a766493611e325994fa4a6397da2b3b7c3ca942c3b05319d00072ae09",
+  "initial": "{\"args\": [\"F8.0\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8.0"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Allowed|precision value is always zero unless the format is one of 'E', 'F', or 'D' (floating-point formats).|F is a floating-point format, so precision zero is permitted; the explicit width and precision are valid under the stated width relation.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a15",
+  "key": "0222ae37e21bbbb40e95704518b76c912d90208a97ad31e764d60be2ad6f02bc",
+  "initial": "{\"args\": [\"F8.2\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    2
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8.2"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     2
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Allowed|Format specifications can include width (e.g., 'A10', 'I6') and for floating-point types, precision (e.g., 'F8.2', 'E12.5').|F8.2 is an explicitly supported form and has precision less than width.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a16",
+  "key": "37d68c42bd68844c0f45e61a27e69c5e8ef42da1dd6a915ec387a17f2630a46b",
+  "initial": "{\"args\": [\"F2.1\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    2,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F2.1"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     2,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Unknown||The input has explicit width and precision, but the requirement does not state that precision must be positive or less than width—only that precision must be less than total width; here it is.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a17",
+  "key": "f7f7c9ce90fbfa22ea060c00bc799d311f11d55029c73038819f354b932185e6",
+  "initial": "{\"args\": [\"E12.5\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "E",
+    12,
+    5
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "E12.5"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "E",
+     12,
+     5
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Allowed|Format specifications can include width (e.g., 'A10', 'I6') and for floating-point types, precision (e.g., 'F8.2', 'E12.5').|E12.5 is an explicitly supported form and satisfies precision less than width.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a18",
+  "key": "1662878fbcfe35bf7d05f7c50657f5edfdbf1ba6f44f6c584bbfcea5e7b4fb5d",
+  "initial": "{\"args\": [\"D25.17\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "D",
+    25,
+    17
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "D25.17"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "D",
+     25,
+     17
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Unknown||D is listed as a supported floating-point format, but the examples do not specify whether this width/precision combination is valid beyond the stated precision-width relation.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a19",
+  "key": "ae8d8c44d058fb5c52bf71adfe024e65d3112daebb12f2a19f407b3078d5baaf",
+  "initial": "{\"args\": [\"e9.0\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "valid ASCII TFORM raised an exception",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'e9.0' is not recognized."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "e9.0"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a20",
+  "key": "d51ce429cf7c001e29eefca3df25d45370a4078403a83c534584ed54be86905c",
+  "initial": "{\"args\": [\"I0\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'I0' not valid--field width must be a positive integeter."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "I0"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "judgment": "Allowed|Also raised if width is not a positive integer|I0 has width zero and therefore must raise VerifyError.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a21",
+  "key": "746d6d6a90d12f34836a231c614972a1aa85c4754f69864806baf29b9b253bda",
+  "initial": "{\"args\": [\"A0\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'A0' not valid--field width must be a positive integeter."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "A0"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a22",
+  "key": "be350b9f386259fb76e9d55409b002a9cd0d8b5ae110e74f4e28ffe15fdbe525",
+  "initial": "{\"args\": [\"F0.2\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'F0.2' not valid--field width must be a positive integeter."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F0.2"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a23",
+  "key": "f538df58b61ea6180c511b97386a4c287415353eae84b28f8b63642915df6436",
+  "initial": "{\"args\": [\"F4.4\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'F4.4' not valid--the number of decimal digits must be less than the format's total width 4."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F4.4"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a24",
+  "key": "df62a2cc6dcb9f1e75325ba6f662ff176b11e9654352077b353d4eaa05ea08c5",
+  "initial": "{\"args\": [\"F3.9\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'F3.9' not valid--the number of decimal digits must be less than the format's total width 3."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F3.9"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a25",
+  "key": "7d46b6c88256d2892c31f624c3bb08462e606805dbb328d738228fdaf2544949",
+  "initial": "{\"args\": [\"F1.0\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    1,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F1.0"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     1,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a26",
+  "key": "834b5013baab7fd4dbb0b5d6206e00cca7fee488e88221487421283fe58ab8cb",
+  "initial": "{\"args\": [\"E.2\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "('E.2', ('E', 15, 7), ('E', 15, 2))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "E",
+    15,
+    7
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "E.2"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "E",
+     15,
+     7
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a27",
+  "key": "371612f3d9d2d71bf5d1357fd24e294e471f08e385818e9af7134fb093acf1af",
+  "initial": "{\"args\": [\"X10\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'X10' is not recognized."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "X10"
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a28",
+  "key": "ba0fada3180d8175636add763c8fa67c2cd12c30544fc68e97280822c9169ab3",
+  "initial": "{\"args\": [\"\"], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format '' is not recognized."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     ""
+    ],
+    "error": "VerifyError",
+    "kwargs": {},
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a29",
+  "key": "502bdebb4509b443af2907ba049be98e71f95398eb948bb7a1ecef8c46b3564f",
+  "initial": "{\"args\": [\"A-2\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "invalid or ambiguous TFORM was accepted",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    1,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A-2"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     1,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a30",
+  "key": "82360fb92a2bddd200249bfadfe7c012ef3ba56ebbb3509dca2deb0d2b1741e7",
+  "initial": "{\"args\": [\"A+2\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "invalid or ambiguous TFORM was accepted",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    1,
+    0
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A+2"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     1,
+     0
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a31",
+  "key": "11d46dc1995542e3719913c8593d8b0621e634edc2af90ce1d371369dc8db2e4",
+  "initial": "{\"args\": [\"F8.\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "invalid or ambiguous TFORM was accepted",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8."
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a32",
+  "key": "fc08d32266c03b835f5b614b1cfc5549d47fc1568f1c6ec5675821ddd133a7f2",
+  "initial": "{\"args\": [\"F.2\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "('F.2', ('F', 16, 7), ('F', 16, 2))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    16,
+    7
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F.2"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     16,
+     7
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a33",
+  "key": "6f0953e8c1b4aa607a3d878e63fa3c8ad1354bd746746ac204c796ca2c8cc223",
+  "initial": "{\"args\": [\"F8.2x\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "invalid or ambiguous TFORM was accepted",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    2
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8.2x"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     2
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a34",
+  "key": "1c97f897cf6e6eacaf423fd98f210c245f95b3a838c572fba30ea51d573eaa0e",
+  "initial": "{\"args\": [\"A10.2\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "invalid or ambiguous TFORM was accepted",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    10,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A10.2"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     10,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a35",
+  "key": "9ff191a66173b136d995d2b7d9497af9e889da061e456c225d62343abd71e580",
+  "initial": "{\"args\": [\"A\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format {!r} is not unambiguously an ASCII table format."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "A"
+    ],
+    "error": "VerifyError",
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a36",
+  "key": "bc6edcaad52e6fed5013aa6cf2e3c99b400f3a3895bad7388d597beb184cdeda",
+  "initial": "{\"args\": [\"I8\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Reject",
+  "detail": "('I8', ('I', 8, 1), ('I', 8, 0))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "I",
+    8,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "I8"
+    ],
+    "error": null,
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": [
+     "I",
+     8,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a37",
+  "key": "e443bd8f66ff4d7a33e72b5bbc6f80a83ab99f8b1a245816040709e5e8349426",
+  "initial": "{\"args\": [\"F\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format {!r} is not unambiguously an ASCII table format."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F"
+    ],
+    "error": "VerifyError",
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a38",
+  "key": "9a52c8b40a50fa420fbf60497964922631961f3675c335060e1f400a424ddcf4",
+  "initial": "{\"args\": [\"F8\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format {!r} is not unambiguously an ASCII table format."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F8"
+    ],
+    "error": "VerifyError",
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a39",
+  "key": "6625551140de99bb29463783f8238c7d553957dcfd715da12210a558e4a0f22e",
+  "initial": "{\"args\": [\"F8.2\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    2
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8.2"
+    ],
+    "error": null,
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     2
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a40",
+  "key": "15c5347b6f5815ffb592b2cc74bedf2226765e1bef052c9a6d986861e83ccd78",
+  "initial": "{\"args\": [\"E12.5\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "E",
+    12,
+    5
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "E12.5"
+    ],
+    "error": null,
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": [
+     "E",
+     12,
+     5
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a41",
+  "key": "56bdab06e1424777f3cb4ba002a9ac3b48f06fe42cd5e9dc5eebe4e3a852cc1a",
+  "initial": "{\"args\": [\"F0.2\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'F0.2' not valid--field width must be a positive integeter."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F0.2"
+    ],
+    "error": "VerifyError",
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a42",
+  "key": "67db805a7918a1ea1b578ba46bd72816c9ed24d535d7e7a7e52aadd96b1e122c",
+  "initial": "{\"args\": [\"F3.3\"], \"kwargs\": {\"strict\": true}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": null,
+   "exception": [
+    "VerifyError",
+    "Format 'F3.3' not valid--the number of decimal digits must be less than the format's total width 3."
+   ],
+   "messages": [],
+   "o": {
+    "args": [
+     "F3.3"
+    ],
+    "error": "VerifyError",
+    "kwargs": {
+     "strict": true
+    },
+    "messages": [],
+    "result": null
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a43",
+  "key": "628fa7bd9e87df0e90393672124775e8c1083f819509b8fc5713bae18e69ab8e",
+  "initial": "{\"args\": [\"F8.2\", true], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "F",
+    8,
+    2
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "F8.2",
+     true
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "F",
+     8,
+     2
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [
+   "V0-V1",
+   "V0-V2"
+  ],
+  "cost": 1,
+  "score": 2.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a44",
+  "key": "b5bf706e9e59a9196192cc9f4709d16c76c80b41fa6ec7d878bcdef1ecf628c8",
+  "initial": "{\"args\": [\"A8\", true], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "('A8', ('A', 8, 1), ('A', 8, 0))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    8,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A8",
+     true
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     8,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x1",
+  "key": "97bdff514d97e03b56176ff9ebba5c8fab69e83f1618faf8d647fe4d96272d9f",
+  "initial": "{\"args\": [\"A10\"], \"kwargs\": {}}",
+  "V0": "Reject",
+  "detail": "('A10', ('A', 10, 1), ('A', 10, 0))",
+  "calls": 1,
+  "facts": {
+   "returned": [
+    "A",
+    10,
+    1
+   ],
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "A10"
+    ],
+    "error": null,
+    "kwargs": {},
+    "messages": [],
+    "result": [
+     "A",
+     10,
+     1
+    ]
+   }
+  },
+  "V1": "Reject",
+  "V2": "Reject",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Reject",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ }
+]

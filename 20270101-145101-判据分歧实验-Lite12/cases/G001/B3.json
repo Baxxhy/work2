@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "按反馈保留多样初始值，并精确检查子模块导入跟踪被重置为空集合。",
+  "code": "from metaflow.cmd.develop.stub_generator import StubGenerator\n\ntarget = StubGenerator._reset\n\n\ndef build_cases():\n    for seed in (\n        set(),\n        {('alpha', 'Beta')},\n        {('pkg.mod', 'Thing'), ('other', 'Sub')},\n    ):\n        obj = StubGenerator('/tmp/s6-stub-output')\n        obj._sub_module_imports = set(seed)\n        yield {'args': (obj,), 'kwargs': {}}\n\n\ndef check_case(case):\n    obj = case['args'][0] if case['args'] else case['kwargs'].get('self')\n    target(*case['args'], **case['kwargs'])\n    if obj._sub_module_imports != set():\n        raise AssertionError('sub-module import tracking was not reset')\n"
+ },
+ "cost": {
+  "input": 13190,
+  "output": 232,
+  "cached": 4864,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 7.61
+ },
+ "start": 1798786905.6272693,
+ "end": 1798786913.9206996,
+ "host": "local",
+ "attempt": 0
+}

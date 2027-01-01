@@ -1,0 +1,64 @@
+{
+ "A": {
+  "case": "G036",
+  "category": "MF",
+  "project": "mwaskom__seaborn",
+  "spec": "S11",
+  "sha": "a2f63359e9acd98299ff9d96548c37c6f6ec541a7a88e69de1bb467fb5cf35a5",
+  "net": 6991.0,
+  "faith": false,
+  "detect": false,
+  "cross": true,
+  "gold": false,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": false,
+  "gold": false,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "passed",
+   "passed"
+  ]
+ },
+ "B": {
+  "detect": true,
+  "gold": false,
+  "cross": false,
+  "valid": true,
+  "faith": true,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "assertion",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ },
+ "N": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ }
+}

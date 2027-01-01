@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "Execution feedback shows all five cases pass, so retain the target and harness structure. Strengthen only the assertions: for the ordinary isolated config, assert the explicit `.internal/<env_name>` paths; for the builder and skip-install variants, assert explicit expected paths based on their intended isolation behavior instead of calling `is_isolated_environment` to compute expectations. Keep the file-location and non-isolated expected paths explicit as well. This removes the production-predicate dependency and verifies each branch independently."
+ },
+ "cost": {
+  "input": 11066,
+  "output": 111,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 6.97
+ },
+ "start": 1798786869.9268095,
+ "end": 1798786877.3919487,
+ "host": "qmx",
+ "attempt": 0
+}

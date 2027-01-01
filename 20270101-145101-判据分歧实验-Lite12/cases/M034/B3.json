@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "按反馈保留对 None 的检查；当前实现返回字符串，违反要求。",
+  "code": "from mlflow.entities.span import NoOpSpan\n\ntarget = NoOpSpan.span_id.fget\n\ndef build_cases():\n    yield {\"args\": (NoOpSpan(),), \"kwargs\": {}}\n\ndef check_case(case):\n    result = target(*case[\"args\"], **case[\"kwargs\"])\n    if result is not None:\n        raise AssertionError(\"span_id must return None\")\n"
+ },
+ "cost": {
+  "input": 6550,
+  "output": 129,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 5.64
+ },
+ "start": 1798786871.2039688,
+ "end": 1798786877.4164934,
+ "host": "4x3090",
+ "attempt": 0
+}

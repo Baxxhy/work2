@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "修订测试以监视内部 helper 调用，并核对其生成内容及外层标签配对。",
+  "code": "import sys\nfrom unittest.mock import patch\n\nsys.path.insert(0, \"/testbed\")\nfrom seaborn._core.plot import ThemeConfig\n\ntarget = ThemeConfig._repr_html_\n\n\ndef build_cases():\n    yield {\"args\": (ThemeConfig(),), \"kwargs\": {}}\n\n\ndef check_case(case):\n    args = case[\"args\"]\n    kwargs = case[\"kwargs\"]\n    obj = args[0] if args else kwargs.get(\"self\")\n    if obj is None:\n        raise AssertionError(\"case must provide the instance\")\n\n    original_helper = obj._html_table\n    with patch.object(obj, \"_html_table\", wraps=original_helper) as helper:\n        result = target(*args, **kwargs)\n\n    if not helper.called or helper.call_args.args != (obj,):\n        raise AssertionError(\"_html_table must be called with the instance\")\n    rows = helper.return_value\n    if not isinstance(result, str):\n        raise AssertionError(\"HTML representation must be a string\")\n    if \"<div style='height: 300px'>\" not in result:\n        raise AssertionError(\"height styling is missing\")\n    if \"<div style='border-style: inset; border-width: 2px'>\" not in result:\n        raise AssertionError(\"border styling is missing\")\n    for row in rows:\n        if row not in result:\n            raise AssertionError(\"helper-generated table content is missing\")\n    if result.count(\"<div\") != result.count(\"</div>\"):\n        raise AssertionError(\"div wrappers must be balanced\")\n"
+ },
+ "cost": {
+  "input": 9464,
+  "output": 517,
+  "cached": 7936,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 14.21
+ },
+ "start": 1798786874.6768312,
+ "end": 1798786889.3695083,
+ "host": "qmx",
+ "attempt": 0
+}

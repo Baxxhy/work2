@@ -1,0 +1,16 @@
+{
+ "instruction": "Use only these data. The requirement is authoritative. Source and draft can be wrong. Keep existing target, no repository edits, no tools, no scoring speculation. Limit reasoning to about 1800 tokens per step. Self-Refine: review this critique against ordinary execution feedback and requirement. Prioritize sound concrete input and assertion edits. No substitute implementations. 500 words max.",
+ "data": {
+  "requirement": "Initialize a BuildTargetConfig instance for a specific build target. Signature: `def __init__(self, name: str, config: dict[str, Any], global_config: BuildConfig) -> None`. name : str — The name of the build target (e.g., 'wheel', 'sdist', or custom target names). config : dict[str, Any] — The target-specific configuration dictionary. global_config : BuildConfig — The global build configuration instance that provides default values and shared settings across all build targets.",
+  "draft": "from hatch.project.config import BuildConfig, BuildTargetConfig\n\ntarget = BuildTargetConfig.__init__\n\ndef build_cases():\n    g = BuildConfig({})\n    yield {'args': (object.__new__(BuildTargetConfig), 'wheel', {'x': 1}, g), 'kwargs': {}}\n    g = BuildConfig({'directory': 'out', 'dependencies': ['a']})\n    yield {'args': (object.__new__(BuildTargetConfig), 'custom', {}, g), 'kwargs': {}}\n\ndef check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('constructor must initialize successfully for valid arguments') from exc\n    assert result is None\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((<hatch.project.config.BuildTargetConfig object at 0x7fc667ae2bc0>, 'wheel', {'x': 1}, <hatch.project.config.BuildConfig object at 0x7fc667cf3f70>), {})\", \"out\": \"None\", \"state\": \"{'_BuildTargetConfig__name': 'wheel', '_BuildTargetConfig__config': {'x': 1}, '_BuildTargetConfig__global_config': <hatch.project.config.BuildConfig object at 0x7fc667cf3f70>}\"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"((<hatch.project.config.BuildTargetConfig object at 0x7fc667ae2b60>, 'custom', {}, <hatch.project.config.BuildConfig object at 0x7fc667ae2bf0>), {})\", \"out\": \"None\", \"state\": \"{'_BuildTargetConfig__name': 'custom', '_BuildTargetConfig__config': {}, '_BuildTargetConfig__global_config': <hatch.project.config.BuildConfig object at 0x7fc667ae2bf0>}\"}], \"status\": \"pass\"}]",
+  "review": {
+   "inputs": "The draft exercises two valid target names and configurations and checks successful initialization. Execution feedback confirms the constructor returns None and stores name, config, and global_config in the expected private attributes for both cases.",
+   "assertions": "The cases pass, but assertions only check the return value; they do not verify the initialized attributes. The execution state shows the expected fields were set in these examples. No evidence tests invalid arguments or broader behavior."
+  },
+  "source_sha256": "b5f5e957c346269f1876a558cbe6e933376989b53fa76bdcf3f7acacea961c50"
+ },
+ "fields": [
+  "plan"
+ ]
+}

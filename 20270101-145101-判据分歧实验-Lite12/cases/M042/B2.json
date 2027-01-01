@@ -1,0 +1,18 @@
+{
+ "reply": {
+  "plan": "Tighten the draft with concrete cases/assertions: verify size and engine updates, extent mapping for `tight` versus other engines, and clone/source immutability. Keep the existing target and avoid asserting layout-engine rendering geometry, which the requirement says can vary."
+ },
+ "cost": {
+  "input": 11432,
+  "output": 67,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 6.03
+ },
+ "start": 1798786866.5430858,
+ "end": 1798786873.1216512,
+ "host": "qmx",
+ "attempt": 0
+}

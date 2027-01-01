@@ -1,0 +1,345 @@
+[
+ {
+  "id": "a0",
+  "key": "0f8055571ceffc626140267443dee1ea3f787c4bf3a7ec9f3222eacdd6947b12",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_internal_matrices': None, '_matrix_va\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {},
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {},
+    "result": {},
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|matrices: Dictionary containing matrix configuration data for environment generation|An empty dictionary is matrix configuration data.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a1",
+  "key": "0c350dc3c5d4ff2d39bd8e20ee7c53cdd52ab1a25de3ab75b237e79ab0e04058",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_in\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "build": {
+     "config": {},
+     "envs": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "build": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "result": {
+     "build": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Allowed|matrices: Dictionary containing matrix configuration data for environment generation|A dictionary with a build entry is matrix configuration data; no matrix-name restriction is stated.",
+  "label": "Allowed",
+  "expected": "Pass",
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "a2",
+  "key": "192ba1d259c025d775635de5b956da7f80089348c513eca1c3ff67eea63fb70f",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "test": {
+     "config": {
+      "python": "3.12"
+     },
+     "envs": {
+      "py312": "{'python': '3.12'}"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "test": {
+      "config": {
+       "python": "3.12"
+      },
+      "envs": {
+       "py312": {
+        "python": "3.12"
+       }
+      }
+     }
+    },
+    "result": {
+     "test": {
+      "config": {
+       "python": "3.12"
+      },
+      "envs": {
+       "py312": {
+        "python": "3.12"
+       }
+      }
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": true,
+  "pairs": [],
+  "cost": 1,
+  "score": 0.0,
+  "judgment": "Unknown||The requirement does not specify how nested matrix environment data is represented or whether it is transformed.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x1",
+  "key": "92d8b0e56c49659f8b328a063be6ad13caa5bd538d4b339110c5973bc391dcbe",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'x': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_intern\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "x": {
+     "config": {},
+     "envs": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "x": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "result": {
+     "x": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": true,
+  "comparable": true,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "judgment": "Unknown||Observed identity and value are consistent with a property exposing stored matrix data, but the requirement does not specify aliasing or mutation behavior.",
+  "label": "Unknown",
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x2",
+  "key": "0c350dc3c5d4ff2d39bd8e20ee7c53cdd52ab1a25de3ab75b237e79ab0e04058",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'build': {'config': {}, 'envs': {}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '_envs': None, '_internal_envs': None, '_in\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "build": {
+     "config": {},
+     "envs": {}
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "build": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "result": {
+     "build": {
+      "config": {},
+      "envs": {}
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ },
+ {
+  "id": "x3",
+  "key": "192ba1d259c025d775635de5b956da7f80089348c513eca1c3ff67eea63fb70f",
+  "initial": "{\"args\": [{\"cls\": \"ProjectConfig\", \"fields\": \"{'root': '.', 'config': {}, 'plugin_manager': None, '_matrices': {'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}, '_env': None, '_env_requires_complex': None, '_env_requires': None, '_env_collectors': None, '\"}], \"kwargs\": {}}",
+  "V0": "Pass",
+  "detail": "",
+  "calls": 1,
+  "facts": {
+   "returned": {
+    "test": {
+     "config": {
+      "python": "3.12"
+     },
+     "envs": {
+      "py312": "{'python': '3.12'}"
+     }
+    }
+   },
+   "exception": null,
+   "messages": [],
+   "o": {
+    "args": [
+     "<hatch.project.config.ProjectConfig object at *>"
+    ],
+    "error": null,
+    "kwargs": {},
+    "matrices": {
+     "test": {
+      "config": {
+       "python": "3.12"
+      },
+      "envs": {
+       "py312": {
+        "python": "3.12"
+       }
+      }
+     }
+    },
+    "result": {
+     "test": {
+      "config": {
+       "python": "3.12"
+      },
+      "envs": {
+       "py312": {
+        "python": "3.12"
+       }
+      }
+     }
+    },
+    "same_object": true,
+    "warnings": []
+   }
+  },
+  "V1": "Pass",
+  "V2": "Pass",
+  "new": false,
+  "comparable": false,
+  "pairs": [],
+  "cost": 2,
+  "score": 0.0,
+  "expected": null,
+  "wrong": false,
+  "selected": false,
+  "after": "Pass",
+  "matched": true,
+  "fixed": false,
+  "regressed": false
+ }
+]

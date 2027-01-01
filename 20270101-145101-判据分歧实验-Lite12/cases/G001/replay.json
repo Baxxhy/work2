@@ -1,0 +1,240 @@
+{
+ "rows": [
+  {
+   "id": "a0",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "a1",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "a2",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "r0",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "r1",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "r2",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "x1",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "x2",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  },
+  {
+   "id": "x3",
+   "key": "ffe0f062cbc0e09d317c5c2d37ac3e77a307311ff6c3f8c0cab5f01de8ecc69b",
+   "initial": "{\"args\": [{\"cls\": \"StubGenerator\", \"fields\": \"{'_write_generated_for': True, '_pending_modules': [('metaflow', 'metaflow')], '_root_module': 'metaflow.', '_safe_modules': ['metaflow.', 'metaflow_extensions.'], '_exclude_modules': {'metaflow.cli_args', 'metaflow.debug', 'metaflow.integr\"}], \"kwargs\": {}}",
+   "V0": "Pass",
+   "detail": "",
+   "calls": 1,
+   "facts": {
+    "returned": null,
+    "exception": null,
+    "messages": [],
+    "o": {
+     "args": [
+      "<metaflow.cmd.develop.stub_generator.StubGenerator object at *>"
+     ],
+     "error": "None",
+     "kwargs": {},
+     "messages": [],
+     "result": "None",
+     "same_empty_set": true,
+     "value": "set()"
+    }
+   },
+   "V1": "Pass",
+   "V2": "NA"
+  }
+ ],
+ "issues": [],
+ "selected": []
+}

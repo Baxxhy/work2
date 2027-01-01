@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "证据 a0、a1 支持无转义字符串保持不变，a7 支持移除转义句点前的反斜杠。草稿按实现正则进行精确比较，超出“文档化元字符转义”的契约且绑定可见实现；因此保留原输入调用一次，仅检查明确行为：普通字符不变，转义句点反斜杠被移除。其他转义形式与连续反斜杠语义仍不确定。",
+  "code": "def check_case(case):\n    result = target(*case['args'], **case['kwargs'])\n    s = case['args'][0] if case['args'] else case['kwargs']['s']\n    if s == 'plain text' or s == '':\n        assert result == s\n    if s == r'a\\.b':\n        assert result == 'a.b'\n"
+ },
+ "cost": {
+  "input": 13619,
+  "output": 216,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 7.22
+ },
+ "start": 1798786930.5642066,
+ "end": 1798786938.5104206,
+ "host": "local",
+ "attempt": 0
+}

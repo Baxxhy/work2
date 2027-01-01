@@ -1,0 +1,64 @@
+{
+ "A": {
+  "case": "G072",
+  "category": "MP",
+  "project": "pypa__hatch",
+  "spec": "S8",
+  "sha": "bded2e8beebd24663e405a04d2889199e787cdc01aeff21a3d50139569232cee",
+  "net": 13418.0,
+  "faith": false,
+  "detect": false,
+  "cross": false,
+  "gold": false,
+  "missing": false,
+  "broken": false
+ },
+ "Cold": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ },
+ "B": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ },
+ "N": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ }
+}

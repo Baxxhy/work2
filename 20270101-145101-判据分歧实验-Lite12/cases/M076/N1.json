@@ -1,0 +1,35 @@
+{
+ "reply": {
+  "meta0": "matrices: Dictionary containing matrix configuration data for environment generation|precondition|observable|accept iff|reject iff|semantic difference",
+  "meta1": "matrices: Dictionary containing matrix configuration data for environment generation|precondition|observable|accept iff result is a dict|reject iff result is not a dict|V1 accepts only dict results, without checking identity or contents",
+  "meta2": "matrices: Dictionary containing matrix configuration data for environment generation|precondition|observable|accept iff result is the stored _matrices object|reject iff result is not the stored _matrices object|V2 additionally requires the property to return the configured object itself",
+  "observe": "def observe(case, result, error, messages):\n    project = case['args'][0]\n    return {'args': case['args'], 'kwargs': case['kwargs'], 'matrices': project._matrices, 'result': result, 'same_object': result is project._matrices if error is None else None, 'error': repr(error) if error is not None else None, 'warnings': list(messages)}",
+  "v1": "def v1(o):\n    if o['error'] is not None: return False\n    return isinstance(o['result'], dict)",
+  "v2": "def v2(o):\n    if o['error'] is not None: return False\n    return isinstance(o['result'], dict) and o['same_object']",
+  "why1": "Input state: _matrices={} ; invoke matrices getter. V0=True, V1=True, V2=True: returned dict is the stored object.",
+  "x1": "def make():\n    from hatch.project.config import ProjectConfig\n    p=ProjectConfig('.', {})\n    d={'x': {'config': {}, 'envs': {}}}\n    p._matrices=d\n    return {'args': (p,), 'kwargs': {}}",
+  "why2": "Input state: _matrices={'build': {'config': {}, 'envs': {}}} ; invoke matrices getter. V0=True, V1=True, V2=True: returned dict is stored unchanged.",
+  "x2": "def make():\n    from hatch.project.config import ProjectConfig\n    p=ProjectConfig('.', {})\n    d={'build': {'config': {}, 'envs': {}}}\n    p._matrices=d\n    return {'args': (p,), 'kwargs': {}}",
+  "why3": "Input state: _matrices={'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}} ; invoke matrices getter. V0=True, V1=True, V2=True: returned dict is stored unchanged.",
+  "x3": "def make():\n    from hatch.project.config import ProjectConfig\n    p=ProjectConfig('.', {})\n    d={'test': {'config': {'python': '3.12'}, 'envs': {'py312': {'python': '3.12'}}}}\n    p._matrices=d\n    return {'args': (p,), 'kwargs': {}}",
+  "why4": "",
+  "x4": "",
+  "why5": "",
+  "x5": "",
+  "why6": "",
+  "x6": ""
+ },
+ "cost": {
+  "input": 13386,
+  "output": 680,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 16.08
+ },
+ "start": 1798786927.112812,
+ "end": 1798786943.9415102,
+ "host": "local",
+ "attempt": 0
+}

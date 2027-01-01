@@ -1,0 +1,13 @@
+{
+ "instruction": "Use only these data. The requirement is authoritative. Source and draft can be wrong. Keep existing target, no repository edits, no tools, no scoring speculation. Limit reasoning to about 1800 tokens per step. Critique current inputs and assertions using ordinary execution feedback. Up to three short findings each, 750 words total. Do not construct substitute implementations.",
+ "data": {
+  "requirement": "Args:\n    s (str): The escaped regular expression string to unescape.\n\nReturns:\n    str: The unescaped string with backslash escapes removed from metacharacters.",
+  "draft": "from _pytest.raises import unescape\n\ntarget = unescape\n\ndef build_cases():\n    samples = ['', 'plain text', r'\\{\\}\\(\\)\\+\\-\\.\\*\\?\\^\\$\\[\\]\\\\', r'\\a\\q\\_\\/', r'\\\\.', r'\\\\\\\\x', r'\\ \\t\\n', r'a\\.b', r'\\-\\+']\n    for s in samples:\n        yield {'args': (s,), 'kwargs': {}}\n\ndef check_case(case):\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as e:\n        raise AssertionError('unescape must return a string for a string argument') from e\n    s = case['args'][0] if case['args'] else case['kwargs'].get('s')\n    import re\n    expected = re.sub(r'\\\\([{}()+-.*?^$\\[\\]\\s\\\\])', r'\\1', s)\n    assert result == expected\n",
+  "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"(('',), {})\", \"out\": \"''\"}], \"status\": \"pass\"}, {\"i\": 1, \"calls\": [{\"in\": \"(('plain text',), {})\", \"out\": \"'plain text'\"}], \"status\": \"pass\"}, {\"i\": 2, \"calls\": [{\"in\": \"(('\\\\\\\\{\\\\\\\\}\\\\\\\\(\\\\\\\\)\\\\\\\\+\\\\\\\\-\\\\\\\\.\\\\\\\\*\\\\\\\\?\\\\\\\\^\\\\\\\\$\\\\\\\\[\\\\\\\\]\\\\\\\\\\\\\\\\',), {})\", \"out\": \"'{}()+-.*?^$[]\\\\\\\\'\"}], \"status\": \"pass\"}, {\"i\": 3, \"calls\": [{\"in\": \"(('\\\\\\\\a\\\\\\\\q\\\\\\\\_\\\\\\\\/',), {})\", \"out\": \"'\\\\\\\\a\\\\\\\\q\\\\\\\\_\\\\\\\\/'\"}], \"status\": \"pass\"}, {\"i\": 4, \"calls\": [{\"in\": \"(('\\\\\\\\\\\\\\\\.',), {})\", \"out\": \"'\\\\\\\\.'\"}], \"status\": \"pass\"}, {\"i\": 5, \"calls\": [{\"in\": \"(('\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\x',), {})\", \"out\": \"'\\\\\\\\\\\\\\\\x'\"}], \"status\": \"pass\"}, {\"i\": 6, \"calls\": [{\"in\": \"(('\\\\\\\\ \\\\\\\\t\\\\\\\\n',), {})\", \"out\": \"' \\\\\\\\t\\\\\\\\n'\"}], \"status\": \"pass\"}, {\"i\": 7, \"calls\": [{\"in\": \"(('a\\\\\\\\.b',), {})\", \"out\": \"'a.b'\"}], \"status\": \"pass\"}, {\"i\": 8, \"calls\": [{\"in\": \"(('\\\\\\\\-\\\\\\\\+',), {})\", \"out\": \"'-+'\"}], \"status\": \"pass\"}]",
+  "source_sha256": "b30aaf62a3b27e69f58a72cc241ed454ab03cc715bef44384058bb59355081d4"
+ },
+ "fields": [
+  "inputs",
+  "assertions"
+ ]
+}

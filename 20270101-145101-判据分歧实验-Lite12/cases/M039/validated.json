@@ -1,0 +1,16 @@
+{
+ "proposal": {
+  "observe": "def observe(case, result, error, messages):\n r=case['args'][0] if case.get('args') else None\n return {'args':case.get('args',()),'kwargs':case.get('kwargs',{}),'receiver_is_plot':isinstance(r,Plot),'receiver_shares':dict(r._shares) if isinstance(r,Plot) else None,'result_is_plot':isinstance(result,Plot),'same_object':bool(result is r),'result_shares':dict(result._shares) if isinstance(result,Plot) else None,'error':None if error is None else type(error).__name__,'warnings':list(messages)}",
+  "v1": "def v1(o):\n if not o['receiver_is_plot'] or o['error'] is not None: return None\n return o['result_is_plot'] and not o['same_object'] and o['receiver_shares']=={} and o['result_shares']==o['kwargs']",
+  "v2": "def v2(o):\n if o['error'] is not None: return None\n return o['result_is_plot']",
+  "x1": "def make():\n return {'args':(Plot(),),'kwargs':{'x':False}}",
+  "x2": "def make():\n return {'args':(Plot(),),'kwargs':{'x':'row'}}",
+  "x3": "def make():\n return {'args':(Plot(),),'kwargs':{'x':True,'y':False}}"
+ },
+ "errors": {
+  "v1_meta": "Untrusted rationale. Use full R, never treat as label.",
+  "v2_meta": "Untrusted rationale. Use full R, never treat as label."
+ },
+ "requirement": "Returns: Plot - Returns a copy of the Plot object with updated sharing specifications. Use method chaining to continue building the plot.",
+ "actual_V0": "def check_case(case):\n    receiver = case['args'][0] if case['args'] else None\n    prior = dict(receiver._shares) if isinstance(receiver, Plot) else None\n    try:\n        result = target(*case['args'], **case['kwargs'])\n    except Exception as exc:\n        raise AssertionError('share must return a Plot copy for valid sharing specifications') from exc\n    assert isinstance(result, Plot)\n    assert result is not receiver\n    if prior is not None:\n        assert receiver._shares == prior\n        if hasattr(receiver, '_data') and hasattr(result, '_data'):\n            assert result._data is receiver._data\n        if hasattr(receiver, '_facet_spec') and hasattr(result, '_facet_spec'):\n            assert result._facet_spec == receiver._facet_spec\n        expected = dict(prior)\n        expected.update(case['kwargs'])\n        assert result._shares == expected"
+}

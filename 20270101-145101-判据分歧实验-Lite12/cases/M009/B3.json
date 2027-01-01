@@ -1,0 +1,19 @@
+{
+ "reply": {
+  "reason": "已修正非浮点格式精度应为 0 的预期，并保留空白处理为有效输入；用例覆盖目标实现与要求不一致的情况。",
+  "code": "from astropy.io.fits.column import _parse_ascii_tformat\nfrom astropy.io.fits.verify import VerifyError\nimport re\n\ntarget = _parse_ascii_tformat\n\n_DEFAULTS = {\"A\": (1, 0), \"I\": (10, 0), \"J\": (15, 0), \"E\": (15, 7), \"F\": (16, 7), \"D\": (25, 17)}\n_PATTERN = re.compile(r\"\\s*(?:([AIJ])([0-9]*)|([FED])([0-9]*)(?:\\.([0-9]+))?)\\s*\")\n\ndef _decimal_value(text):\n    value = 0\n    for char in text:\n        value = value * 10 + (ord(char) - 48)\n    return value\n\ndef build_cases():\n    for s in (\"A\", \"A1\", \"A0001\", \"A10\", \" a4 \", \"I6\", \"J20\", \"I\", \"F\", \"F8\", \"F8.0\", \"F8.2\", \"F2.1\", \"E12.5\", \"D25.17\", \"I0\", \"A0\", \"F0.2\", \"F4.4\", \"F3.9\", \"F1.0\", \"E.2\", \"X10\", \"\", \"A-2\", \"A+2\", \"F8.\", \"F.2\", \"F8.2x\", \"A10.2\"):\n        yield {\"args\": (s,), \"kwargs\": {}}\n    for s in (\"A\", \"I8\", \"F\", \"F8\", \"F8.2\", \"E12.5\", \"F0.2\", \"F3.3\"):\n        yield {\"args\": (s,), \"kwargs\": {\"strict\": True}}\n    yield {\"args\": (\"F8.2\", True), \"kwargs\": {}}\n    yield {\"args\": (\"A8\", True), \"kwargs\": {}}\n\ndef check_case(case):\n    args, kwargs = case[\"args\"], case[\"kwargs\"]\n    s = args[0]\n    strict = args[1] if len(args) > 1 else kwargs.get(\"strict\", False)\n    m = _PATTERN.fullmatch(s) if isinstance(s, str) else None\n    invalid = m is None\n    if not invalid:\n        if m.group(1) is not None:\n            fmt, raw_width = m.group(1), m.group(2)\n            if strict and not raw_width:\n                invalid = True\n            width = _decimal_value(raw_width) if raw_width else _DEFAULTS[fmt][0]\n            precision = 0\n        else:\n            fmt, raw_width, raw_precision = m.group(3), m.group(4), m.group(5)\n            if strict and (not raw_width or raw_precision is None):\n                invalid = True\n            default_width, default_precision = _DEFAULTS[fmt]\n            width = _decimal_value(raw_width) if raw_width else default_width\n            precision = _decimal_value(raw_precision) if raw_precision is not None else (1 if raw_width else default_precision)\n        invalid = invalid or width <= 0 or precision >= width\n    if invalid:\n        try:\n            target(*args, **kwargs)\n        except VerifyError:\n            return\n        except Exception as exc:\n            raise AssertionError(\"invalid or ambiguous TFORM raised the wrong exception\") from exc\n        raise AssertionError(\"invalid or ambiguous TFORM was accepted\")\n    try:\n        actual = target(*args, **kwargs)\n    except Exception as exc:\n        raise AssertionError(\"valid ASCII TFORM raised an exception\") from exc\n    assert actual == (fmt, width, precision), (s, actual, (fmt, width, precision))\n"
+ },
+ "cost": {
+  "input": 9817,
+  "output": 1222,
+  "cached": 4864,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 25.45
+ },
+ "start": 1798786834.5170805,
+ "end": 1798786861.945993,
+ "host": "4x3090",
+ "attempt": 0
+}
