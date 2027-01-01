@@ -60,11 +60,12 @@ replace_once(
 
 replace_once(
     DST / "probe.py",
-    "  finally:\n   warnings._showwarnmsg=base;scope['target']=real\n  if len(ev)!=1:return row\n  facts=ev[0];row['facts']=facts",
+    "  finally:\n   warnings._showwarnmsg=base;scope['target']=real\n  row=dict(id=label,key=sig,initial=clean(initial)[:600],V0=verdict,detail=detail,calls=len(ev))\n  if len(ev)!=1:return row\n  facts=ev[0];row['facts']=facts",
     """  finally:
    if helper_original is not None:
     helper_obj._html_table=helper_original
    warnings._showwarnmsg=base;scope['target']=real
+  row=dict(id=label,key=sig,initial=clean(initial)[:600],V0=verdict,detail=detail,calls=len(ev))
   if len(ev)!=1:return row
   facts=ev[0]
   if helper_original is not None and isinstance(facts.get('o'),dict):
@@ -89,6 +90,7 @@ replace_once(
   put((S/'positive_control.py').read_text(),pre)
   rc,b=c.exec_run([h.PYTHON,'-B',pre],workdir='/testbed',environment=h.ENV)
   if rc:raise RuntimeError('G036 positive-control preflight failed: '+b.decode(errors='replace')[-1200:])
+  (p/'positive-control-preflight.log').write_text(b.decode(errors='replace'))
  m.work(p,job,execute)""",
 )
 
