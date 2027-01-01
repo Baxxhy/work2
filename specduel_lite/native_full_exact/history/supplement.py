@@ -1,0 +1,3 @@
+from replay import *
+plans={53:[('mpl2',[53,54,55],f2p(53))],207:[('hcase',[241,243,245],"tests/cli/fmt/test_fmt.py -k 'test_fix or test_check'"),('hmore',[214,217,222],"tests/project/test_config.py -k 'TestBuild or TestEnvRequires or TestPublish'"),('hproject',[227,228,229,237],"tests/project/test_core.py")],179:[('fields',[179,187,188,189],"tests/test_computed_fields.py")],263:[('display',[266,267,268,269,271,273,274,275],f2p(263))],64:[('requests',[64,67,69,70,72],"tests/utils/test_rest_utils.py -k 'http_request or validate_deployment_timeout_config'")]}
+with cf.ThreadPoolExecutor(3) as pool:list(pool.map(lambda g:runjob(g,plans[g]),plans))
