@@ -118,6 +118,7 @@ def execute(mod,filename,case,i,marks,codes,hit):
                    raised_from=type(exc.__cause__ or exc.__context__).__name__ if exc.__cause__ or exc.__context__ else '')
     finally:
         sys.settrace(None)
+    row['after']=short(case,1000)
     for name,lines in zip(('checks','caught','guards'),marks):row[name]=sorted(reached&lines)
     row['path_id']=hashlib.sha256(repr(sorted(visited)).encode()).hexdigest()[:12] if visited else ''
     return row

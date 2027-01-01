@@ -101,14 +101,16 @@ class Protocol:
         self.epoch=0
         self.started=False
         self.serialized=''
+    def test_task(self):return prompt('test','task')
+    def initialize(self):return self.ro.initial()
     def system(self):return prompt('test','system')
     def begin(self):
         if self.started:raise RuntimeError('one immutable pre-spec per trajectory')
         self.started=True
-        self.H=self.ro.initial()
+        self.H=self.initialize()
         self.record('H0',contract=self.H,requirement_sha=digest(self.req))
         template=(DIR/'task_template.txt').read_text().replace('@@CATEGORY@@',self.category).replace('@@CONTRACT@@',self.contract).replace('@@TEXT@@',self.req)
-        return template+'\n\nOPENHANDS ADAPTER\n'+prompt('test','task')+'\nWriting /tmp/cert.py is sufficient. The adapter takes care of /tmp/eval_output.json. Checks apply equally if the implementation fails the requirement.\n\nIndependent Spec before source inspection\n'+compact(self.H)
+        return template+'\n\nOPENHANDS ADAPTER\n'+self.test_task()+'\nWriting /tmp/cert.py is sufficient. The adapter takes care of /tmp/eval_output.json. Checks apply equally if the implementation fails the requirement.\n\nIndependent Spec before source inspection\n'+compact(self.H)
     def locate(self,hints,probe):
         if self.located:
             return dict(note='Graph pass completed. Use terminal and the latest ownership evidence.',trial=self.box.tool('probe',probe) if probe.strip() else None)

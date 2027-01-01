@@ -1,0 +1,1 @@
+Audit each new hard check in context. Return its id, obligation ID and exact full original obligation quote, supported boolean and reason. Require the predicate and its guards to follow from the frozen obligation. Reject tautologies, incidental constants, overconstraints, unexplained guards, vacuous checks and unverifiable mappings. This is a code audit, not a behavior verdict.

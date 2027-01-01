@@ -6,7 +6,7 @@ STAMP=sha((SDK/'out/manifest.json').read_bytes())
 assert STAMP=='4b811dbed0a2368f34ba1ecc319205fc6fb90c73815dafa19f0a6ca8387607aa'
 GEN_STAMP=read(LAB/'spec_agent_v11/worker_out/machine.json')['stamp']
 assert GEN_STAMP.startswith('f70267c584ec93a2')
-ROLES=('transport','checkout','retrieve','rank_bm25','extract','cards','sandbox','probe','worker','protocol','review','evidence','bridge','oh_engine','execute')
+ROLES=('transport','checkout','retrieve','rank_bm25','extract','cards','sandbox','probe','worker','protocol','review','evidence','bridge','oh_engine','execute','requirement_contract','evidence_gate','rite')
 guard=threading.Lock()
 
 def log(*a):
@@ -30,7 +30,7 @@ def files(preflight=False):
     inputs['runtime_lock.json']=(LAB/'runtime_lock.json').read_bytes()
     inputs['task_template.txt']=(ROOT/'task_template.txt').read_bytes()
     inputs.update({str(p.relative_to(ROOT)):p.read_bytes() for p in sorted((ROOT/'roles').glob('*/*.txt'))})
-    assert len([k for k in inputs if k.startswith('roles/')])==10
+    assert len([k for k in inputs if k.startswith('roles/')])==14
     for k,v in inputs.items():
         if k.endswith('.py'):compile(v,k,'exec')
     return inputs

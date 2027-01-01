@@ -107,7 +107,7 @@ def build_tools(logic,tmp,terminal):
         (LocateAndProbeTool,LocateAction,LocateObservation,service,
          'Use once after initial repository exploration, before drafting. Retrieve candidates, trace callers and identify behavior ownership, plan and run contrasting input probes in the actual checkout. Include precise symbol clues.'),
         (ChallengeTestTool,ChallengeAction,ChallengeObservation,service,
-         'Run /tmp/cert.py over all fresh cases. Cross your inputs and checks with independent alternative inputs and checks. Inspect actual paths, disagreements and coverage. Use before finishing, and after each substantive revision.')]:
+         'Run /tmp/cert.py over all fresh cases. Review independent behavior challenges against requirement obligations. Inspect actual paths, disagreements and coverage. Use before finishing, and after each substantive revision.')]:
         register_tool(cls.__name__,cls(action_type=action,observation_type=obs,description=description,executor=executor))
         tools.append(Tool(name=cls.__name__))
     tools.append(Tool(name=TaskTrackerTool.name))

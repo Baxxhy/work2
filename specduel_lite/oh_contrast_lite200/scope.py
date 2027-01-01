@@ -8,7 +8,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-LAB = ROOT.parent
+LAB = Path(os.environ.get('RITE_LAB', ROOT.parent))
 BENCH = Path('/root/Baxxhy/work2/benchmarks/SpecGuardBench')
 DISPATCH = LAB.parent / 'specduel_v34/lite100_run'
 SDK = LAB/'spec_agent_v8_lite100'

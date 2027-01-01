@@ -45,6 +45,10 @@ class Roles:
         if role=='challenge' and set(data)-{'entry','contract','interface','setup_error'}:
             raise ValueError('Original checks and outcomes cannot enter the contrast')
         payload=dict(task=prompt(role,'task'),phase=phase,requirement=self.requirement,**data)
+        if phase=='dual':
+            payload['task']=(DIR/'roles/challenge/rite.txt').read_text()
+        if form is RITE_SPEC:
+            payload['task']+=' Include explicitly forbidden and unspecified behavior. Use Unknown without support.'
         for attempt in range(2):
             cost={}
             self.counts[role]=self.counts.get(role,0)+1
@@ -66,3 +70,34 @@ class Roles:
             item['span']=[i,i+len(item['quote'])]
         return initial
 
+
+RITE_SPEC = dict(obligations=[dict(INITIAL['obligations'][0], forbidden_behavior=S,
+                                 unspecified_behavior=S)], freedom=[S])
+SCENE = dict(obligation=S,scenario=S,target_behavior=S,expected_observation=S,build_cases=S)
+DUAL = dict(allowed=SCENE, forbidden=SCENE)
+AUDIT = dict(results=[dict(id=S, obligation=S, quote=S, reason=S,
+                           label=('Allowed','Forbidden','Unknown'))])
+SUPPORT = dict(results=[dict(id=S, obligation=S, quote=S, reason=S,supported='boolean')])
+
+def isolated(roles, role, contract, observations):
+    if role == 'requirement':
+        # No caller-selected direction, test result, source, expected outcome or slot.
+        allowed={'args','out','throws','after','path','calls'}
+        if any(set(row)-allowed for row in observations.values()):
+            raise ValueError('unblinded observation')
+        form, file = AUDIT, 'audit'
+    elif role == 'support':
+        form, file = SUPPORT, 'support'
+    else:
+        raise ValueError(role)
+    payload=dict(contract=contract.get(), observations=observations)
+    system=(DIR/'roles/spec'/(file+'.txt')).read_text()
+    cost={}
+    roles.record('role_start',role=role,phase=file,payload=payload)
+    roles.counts[role]=roles.counts.get(role,0)+1
+    try:
+        answer=roles.channel.ask(role,system,compact(payload),schema(form),cost)
+        roles.record('role_result',role=role,phase=file,result=answer)
+        return answer['results']
+    finally:
+        if cost:roles.record('usage',**cost)

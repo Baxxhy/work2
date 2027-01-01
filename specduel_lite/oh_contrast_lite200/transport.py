@@ -40,9 +40,10 @@ class Session:
         self.wd.cleanup()
     def __exit__(self,*args):self.close()
     def select(self,role,instructions,phase=''):
-        if role not in ('spec','locator','planner','test','challenge'):
+        if role not in ('spec','locator','planner','test','challenge','requirement','support'):
             raise ValueError('unknown role')
-        if role=='spec':lane='spec'
+        if role in ('requirement','support'):lane=role+str(len(self.threads))
+        elif role=='spec':lane='spec'
         elif role=='challenge':lane='contrast'
         else:lane='helper'
         if role not in self.systems:

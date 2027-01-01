@@ -87,7 +87,11 @@ def runner(folder):
                 from oh_engine import run
                 record('handshake')
                 with Session() as channel:
-                    state=Protocol(box,channel,job['requirement'],job['category'],job['contract'],record)
+                    from rite import Rite
+                    factory=Rite if job.get('arm') else Protocol
+                    state=factory(box,channel,job['requirement'],job['category'],job['contract'],record)
+                    if job.get('arm'):
+                        state.configure(job['arm'],dict(image=c.attrs['Image'],network='none',host=HOST))
                     output=run(state)
     except BaseException as e:
         failure=type(e).__name__+': '+str(e)[:450]
@@ -102,7 +106,7 @@ def runner(folder):
     atomic(folder/'end.json',output)
 
 def fetch(job):
-    wd=Path('runs')/digest([job['batch'],job['slot']])
+    wd=Path('runs')/digest([job['batch'],job['slot'],job.get('arm')])
     wd.mkdir(parents=True,exist_ok=True)
     with (wd/'claim').open('a') as f:
         fcntl.flock(f,fcntl.LOCK_EX)
