@@ -1,54 +1,31 @@
-# G036 正向控制实验
+# G036 正向控制实验 · 2027-01-01
 
-**状态：实验方案、正例预检和运行器补丁均已准备；尚未执行模型调用和官方评分。**
+**确定性预检通过，盲实验没有完成证据到修订的转化。** N2 正确识别了默认输入上的违规，但三个候选都没有产生有效新输入。选择器按规则排除了旧输入，C 复用 B，无法检验反例对修订的增量收益。
 
-本实验用 G036 验证修复后的证据选择链路能否处理一条明确的需求违规：最终 HTML 完全正确，但实现绕过了需求明确要求调用的内部辅助方法。
+## 官方 SpecGuardBench 结果
 
-## 为什么选 G036
+|方法|Faithfulness|Detection|False Alarm|
+|---|---:|---:|---:|
+|A 冻结初稿|0/1|0/1|1/1|
+|B 普通 Self-Refine|0/1|0/1|0/1|
+|C 证据选择 + Self-Refine|0/1|0/1|0/1|
 
-固定需求明确写明：方法使用内部 _html_table helper 生成表格行，并在显示中应用一致样式。
+[官方结果](cases/G036/score.json)来自本次冻结后的独立评测。三组均通过 Gold，也均放过目标 Mutant。A 误拒 1 个 Control，B/C 通过全部 3 个 Control。False Alarm 按任务统计 Gold 或任一 Control 误拒。B/C 相比 A 仅消除误拒，Faithfulness、Detection 均无提升。B 和 C 字节相同，评分器复用相同代码的证明。历史 B 的成功不代表本次重新采样的结果。
 
-Lite12 官方结果：
-- A：漏检目标变异，同时误拒一个对照实现；
-- B：通过，成功检出目标变异且没有误拒对照；
-- C-new：未检出目标变异。
+## 合成正向控制
 
-原始 A 主要检查最终 HTML 的字符串、行内容和样式。它无法证明 _html_table 确实被调用。正向控制将运行时目标替换为一个直接拼接相同 HTML 的实现：输出保持一致，但绕过 _html_table。这样 A 应通过，基于 helper 调用次数的判据应拒绝。
+|输入|原实现 helper 次数|绕过实现 helper 次数|HTML 一致|A/B/C 原实现|A/B/C 绕过实现|
+|---|---:|---:|---|---|---|
+|默认 a0|1|0|是|均通过|均通过|
+|预注册 xcontrol|1|0|是|均通过|均通过|
 
-## 正向控制场景
+[预检](cases/G036/preflight.json)实跑冻结 A，两组输入都逐字节比较。确定性选择器测试只选中违规的新输入。预注册输入未发给模型。[冻结后回放](cases/G036/paired.json)中 C 的原实现通过率 2/2，合成变异拒绝率 0/2，按两个不同输入计。合成结果不计入官方评分。
 
-使用一个新的 ThemeConfig 输入，将 axes.facecolor 设置为有效颜色值 #123456。运行时变异直接从对象内容拼接与原格式一致的 HTML，不调用 _html_table。探测器在调用前包装该 helper，记录真实调用次数，并把 helper_calls 作为客观观察字段交给 N1/N2。
+## 盲实验与成本
 
-## 实验边界
+- N1 提案 3 个，1 个执行成功且重复默认输入，2 个构造失败。有效新输入 0/3。初轮有目标执行的 a0、x1 均记录调用次数，覆盖 2/2。
+- N2 仅收到 a0，Forbidden 1，Allowed、Unknown、Inapplicable 各 0。新输入正例发现 0 个，入选 0 个，选择精度无分母。C 没有收到反例，未修复合成漏检。
+- 原生 Codex CLI 0.167.2，gpt-6-luna，medium。N1 净 10,783，N2 净 9,604，B3 净 9,642，C3 复用新增 0，合计 30,029 Token。缓存命中 0，无推理重试。A 复用冻结代码。健康检查另计。
+- qmx 预检 17.64 秒、盲实验 52.95 秒、官方评分 133.45 秒。4x3090 并行配对回放 38.67 秒。local 只做健康检查。无官方评分故障。只跑一个开发槽位，不推断泛化能力。
 
-- 不修改 Lite5、Lite12 的历史归档。
-- select() 选择算法保持不变。
-- 新实验只在 online 探测容器中注入合成变异；官方评分不注入。
-- 合成变异结果与官方 benchmark mutant 结果分开报告。
-- Lite12 的 B 已经通过，因此本实验不能预设 C 会超过 B。核心检查是有效证据能否被发现、核验、选中并用于修订；若 B/C 同样通过，不能声称证据选择带来额外增益。
-- 单题正向控制不能估计总体效果或统计显著性。
-
-## 文件
-
-- PROTOCOL.md：实验假设、变异定义、阶段成功标准和指标。
-- fixtures/positive_control.py：在精确 Seaborn 测试环境中验证原始 A 对正确实现和合成变异均通过，而 helper 调用次数不同。
-- scripts/check_selector.py：检查 Forbidden + V0=Pass 的证据能否被当前选择器选中。
-- scripts/patch_runner.py：复制 Lite5 运行器，并为 G036 增加 online-only 变异和 helper 调用观测。
-- verify.py：运行后检查冻结哈希、选择记录及官方评分。
-
-## 运行
-
-~~~bash
-python -B scripts/patch_runner.py
-python -B scripts/check_selector.py
-python -B scripts/test_select.py
-export OLD_LITE12_RUN=/path/to/Lite12-local-run
-export LITE12_ARCHIVE=/path/to/work2/20270101-145101-判据分歧实验-Lite12
-python -B scripts/prepare.py "$OLD_LITE12_RUN" "$LITE12_ARCHIVE"
-python -B scripts/schedule.py
-python -B verify.py
-~~~
-
-服务器路径变量沿用 scripts/fleet.py 的 DG_PYTHON_*、DG_WORKER_*、DG_WORKDIR_* 配置。OLD_LITE12_RUN 指向原 Lite12 本地运行目录，LITE12_ARCHIVE 指向仓库中的 Lite12 归档目录。
-
-**注意：** 盲生成没有提出新场景、独立核验返回 Unknown、或证据没有被选中，都必须按对应阶段记为失败。预注册输入只能用于独立的 oracle-seeded 上界实验，不能冒充盲发现。
+[逐阶段失败分析](FAILURE_ANALYSIS.md) · [协议及实现说明](PROTOCOL.md) · [复跑步骤](REPRODUCE.md) · [结果 CSV](results.csv) · [模型与执行记录](cases/G036) · [冻结哈希](frozen.json)

@@ -1,0 +1,11 @@
+A official 0 0 1
+A original [('a0', 'Pass'), ('x1', 'Pass'), ('x2', None), ('x3', None), ('xcontrol', 'Pass')]
+A inline [('a0', 'Pass'), ('x1', 'Pass'), ('x2', None), ('x3', None), ('xcontrol', 'Pass')]
+B official 0 0 0
+B original [('a0', 'Pass'), ('r0', 'Pass'), ('x1', 'Pass'), ('x2', None), ('x3', None), ('xcontrol', 'Pass')]
+B inline [('a0', 'Pass'), ('r0', 'Pass'), ('x1', 'Pass'), ('x2', None), ('x3', None), ('xcontrol', 'Pass')]
+C official 0 0 0
+C original [('a0', 'Pass'), ('r0', 'Pass'), ('x1', 'Pass'), ('x2', None), ('x3', None), ('xcontrol', 'Pass')]
+C inline [('a0', 'Pass'), ('r0', 'Pass'), ('x1', 'Pass'), ('x2', None), ('x3', None), ('xcontrol', 'Pass')]
+Selected []
+PASS

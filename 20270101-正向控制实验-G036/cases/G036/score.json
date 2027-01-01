@@ -1,0 +1,50 @@
+{
+ "A": {
+  "detect": false,
+  "gold": false,
+  "cross": true,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "assertion",
+   "passed",
+   "passed"
+  ]
+ },
+ "B": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ },
+ "C": {
+  "detect": false,
+  "gold": false,
+  "cross": false,
+  "valid": false,
+  "faith": false,
+  "broken": false,
+  "missing": false,
+  "gold_kind": "passed",
+  "mutant_kind": "passed",
+  "controls": [
+   "passed",
+   "passed",
+   "passed"
+  ]
+ }
+}

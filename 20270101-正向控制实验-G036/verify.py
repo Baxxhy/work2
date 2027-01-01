@@ -1,56 +1,89 @@
-"""Offline verification for the single-case G036 positive-control experiment."""
-import ast,json,hashlib
+"""Offline verification using only archived evidence. No network or model calls."""
+import ast, hashlib, itertools, json, subprocess, sys, csv
 from pathlib import Path
-
 R=Path(__file__).resolve().parent
-REPO=R.parent
-read=lambda p:json.loads(p.read_bytes())
-digest=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-case=R/'cases'/'G036'
-assert (R/'protocol.json').exists() and (R/'frozen.json').exists()
+H=R.parent/'20270101-192012-修复反例选择实验-Lite5'
+S=R/'scripts'
+D=R/'cases'/'G036'
+def read(p):return json.loads(p.read_bytes())
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def case(k):return read(D/(k+'.json'))
 protocol=read(R/'protocol.json')
-frozen=read(R/'frozen.json')
-assert len(frozen)==1
-slot=next(iter(frozen))
+slot,=protocol['slots']
+assert protocol['model']=='gpt-6-luna' and protocol['effort']=='medium'
+assert digest(R/'jobs.json')==protocol['jobs']
+job=read(R/'jobs.json')[slot]
+assert job['case']=='G036'
 for name,sha in protocol['scripts'].items():
-    assert digest(R/'scripts'/name)==sha, name
+    assert digest(S/name)==sha,name
+assert digest(S/'positive_control.py')==digest(R/'fixtures'/'positive_control.py')
+assert digest(D/'A.py')==digest(H/'cases'/'G036'/'A.py')
+assert digest(S/'test_select.py')==digest(H/'scripts'/'test_select.py')
 for key in 'ABC':
-    assert digest(case/(key+'.py'))==frozen[slot][key], key
-
-# The core selector must remain identical to the frozen Lite5 implementation.
-def function_ast(path, name):
-    tree=ast.parse(path.read_text())
-    node=next(n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name==name)
-    return ast.dump(node, include_attributes=False)
-assert function_ast(R/'scripts'/'method.py','select') == function_ast(
-    REPO/'20270101-192012-修复反例选择实验-Lite5'/'scripts'/'method.py','select'
-)
-
-preflight_log=case/'positive-control-preflight.log'
-assert preflight_log.exists()
-assert 'status' in preflight_log.read_text() and 'PASS' in preflight_log.read_text()
-
-for event_file in ('online-events.json','score-events.json'):
-    events=read(R/event_file)
-    assert any(x.get('case')=='G036' and x.get('ok') for x in events), event_file
-
-matrix=read(case/'matrix.json')
-selected=[r for r in matrix if r.get('selected')]
-for r in selected:
-    assert r.get('new') and r.get('comparable') and r.get('wrong')
-    assert r.get('label') in ('Allowed','Forbidden')
-    assert r.get('V0') in ('Pass','Reject')
-print('Selected evidence:', [r['id'] for r in selected] or 'NONE')
-
-baseline=read(case/'baseline.json')
-scores=read(case/'score.json')
-def metrics(x):
-    return {
-        'faithfulness': bool(x.get('faith')),
-        'detection': bool(x.get('detect')),
-        'false_alarm': bool(x.get('gold') or x.get('cross')),
-    }
-print('A:', metrics(baseline))
-for method in ('B','C'):
-    print(method+':', metrics(scores[method]))
-print('NOTE: online evidence used a synthetic inline-HTML mutation; official scoring used the unmodified benchmark harness.')
+    assert digest(D/(key+'.py'))==read(R/'frozen.json')[slot][key]
+for script in ['check_selector','test_select']:
+    assert subprocess.check_output([sys.executable,'-B',S/(script+'.py')])==(R/'logs'/(script+'.log')).read_bytes()
+def functions(p):
+    return {n.name:n for n in ast.parse(p.read_text()).body if isinstance(n,ast.FunctionDef)}
+func=functions(S/'method.py')
+assert {k:ast.dump(v) for k,v in func.items()}=={k:ast.dump(v) for k,v in functions(H/'scripts'/'method.py').items()}
+exec(compile(ast.Module([func[k] for k in ['matrix','select','verify','consistency']],[]),'method.py','exec'))
+events={}
+for phase in ['preflight','online','paired','score']:
+    event,=read(R/(phase+'-events.json'))
+    assert event['case']=='G036' and event['ok']
+    events[phase]=event
+assert events['preflight']['end']<=events['online']['start']
+assert events['online']['end']<=min(events[k]['start'] for k in ('paired','score'))
+assert case('N1.request')['data']==job['common']
+audit=case('N2.request')['data']
+assert set(audit)=={'requirement','signature','behavior'} and audit['requirement']==job['common']['requirement']
+rows=case('matrix')
+matrix(rows,case('repeat'))
+pool=sorted([r for r in rows if r['comparable']],key=lambda r:(not r['new'],-r['score']))
+assert len(pool)==len(audit['behavior'])
+for i,r in enumerate(pool):
+    key='e'+str(i)
+    f=r['facts']
+    assert f['helper_calls']==f['o']['helper_calls']
+    assert audit['behavior'][key]==dict(inputs=r['initial'][:450],observation=json.dumps(f,ensure_ascii=False)[:1300])
+    assert r['judgment']==case('N2')['reply'][key]
+    r['label']=verify(audit['requirement'],r,r['judgment'])
+consistency(rows)
+for r in rows:
+    expected={'Allowed':'Pass','Forbidden':'Reject'}.get(r.get('label'))
+    assert expected==r['expected'] and r['wrong']==bool(expected and expected!=r.get('V0'))
+assert rows==case('matrix')
+selected=select(rows)
+assert set(selected)=={r['id'] for r in rows if r['selected']}
+b,c=case('B3.request'),case('C3.request')
+assert not b['data'].pop('evidence')
+evidence=c['data'].pop('evidence')
+assert b==c and b['data']==job['common']
+assert evidence==[dict(id=r['id'],input=r['initial'],facts=r['facts'],V0=r['V0'],label=r['label'],reason=r['judgment'],factory=case('validated')['proposal'][r['id']]) for r in rows if r['selected']]
+for k in ['N1','N2','B3','C3']:
+    cost=case(k)['cost']
+    if cost: assert (cost['model'],cost['effort'])==('gpt-6-luna','medium')
+    else: assert k=='C3' and not selected and case(k)['reuse']=='B3'
+for k in 'ABC':
+    s=case('score')[k]
+    assert not s['broken'] and not s['missing'] and len(s['controls'])==3
+    print(k,'official',int(s['faith']),int(s['detect']),int(s['gold'] or s['cross']))
+    for mode,records in case('paired')[k].items():
+        print(k,mode,[(r['id'],r.get('V0')) for r in records])
+print('Selected',selected)
+for req in D.glob('*.request.json'):
+    assert all(token not in req.read_text() for token in ['#123456','xcontrol','inline_without_helper'])
+assert selected==[] and digest(D/'B.py')==digest(D/'C.py')
+assert [r['id'] for r in pool]==['a0'] and pool[0]['wrong'] and pool[0]['label']=='Forbidden'
+assert rows[1]['key']==rows[0]['key']
+assert all(r['error'].startswith('TypeError: ThemeConfig.__init__') for r in rows[2:4])
+for k,variants in case('paired').items():
+    for idx in ['a0','xcontrol']:
+        x,y=[next(r for r in variants[mode] if r['id']==idx) for mode in ('original','inline')]
+        assert x['V0']==y['V0']=='Pass' and x['key']==y['key']
+        assert x['facts']['helper_calls']==1 and y['facts']['helper_calls']==0
+        assert x['facts']['html_sha256']==y['facts']['html_sha256']
+with (R/'results.csv').open() as f:
+    assert list(csv.reader(f))[1:]==[[k,*[str(int(v)) for v in (s['faith'],s['detect'],s['gold'] or s['cross'])]] for k,s in case('score').items()]
+print('PASS')

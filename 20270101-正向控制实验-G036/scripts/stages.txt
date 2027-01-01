@@ -1,0 +1,49 @@
+def stage(phase,h):
+ s,=jobs
+ j=jobs[s].copy()
+ assert j['case']=='G036'
+ d=case(s)
+ j['draft_hash']=sha((d/'A.py').read_bytes())
+ assert j['draft_hash']==sha(j['common']['draft'].encode())
+ if phase in ('score','paired'):
+  j.update(codes={k:(d/(k+'.py')).read_text() for k in 'ABC'},hashes=read(R/'frozen.json')[s])
+  assert all(sha(v.encode())==j['hashes'][k] for k,v in j['codes'].items())
+  if phase=='paired':j['proposal']=read(d/'validated.json')['proposal']
+ event=dict(phase=phase,case='G036',host=h,start=time.time(),ok=False)
+ try:
+  launch(h,s,phase,'pc-'+phase,d,j)
+  event.update(ok=True)
+ finally:
+  event.update(end=time.time());write(R/(phase+'-events.json'),[event])
+  print(event,flush=True)
+def gate():
+ for script in ['check_selector','test_select']:
+  out=sp.check_output([sys.executable,'-B',scripts/(script+'.py')])
+  (R/'logs'/(script+'.log')).write_bytes(out)
+  print(out.decode(),flush=True)
+def main():
+ s,=jobs
+ assert jobs[s]['case']=='G036'
+ phase=sys.argv[1]
+ paths=list(scripts.glob('*.py'))+[scripts/'stages.txt']
+ config=dict(model='gpt-6-luna',effort='medium',jobs=sha((R/'jobs.json').read_bytes()),scripts={f.name:sha(f.read_bytes()) for f in paths},slots=[s])
+ if phase=='preflight':
+  assert not (R/'protocol.json').exists()
+  deploy('qmx')
+  stage(phase,'qmx')
+  gate()
+  write(R/'protocol.json',config)
+ elif phase=='formal':
+  assert config==read(R/'protocol.json') and not (R/'online-events.json').exists()
+  gate()
+  stage('online','qmx')
+  write(R/'frozen.json',{s:{k:sha((case(s)/(k+'.py')).read_bytes()) for k in 'ABC'}})
+  t=tunnel()
+  try:
+   deploy('4x3090')
+   with cf.ThreadPoolExecutor(2) as pool:
+    fs=[pool.submit(stage,'score','qmx'),pool.submit(stage,'paired','4x3090')]
+    for f in fs:f.result()
+  finally:t.stdin.close();t.wait(20)
+ else:raise ValueError(phase)
+if __name__=='__main__':main()

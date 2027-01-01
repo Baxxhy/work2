@@ -1,0 +1,9 @@
+original Pass Pass 1 Allowed []
+inline Pass Reject 0 Forbidden ['xcontrol']
+
+PASS: counterexample selection regression tests
+
+{'phase': 'online', 'case': 'G036', 'host': 'qmx', 'start': 1798813034.8434794, 'ok': True, 'end': 1798813087.7938166}
+Warning: remote port forwarding failed for listen port 7890
+{'phase': 'paired', 'case': 'G036', 'host': '4x3090', 'start': 1798813089.3013344, 'ok': True, 'end': 1798813127.9734793}
+{'phase': 'score', 'case': 'G036', 'host': 'qmx', 'start': 1798813089.3001502, 'ok': True, 'end': 1798813222.7544558}

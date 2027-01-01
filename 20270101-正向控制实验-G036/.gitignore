@@ -1,0 +1,4 @@
+private/
+logs/*.ping
+logs/pre.log
+__pycache__/

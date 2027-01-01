@@ -1,0 +1,1 @@
+The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.

@@ -1,0 +1,13 @@
+{
+ "f3f16b1a0f91": {
+  "case": "G036",
+  "common": {
+   "requirement": "The method uses the internal _html_table helper to generate the table rows and applies consistent styling across the display.",
+   "visible_source": "    def _repr_html_(self) -> str:\n\n        repr = [\n            \"<div style='height: 300px'>\",\n            \"<div style='border-style: inset; border-width: 2px'>\",\n            *self._html_table(self),\n            \"</div>\",\n            \"</div>\",\n        ]\n        return \"\\n\".join(repr)\n",
+   "draft": "import sys\nsys.path.insert(0, \"/testbed\")\nfrom seaborn._core.plot import ThemeConfig\n\ntarget = ThemeConfig._repr_html_\n\ndef build_cases():\n    yield {\"args\": (ThemeConfig(),), \"kwargs\": {}}\n\ndef check_case(case):\n    obj = case[\"args\"][0] if case[\"args\"] else case[\"kwargs\"].get(\"self\")\n    try:\n        result = target(*case[\"args\"], **case[\"kwargs\"])\n    except Exception as exc:\n        raise AssertionError(\"HTML representation must be produced\") from exc\n    assert isinstance(result, str)\n    assert \"<div style='height: 300px'>\" in result\n    assert \"<div style='border-style: inset; border-width: 2px'>\" in result\n    assert result.startswith(\"<div style='height: 300px'>\")\n    assert result.rstrip().endswith(\"</div>\")\n    assert \"<table>\" in result and \"</table>\" in result\n    assert obj is not None\n    for k, v in obj.items():\n        row = f\"<tr><td>{k}:</td><td style='text-align:left'>{v!r}</td></tr>\"\n        assert row in result\n\n",
+   "execution": "[{\"i\": 0, \"calls\": [{\"in\": \"((ThemeConfig({'axes.autolimit_mode': 'data',\\n             'axes.axisbelow': True,\\n             'axes.edgecolor': 'white',\\n             'axes.facecolor': '#EAEAF2',\\n             'axes.formatter.limits': [-5, 6],\\n             'axes.formatter.min_expon\", \"out\": \"\\\"<div style='height: 300px'>\\\\n<div style='border-style: inset; border-width: 2px'>\\\\n<table>\\\\n<tr><td>axes.autolimit_mode:</td><td style='text-align:left'>'data'</td></tr>\\\\n<tr><td>axes.axisbelow:</td><td style='text-align:left'>True</td></tr>\\\\n<tr><t\", \"state\": \"{}\"}], \"status\": \"pass\"}]"
+  },
+  "iid": "mwaskom__seaborn.7001ebe7.test_plot.b645d353.lv1",
+  "sid": "S11"
+ }
+}

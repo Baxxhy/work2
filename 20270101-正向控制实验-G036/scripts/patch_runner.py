@@ -26,123 +26,51 @@ replace_once(
     "Include no verdicts or predicted outputs. If the probe adds o['helper_calls'], treat it as an objective instrumented count of calls to the documented _html_table helper; never infer helper use from returned HTML. Use data only, never call target.",
 )
 
-replace_once(
-    DST / "probe.py",
-    "def run():\n ns={};exec(data['A'],ns)",
-    """def install_runtime_mutant():
- if data.get('runtime_mutant') != 'G036_inline_html':
-  return
- from seaborn._core.plot import ThemeConfig
- def inline_without_helper(self):
-  rows=[f"<tr><td>{key}:</td><td style='text-align:left'>{value!r}</td></tr>" for key,value in self.items()]
-  return "<div style='height: 300px'>\\n<div style='border-style: inset; border-width: 2px'>\\n<table>\\n" + "\\n".join(rows) + "\\n</table>\\n</div>\\n</div>"
- ThemeConfig._repr_html_ = inline_without_helper
-def run():
- install_runtime_mutant()
- ns={};exec(data['A'],ns)""",
-)
+probe = DST/'probe.py'
+replace_once(probe, '  initial=safe(case)\n  sig=hashlib.sha256(clean(initial).encode()).hexdigest()', """  obj=case['args'][0] if case['args'] else case['kwargs']['self']
+  assert isinstance(obj,ThemeConfig)
+  items=list(obj.items())
+  initial=clean({'type':type(obj).__name__,'items':items})
+  sig=hashlib.sha256(initial.encode()).hexdigest()
+  defaults=ThemeConfig()
+  initial=dict(changed={k:v for k,v in items if k not in defaults or repr(v)!=repr(defaults[k])},
+               removed=[k for k in defaults if k not in obj],size=len(obj),sample=safe(obj))""")
+replace_once(probe,'    result=real(*a,**kw)',"""    with measured() as hits:
+     result=real(*a,**kw)""")
+replace_once(probe,'facts=dict(returned=',"""facts=dict(helper_calls=len(hits),html_sha256=hashlib.sha256(result.encode()).hexdigest() if isinstance(result,str) else None,returned=""")
+replace_once(probe,"facts['o']=json.loads(clean(o))","facts['o']=json.loads(clean(o));facts['o']['helper_calls']=len(hits)")
+replace_once(probe,'    ev.append(facts)',"""    if data.get('capture'):facts['html']=result
+    ev.append(facts)""")
+replace_once(probe,"  for k in ['v1','v2']:", """  if data.get('capture'):row['html']=facts.pop('html')
+  for k in ['v1','v2']:""")
+replace_once(probe,"try:print('DGMATRIX'+json.dumps(run(),default=str,ensure_ascii=False))","""try:
+ prior=ThemeConfig._repr_html_,ThemeConfig._html_table,sys.getprofile()
+ with implementation(data['inline']):
+  rows=run()
+ assert prior==(ThemeConfig._repr_html_,ThemeConfig._html_table,sys.getprofile())
+ print('DGMATRIX'+json.dumps(rows,default=str,ensure_ascii=False))""")
 
-replace_once(
-    DST / "probe.py",
-    "  inspect.signature(real).bind(*case['args'],**case['kwargs'])\n  initial=safe(case)",
-    """  inspect.signature(real).bind(*case['args'],**case['kwargs'])
-  helper_obj = case['args'][0] if data.get('runtime_mutant') == 'G036_inline_html' and case['args'] else None
-  helper_original = None
-  helper_calls = []
-  if helper_obj is not None and hasattr(helper_obj, '_html_table'):
-   helper_original = helper_obj._html_table
-   def tracked_helper(*args, **kwargs):
-    helper_calls.append(1)
-    return helper_original(*args, **kwargs)
-   helper_obj._html_table = tracked_helper
-  initial=safe(case)""",
-)
-
-replace_once(
-    DST / "probe.py",
-    "  finally:\n   warnings._showwarnmsg=base;scope['target']=real\n  row=dict(id=label,key=sig,initial=clean(initial)[:600],V0=verdict,detail=detail,calls=len(ev))\n  if len(ev)!=1:return row\n  facts=ev[0];row['facts']=facts",
-    """  finally:
-   if helper_original is not None:
-    helper_obj._html_table=helper_original
-   warnings._showwarnmsg=base;scope['target']=real
-  row=dict(id=label,key=sig,initial=clean(initial)[:600],V0=verdict,detail=detail,calls=len(ev))
-  if len(ev)!=1:return row
-  facts=ev[0]
-  if helper_original is not None and isinstance(facts.get('o'),dict):
-   facts['o']['helper_calls']=len(helper_calls)
-  row['facts']=facts""",
-)
-
-replace_once(
-    DST / "worker.py",
-    "def execute(key,data):\n  dest='/tmp/dg_'+key+'.py'",
-    """def execute(key,data):
-  if job.get('case') == 'G036' and phase == 'online':
-   data['runtime_mutant']='G036_inline_html'
-  dest='/tmp/dg_'+key+'.py'""",
-)
-
-replace_once(
-    DST / "worker.py",
-    " m.work(p,job,execute)",
-    """ if job.get('case') == 'G036':
-  pre='/tmp/g036-positive-control.py'
-  put((S/'positive_control.py').read_text(),pre)
-  rc,b=c.exec_run([h.PYTHON,'-B',pre],workdir='/testbed',environment=h.ENV)
-  if rc:raise RuntimeError('G036 positive-control preflight failed: '+b.decode(errors='replace')[-1200:])
-  (p/'positive-control-preflight.log').write_text(b.decode(errors='replace'))
- m.work(p,job,execute)""",
-)
-
-replace_once(
-    DST / "schedule.py",
-    "for n in ('worker.py','method.py','probe.py'):t.add(scripts/n,arcname=n)",
-    "for n in ('worker.py','method.py','probe.py','positive_control.py'):t.add(scripts/n,arcname=n)",
-)
-replace_once(
-    DST / "schedule.py",
-    "for n in ('worker.py','method.py','probe.py'):assert sha((scripts/n).read_bytes()) in out",
-    "for n in ('worker.py','method.py','probe.py','positive_control.py'):assert sha((scripts/n).read_bytes()) in out",
-)
-replace_once(
-    DST / "schedule.py",
-    "order='G024 G036 G086 M042 M039'.split()",
-    "order='G036'.split()",
-)
-replace_once(
-    DST / "schedule.py",
-    "effort='medium',jobs=sha",
-    "effort='medium',runtime_mutant='G036_inline_html',mutant_scope='online probe only; official scoring unmodified',jobs=sha",
-)
-
-shutil.copy2(ROOT / "fixtures" / "positive_control.py", DST / "positive_control.py")
-
-prepare = """import sys,hashlib,json
-from pathlib import Path
-R=Path(__file__).resolve().parents[1]
-old=Path(sys.argv[1]);ref=Path(sys.argv[2])
-read=lambda p:json.loads(p.read_bytes())
-wanted='G036'
-jobs={}
-for slot,v in read(old/'jobs.json').items():
- if v['case']!=wanted:continue
- case=ref/'cases'/wanted
- src=(case/'A.py').read_bytes()
- assert src==v['common']['draft'].encode()
- assert hashlib.sha256(src).hexdigest()==read(ref/'frozen.json')[slot]['A']
- req=(case/'requirement.txt').read_text()
- assert req==v['common']['requirement']
- jobs[slot]={k:v[k] for k in ('case','common','iid','sid')}
- scores=read(case/'scores.json')
- (R/'cases'/wanted/'baseline.json').write_text(json.dumps(scores['A'],ensure_ascii=False,indent=1))
- (R/'cases'/wanted/'A.py').write_bytes(src)
- (R/'cases'/wanted/'requirement.txt').write_text(req)
-assert len(jobs)==1, f'expected exactly one G036 slot, got {len(jobs)}'
-(R/'jobs.json').write_text(json.dumps(jobs,ensure_ascii=False,indent=1))
-(R/'logs').mkdir(exist_ok=True)
-print('Prepared:',list(jobs),'case=G036')
-"""
-(DST / "prepare.py").write_text(prepare)
-(ROOT / "logs").mkdir(exist_ok=True)
-(ROOT / "cases" / "G036").mkdir(parents=True, exist_ok=True)
-print("Runner prepared. select() is copied unchanged; only the G036 observation prompt and online probe are extended.")
+worker=DST/'worker.py'
+replace_once(worker,"A=job['common']['draft']","""A=job['common']['draft']
+assert job['case']=='G036' and phase in ('preflight','online','paired','score')
+assert hashlib.sha256(A.encode()).hexdigest()==job['draft_hash']""")
+replace_once(worker,"  dest='/tmp/dg_'+key+'.py'","""  if phase=='online':data['inline']=True
+  dest='/tmp/dg_'+key+'.py'""")
+replace_once(worker,"+(S/'probe.py').read_text()", "+(S/'instrument.py').read_text()+'\\n'+(S/'probe.py').read_text()")
+replace_once(worker," m.work(p,job,execute)",""" if phase=='online':
+  m.work(p,job,execute)
+ else:
+  from positive_control import run_controls,validate
+  pre=phase=='preflight'
+  report=run_controls(execute,A,{'A':A} if pre else job['codes'],job.get('proposal',{}),pre)
+  m.save(p/(phase+'.json'),report)
+  if pre:validate(report)""")
+replace_once(worker,'jobs=2','jobs=3')
+shutil.copy2(ROOT/'fixtures'/'positive_control.py',DST/'positive_control.py')
+schedule=DST/'schedule.py'
+names="('worker.py','method.py','probe.py')"
+assert schedule.read_text().count(names)==2
+schedule.write_text(schedule.read_text().split('def run(phase):')[0].replace(names,"('worker.py','method.py','probe.py','instrument.py','positive_control.py')") + (DST/'stages.txt').read_text())
+replace_once(schedule,"if phase.startswith('score'):","if phase!='online':")
+for path in DST.glob('*.py'):
+    compile(path.read_bytes(),str(path),'exec')

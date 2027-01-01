@@ -1,0 +1,6 @@
+{'phase': 'preflight', 'case': 'G036', 'host': 'qmx', 'start': 1798813000.9501696, 'ok': True, 'end': 1798813018.5911844}
+original Pass Pass 1 Allowed []
+inline Pass Reject 0 Forbidden ['xcontrol']
+
+PASS: counterexample selection regression tests
+

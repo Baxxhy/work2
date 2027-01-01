@@ -1,0 +1,22 @@
+{
+ "reply": {
+  "reason": "草稿逐项检查调用和 HTML 内容，但把内部实现要求误转成了输出断言；输出通过也不能证明调用了 `_html_table`。应保留现有输入，并只对需求明确要求的可观察行为断言。可见源码表明 helper 展开结果用于生成行，且两层 div 样式存在。",
+  "code": "def check_case(case):\n    result = target(*case['args'], **case['kwargs'])\n    assert isinstance(result, str)\n    assert \"<div style='height: 300px'>\" in result\n    assert \"<div style='border-style: inset; border-width: 2px'>\" in result\n",
+  "extra1": "",
+  "extra2": "",
+  "extra3": ""
+ },
+ "cost": {
+  "input": 9468,
+  "output": 174,
+  "cached": 0,
+  "text_only": true,
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "seconds": 6.68
+ },
+ "start": 1798813078.8000922,
+ "end": 1798813086.002683,
+ "host": "qmx",
+ "attempt": 0
+}
