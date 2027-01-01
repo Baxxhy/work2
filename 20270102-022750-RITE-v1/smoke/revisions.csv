@@ -1,0 +1,27 @@
+key,arm,round,accepted,before,candidate,retained,fixed,regressed,gate_reasons
+G031,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+G031,B,2,True,True,True,True,0,0,no verified gain
+G031,C,1,False,True,True,True,0,0,no verified gain
+G053,B,1,True,False,False,False,0,0,no verified gain
+G053,B,2,True,False,False,False,0,0,no verified gain
+G053,C,1,False,False,True,False,0,0,no verified gain
+G066,B,1,True,False,True,True,0,0,unsupported c0 | no verified gain
+G066,B,2,True,True,True,True,0,0,unsupported c0 | no verified gain
+G066,C,1,False,False,False,False,0,0,no verified gain
+G066,C,2,False,False,False,False,0,0,no verified gain
+G068,B,1,True,True,True,True,0,0,no verified gain
+G068,C,1,False,False,True,False,0,0,execution | no verified gain
+G076,B,1,True,True,True,True,0,0,no verified gain
+G076,C,1,False,True,True,True,0,0,no verified gain
+M031,B,1,True,False,True,True,0,0,unsupported c1 | unsupported c3 | no verified gain
+M031,B,2,True,True,True,True,0,0,no verified gain
+M031,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+M031,C,2,False,False,False,False,0,0,no verified gain
+M053,B,1,True,False,False,False,0,0,no verified gain
+M053,B,2,True,False,False,False,0,0,no verified gain
+M053,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M053,C,2,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M066,B,1,True,False,True,True,0,0,unsupported c0 | no verified gain
+M068,B,1,True,True,True,True,0,0,no verified gain
+M068,C,1,False,True,True,True,0,0,no verified gain
+M076,C,1,False,False,False,False,0,0,no verified gain

@@ -1,0 +1,8 @@
+**/journals/
+**/scores/
+**/fleet.json
+**/issues.csv
+**/witnesses.csv
+*.log
+repaired/full/
+*.pid

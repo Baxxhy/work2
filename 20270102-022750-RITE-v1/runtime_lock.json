@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "cli": "0.167.2",
+  "sha256": {
+    "codex": "a9672d0fa0dd8fcf8cad136fa0d056b914bc046f5ac3d78f4a5cf390655af56b",
+    "codex-code-mode-host": "007c62795a7215c27ee85486ecb95e714b33118a2d18c6d7b09b0d9793c72ff4",
+    "codex-exec-server": "2ac3884b6fd54b600be312b18d04069be6515e7f9a2c03ca9fc7d1438dc78b46"
+  }
+}
