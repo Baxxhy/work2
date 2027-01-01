@@ -1,6 +1,6 @@
 # G072 正向控制实验
 
-**状态：方案与正例预检脚本已准备；尚未执行模型调用和官方评分。**
+**状态：实验分支、正例预检和运行器补丁已准备；尚未执行模型调用和官方评分。**
 
 本实验只回答一个窄问题：当系统面对一条真实、可由需求裁决的反例时，修复后的证据选择机制能否选中它，并帮助 C 在普通 Self-Refine 之外改善测试？
 
@@ -28,5 +28,20 @@ G072 对应 pypa/hatch 的 BuildTargetConfig 初始化。固定需求明确说�
 - PROTOCOL.md：假设、正例、对照、阶段性成功标准和运行约束。
 - fixtures/positive_control.py：在 G072 对应的 Hatch 测试环境中验证原始 A 无法区分正确实现与合成变异。
 - scripts/check_selector.py：验证独立核验标签能通过现有选择器的正向选择条件。
+- scripts/patch_runner.py：从 Lite5 复制冻结运行器，并只对 G072 的在线探测安装合成变异。
+- verify.py：运行后核验脚本哈希、选择结果和官方评分。
 
-当前只完成实验准备，尚未运行模型、服务器或官方评分。
+## 运行
+
+~~~bash
+python -B scripts/patch_runner.py
+python -B scripts/check_selector.py
+python -B scripts/test_select.py
+python -B scripts/prepare.py <Lite12本地运行目录> <仓库路径>/20270101-145101-判据分歧实验-Lite12
+python -B scripts/schedule.py
+python -B verify.py
+~~~
+
+服务器路径变量沿用 scripts/fleet.py 的 DG_PYTHON_*、DG_WORKER_*、DG_WORKDIR_* 配置。
+
+**注意：** 这是用于验证机制链路的单题正向控制。只有盲生成、独立核验、选择、修订和官方评分全部完成后，才能判断结果。若盲生成没有发现预注册行为，必须记为发现失败；oracle-seeded 上界只能另行报告。
