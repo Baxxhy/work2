@@ -36,3 +36,10 @@ class GateTest(unittest.TestCase):
         b.add([dict(id=k,stable=True,fingerprint='same') for k in 'af'],
               [dict(self.a,id=k,label=v) for k,v in zip('af',['Allowed','Forbidden'])])
         self.assertEqual(len(b.export()['unknown_witnesses']),2)
+    def test_secondary_exception_not_a_witness(self):
+        for label in ['Allowed','Forbidden']:
+            for error in ['TypeError','AttributeError']:
+                b=Bank(self.c)
+                b.add([dict(id='x',stable=True,fingerprint='x',observation={'effect':f"(7, <class '{error}'>)"})],
+                      [dict(self.a,id='x',label=label)])
+                self.assertEqual(len(b.export()['unknown_witnesses']),1)

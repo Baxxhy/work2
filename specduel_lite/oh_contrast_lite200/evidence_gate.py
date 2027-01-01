@@ -1,5 +1,5 @@
 """Replay-based admission. A model label alone cannot produce a gain."""
-import ast
+import ast,re
 from collections import Counter
 from evidence import digest,clean,compact,checks,valid
 
@@ -25,6 +25,17 @@ def resolve(contract, answers, key):
     if not a['reason'].strip() or contract.quotes.get(a['obligation'])!=a['quote']:return None
     return a
 
+def probe_fault(observation):
+    """A failed secondary consumer cannot establish a target violation.
+
+    Even a legitimate TypeError in a consumer is conservatively withheld.
+    The exception text belongs to the secondary probe, not a target oracle.
+    """
+    effect=observation.get('effect')
+    return bool(effect and re.search(
+        r'\b(?:AttributeError|TypeError|ImportError|ModuleNotFoundError|NameError|UnboundLocalError|FileNotFoundError)\b',
+        str(effect)))
+
 class Bank:
     def __init__(self,contract):
         self.contract=contract
@@ -34,7 +45,10 @@ class Bank:
         groups={}
         for w in raw:
             a=resolve(self.contract,answers,w['id'])
-            if not a or not w['stable'] or a.get('label') not in LABELS:
+            if probe_fault(w.get('observation',{})):
+                a=dict(label='Unknown',quote=self.contract.get()['requirement'],
+                       obligation=None,reason='Secondary probe exception; target semantics unresolved')
+            elif not a or not w['stable'] or a.get('label') not in LABELS:
                 a=dict(label='Unknown',quote=self.contract.get()['requirement'],
                        obligation=None,reason='Unstable, unobserved or unsupported adjudication')
             w.update(adjudication=dict(a),obligation_id=a['obligation'])
