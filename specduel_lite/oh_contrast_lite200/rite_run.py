@@ -8,7 +8,7 @@ from grade import score_chunk, CAPACITY as SCORERS
 
 def lock():
     return dict(stamps(),**{k:sha((ROOT/k).read_bytes()) for k in
-        ('rite_run.py','test_rite.py','cases.csv','sample.lock.json')})
+        ('rite_run.py','rite_report.py','rite_verify.py','test_rite_integration.py','test_rite.py','cases.csv','sample.lock.json')})
 
 def queue(items,capacity,hosts,fn):
     guard=threading.Lock()
@@ -94,8 +94,8 @@ def main():
         assert read(dest/'lock.json')['sha']==hashes[k]
         log('scored',k,h)
     queue(jobs,SCORERS,{k:hosts['B'+k] for k in jobs},grade)
-    from rite_report import report
-    report(path)
+    from rite_verify import verify
+    verify(path)
     log('DONE',phase)
 
 if __name__=='__main__':main()

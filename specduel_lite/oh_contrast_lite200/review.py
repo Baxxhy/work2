@@ -73,19 +73,18 @@ class Roles:
 
 RITE_SPEC = dict(obligations=[dict(INITIAL['obligations'][0], forbidden_behavior=S,
                                  unspecified_behavior=S)], freedom=[S])
-SCENE = dict(obligation=S,scenario=S,target_behavior=S,expected_observation=S,build_cases=S)
+SCENE = dict(obligation=S,scenario=S,target_behavior=S,expected_observation=S,build_cases=S,observe=S)
 DUAL = dict(allowed=SCENE, forbidden=SCENE)
-AUDIT = dict(results=[dict(id=S, obligation=S, quote=S, reason=S,
-                           label=('Allowed','Forbidden','Unknown'))])
 SUPPORT = dict(results=[dict(id=S, obligation=S, quote=S, reason=S,supported='boolean')])
 
 def isolated(roles, role, contract, observations):
     if role == 'requirement':
         # No caller-selected direction, test result, source, expected outcome or slot.
-        allowed={'args','out','throws','after','path','calls'}
+        allowed={'args','out','throws','after','path','calls','effect'}
         if any(set(row)-allowed for row in observations.values()):
             raise ValueError('unblinded observation')
-        form, file = AUDIT, 'audit'
+        form, file = {key:dict(obligation=S,quote=S,reason=S,label=('Allowed','Forbidden','Unknown'))
+                      for key in observations}, 'audit'
     elif role == 'support':
         form, file = SUPPORT, 'support'
     else:
@@ -98,6 +97,8 @@ def isolated(roles, role, contract, observations):
     try:
         answer=roles.channel.ask(role,system,compact(payload),schema(form),cost)
         roles.record('role_result',role=role,phase=file,result=answer)
+        if role=='requirement':
+            return [dict(answer[key],id=key) for key in observations]
         return answer['results']
     finally:
         if cost:roles.record('usage',**cost)

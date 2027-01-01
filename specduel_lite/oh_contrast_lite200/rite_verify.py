@@ -2,8 +2,8 @@
 import json,sys
 from pathlib import Path
 from scope import read,save,sha,canon,ROOT,csvrows
-from evidence_gate import decide
-from requirement_contract import Contract
+
+
 from rite_run import lock
 from rite_report import report
 
@@ -29,7 +29,7 @@ def verify(path):
                     assert set(ev['payload'])=={'contract','observations'}
                     assert sha(canon(ev['payload']['contract']))==r['contract']
                     for obs in ev['payload']['observations'].values():
-                        assert set(obs)<={'args','calls','after','out','throws'}
+                        assert set(obs)<={'args','calls','after','out','throws','effect'}
             assert all(sha(src)==h for h,src in r['codes'].items())
             assert sum(u['input']+u['output']-u['cached'] for u in kind('usage'))==r['usage']['net']
             notes=[]
