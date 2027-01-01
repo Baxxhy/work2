@@ -79,3 +79,16 @@
 - 候选代码快照和官方评分流程。
 
 不直接沿用其最终修订策略，因为 T0→T2 的 Faithfulness 净下降 3/200，且误拒增加。下一版应先针对修订阶段做小范围、可单独消融的改进。
+
+
+## 5. 对 OpenHands 代码的关键控制流审计
+
+这几处实现细节会直接影响下一版方法设计：
+
+1. **Spec 只做初始需求建模。** `review.py` 第 42–46 行限制 `role=='spec'` 只能在 `phase=='initial'` 调用；`protocol.py` 第 105–112 行在 `begin()` 中生成 H0。后续没有把执行分歧交回 Spec 角色独立裁决的调用。
+2. **需求理解更新没有独立语义裁决门槛。** `protocol.py` 第 227–236 行把 `disagreements` 或 `new_paths` 作为更新 H.refinements 的触发条件。代码注释也提醒路径新颖性和判决冲突本身不代表正确性。
+3. **Challenge 不是源码变异 Agent。** `review.py` 第 46–47 行限制 Challenge 只能接收 entry、contract、interface、setup_error；`protocol.py` 第 200–205 行向它传递接口摘要，不传源码实现体和原始 check_case。它生成独立测试/检查来交叉验证，不负责修改源代码构造真实实现变体。
+4. **修订采纳由 Test 主角色决定。** `protocol.py` 第 261–270 行对可执行候选记录 `adopt=True`，依据写为“executable revision chosen by Test”。若入口相同，会回放旧输入并记录 regression，但该回放结果没有作为阻止采纳的硬门槛；若入口变化，则不执行这段同入口回放。
+5. 因此，当前 OpenHands 实验还没有实现“Requirement Agent 对执行证据独立裁决，再决定是否更新 H 和采纳测试”的完整闭环。
+
+这构成一个明确的、可测试的结构性缺口，但**不能直接认定它是全部 11 个 Faith regression 的原因**。需要逐题源码差异或受控消融确认。
