@@ -107,3 +107,31 @@ OpenHands Lite200 代码审计确认：
 ### 当前停止标准
 
 如果独立 Requirement 裁决没有减少无需求依据的新增约束，或回放准入虽降低误拒却同步丢失 Detection，则否决这条机制，不继续扩大样本。
+
+
+## 原始 OpenHands 轨迹的具体恢复位置
+
+代码审计已找到日志保存约定：
+
+- `specduel_lite/oh_contrast_lite200/scope.py`：`ROOT` 是该脚本所在目录；
+- `launch.py`：`JOURNALS = ROOT/'journals'`、`OUT = ROOT/'out'`；
+- `launch.py::collect()`：每题目录回收 `trace.jsonl`、`end.json`、`run.log`；
+- `OUT/<key>.json`：保存 `codes`、`stages`、`rounds` 等完整候选快照；
+- `report.py::audit_events()`：从 `JOURNALS/<key>/trace.jsonl` 统计角色调用、工具事件、矩阵分歧、H refinement 和采纳决策。
+
+所以，优先检查**当时执行 `launch.py` 的控制端 checkout** 中：
+`specduel_lite/oh_contrast_lite200/journals/`、
+`specduel_lite/oh_contrast_lite200/out/`、
+`specduel_lite/oh_contrast_lite200/evidence-summary.json`。
+控制端可能是 local、qmx 或 4x3090 中的一台；不要假设一定在本机。检查前先只读盘点，不要清理、覆盖或重新运行。
+
+若找到文件：
+- 先核对 200 个任务键、batch、slot、trace_hash、code hash 与 `cases.csv`/`frozen.json` 一致；
+- 只提取 11 个退步和 8 个恢复任务的 T0/T1/T2 代码、轮次决策、Spec/Challenge/Planner/Locator 调用和工具事件；
+- 生成逐题差异摘要，原始完整轨迹留在原目录，不直接上传包含源码/路径的全量日志；
+- 对比新增、删除、放宽的断言，并映射到初始需求义务和具体执行证据。
+
+若找不到：
+- 记录各主机检查过的路径、时间和结果；
+- 将“逐轮修订因果根因不可恢复”作为明确限制；
+- 不用重新生成 200 题来伪造历史轨迹。
