@@ -26,6 +26,10 @@ assert function_ast(R/'scripts'/'method.py','select') == function_ast(
     REPO/'20270101-192012-修复反例选择实验-Lite5'/'scripts'/'method.py','select'
 )
 
+preflight_log=case/'positive-control-preflight.log'
+assert preflight_log.exists()
+assert 'status' in preflight_log.read_text() and 'PASS' in preflight_log.read_text()
+
 for event_file in ('online-events.json','score-events.json'):
     events=read(R/event_file)
     assert any(x.get('case')=='G036' and x.get('ok') for x in events), event_file
