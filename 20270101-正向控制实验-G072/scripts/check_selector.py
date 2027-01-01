@@ -3,7 +3,9 @@ import ast
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
-METHOD = REPO / "20270101-192012-修复反例选择实验-Lite5" / "scripts" / "method.py"
+METHOD = Path(__file__).with_name("method.py")
+if not METHOD.exists():
+    METHOD = REPO / "20270101-192012-修复反例选择实验-Lite5" / "scripts" / "method.py"
 tree = ast.parse(METHOD.read_text())
 wanted = {"select", "verify"}
 nodes = [n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in wanted]
