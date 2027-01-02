@@ -1,6 +1,10 @@
 # 2027-01-02 · 51 个历史漏检与测试修订退化诊断
 
-本目录只公开探索性离线研究的脱敏统计。历史基准为 research-goal-20270102-v2 的 724a3b2 与 rite-v1-20270102 的 e14a67d。未调用生成模型，未修改评分器。逐题答案、原始日志、版本差异和内部配置保留在实验环境。
+**[逐题根因与干预报告](ROOT_CAUSE_REPORT.md)** · [全部 51 槽](cases_51.csv) · [严格恢复 31](confirmed_31.csv) · [仅官方恢复 13](unconfirmed_13.csv) · [未恢复 7](unresolved_7.csv)
+
+[451 条评分与实验臂](intervention_details.csv) · [逐题信息来源](information_gap.csv) · [修订退化](revision_regressions.csv) · [逐仓库分布](repository_summary.csv)
+
+运行 `python3 verify_evidence.py` 可校验分组、评分记录、撤销指纹、版本对及汇总关系。原始评分资产、受限源码和执行日志不公开。此次整理未生成新测试或重跑评测。历史基准为研究归档 724a3b2 与 RITE 归档 e14a67d。
 
 ## 已核验的历史总体
 

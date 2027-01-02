@@ -1,0 +1,452 @@
+证据号,槽位,批次,实验臂,所在实验与对照,相对初稿变化,未改,测试指纹,初稿指纹,撤销对象,来源,Gold,Controls,Mutant,评分FDA,语义审计,已见历史同稿
+G018-baseline-anchor,G018,baseline,anchor,原始初稿,-,FKR,3c4a79dadce1c280,3c4a79dadce1c280,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G021-baseline-anchor,G021,baseline,anchor,原始初稿,-,FKR,07637f8901be7c9f,07637f8901be7c9f,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+G029-baseline-anchor,G029,baseline,anchor,原始初稿,-,FKR,041271cf95ac5624,041271cf95ac5624,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G030-baseline-anchor,G030,baseline,anchor,原始初稿,-,FKR,8dfcd3a88d3707f8,8dfcd3a88d3707f8,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G031-baseline-anchor,G031,baseline,anchor,原始初稿,-,FKR,d1697f4f8db7b98f,d1697f4f8db7b98f,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G033-baseline-anchor,G033,baseline,anchor,原始初稿,-,FKR,99a4f217b6bcf30d,99a4f217b6bcf30d,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+G040-baseline-anchor,G040,baseline,anchor,原始初稿,-,FKR,11e909d379b077d7,11e909d379b077d7,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+G049-baseline-anchor,G049,baseline,anchor,原始初稿,-,FKR,db123729b3302b5a,db123729b3302b5a,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G053-baseline-anchor,G053,baseline,anchor,原始初稿,-,FKR,c7f8a48c8505167c,c7f8a48c8505167c,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G054-baseline-anchor,G054,baseline,anchor,原始初稿,-,FKR,f357dc88aeb3757e,f357dc88aeb3757e,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G058-baseline-anchor,G058,baseline,anchor,原始初稿,-,FKR,eb5a02eac0b12f6c,eb5a02eac0b12f6c,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G059-baseline-anchor,G059,baseline,anchor,原始初稿,-,FKR,91fa1fccba3ab6af,91fa1fccba3ab6af,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G066-baseline-anchor,G066,baseline,anchor,原始初稿,-,FKR,c07454c21d9f9795,c07454c21d9f9795,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G077-baseline-anchor,G077,baseline,anchor,原始初稿,-,FKR,ec9857c2e6f3d22c,ec9857c2e6f3d22c,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+G079-baseline-anchor,G079,baseline,anchor,原始初稿,-,FKR,e5a736a4241742ea,e5a736a4241742ea,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G085-baseline-anchor,G085,baseline,anchor,原始初稿,-,FKR,bbdef688fb37ce1f,bbdef688fb37ce1f,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+G088-baseline-anchor,G088,baseline,anchor,原始初稿,-,FKR,f5f1180f39ca058c,f5f1180f39ca058c,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G089-baseline-anchor,G089,baseline,anchor,原始初稿,-,FKR,4398e83a0d0c8a1c,4398e83a0d0c8a1c,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G091-baseline-anchor,G091,baseline,anchor,原始初稿,-,FKR,98f7688719093002,98f7688719093002,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G094-baseline-anchor,G094,baseline,anchor,原始初稿,-,FKR,d511244bea3a0246,d511244bea3a0246,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G095-baseline-anchor,G095,baseline,anchor,原始初稿,-,FKR,b5879f70bb76af8c,b5879f70bb76af8c,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G097-baseline-anchor,G097,baseline,anchor,原始初稿,-,FKR,761f66985b8ac611,761f66985b8ac611,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G099-baseline-anchor,G099,baseline,anchor,原始初稿,-,FKR,72ab53c732f2a85b,72ab53c732f2a85b,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M005-baseline-anchor,M005,baseline,anchor,原始初稿,-,FKR,f602ed45016cc6e8,f602ed45016cc6e8,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M010-baseline-anchor,M010,baseline,anchor,原始初稿,-,FKR,33d448a39178ebb3,33d448a39178ebb3,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M016-baseline-anchor,M016,baseline,anchor,原始初稿,-,FKR,884ca1cf7ceef5eb,884ca1cf7ceef5eb,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M017-baseline-anchor,M017,baseline,anchor,原始初稿,-,FKR,5cbbf78433609fe5,5cbbf78433609fe5,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M020-baseline-anchor,M020,baseline,anchor,原始初稿,-,FKR,091c9804c67bb24a,091c9804c67bb24a,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M021-baseline-anchor,M021,baseline,anchor,原始初稿,-,FKR,8aa3478df28b929a,8aa3478df28b929a,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M027-baseline-anchor,M027,baseline,anchor,原始初稿,-,FKR,bc79478a8e91261d,bc79478a8e91261d,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M030-baseline-anchor,M030,baseline,anchor,原始初稿,-,FKR,72a2901e18d53e4b,72a2901e18d53e4b,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M040-baseline-anchor,M040,baseline,anchor,原始初稿,-,FKR,871a3667ef4ebc14,871a3667ef4ebc14,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M041-baseline-anchor,M041,baseline,anchor,原始初稿,-,FKR,dbcd46323cab321e,dbcd46323cab321e,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M048-baseline-anchor,M048,baseline,anchor,原始初稿,-,FKR,75dfa9bd2bef2d88,75dfa9bd2bef2d88,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M049-baseline-anchor,M049,baseline,anchor,原始初稿,-,FKR,7d81f29c1303313d,7d81f29c1303313d,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M053-baseline-anchor,M053,baseline,anchor,原始初稿,-,FKR,62b111ae2943630f,62b111ae2943630f,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M054-baseline-anchor,M054,baseline,anchor,原始初稿,-,FKR,2c78f02fd1bc9672,2c78f02fd1bc9672,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M056-baseline-anchor,M056,baseline,anchor,原始初稿,-,FKR,ab1191e4db803280,ab1191e4db803280,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M058-baseline-anchor,M058,baseline,anchor,原始初稿,-,FKR,df118cdd921f8de9,df118cdd921f8de9,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M065-baseline-anchor,M065,baseline,anchor,原始初稿,-,FKR,7308383b79c1c14d,7308383b79c1c14d,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M069-baseline-anchor,M069,baseline,anchor,原始初稿,-,FKR,af162bfcdad86854,af162bfcdad86854,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M075-baseline-anchor,M075,baseline,anchor,原始初稿,-,FKR,e001b2b87db40292,e001b2b87db40292,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M077-baseline-anchor,M077,baseline,anchor,原始初稿,-,FKR,015b80c64a28c0e1,015b80c64a28c0e1,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M079-baseline-anchor,M079,baseline,anchor,原始初稿,-,FKR,b37ba8f5b3392fd2,b37ba8f5b3392fd2,,历史初稿,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M082-baseline-anchor,M082,baseline,anchor,原始初稿,-,FKR,9f37125a5e131407,9f37125a5e131407,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M085-baseline-anchor,M085,baseline,anchor,原始初稿,-,FKR,4be91e328234212e,4be91e328234212e,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M086-baseline-anchor,M086,baseline,anchor,原始初稿,-,FKR,5faa1ed4d8f122ec,5faa1ed4d8f122ec,,历史初稿,passed,C1=passed,passed,000,原始锚点,True
+M091-baseline-anchor,M091,baseline,anchor,原始初稿,-,FKR,a5bb421ad0803e48,a5bb421ad0803e48,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M094-baseline-anchor,M094,baseline,anchor,原始初稿,-,FKR,389738fa281739e8,389738fa281739e8,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M095-baseline-anchor,M095,baseline,anchor,原始初稿,-,FKR,0600d9505de546db,0600d9505de546db,,历史初稿,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G005-cal-anchor,G005,cal,anchor,原始初稿,-,FKR,279d0e09b0440027,279d0e09b0440027,,历史已知对照,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G007-cal-anchor,G007,cal,anchor,原始初稿,-,FKR,fb6bf1a14839f6d1,fb6bf1a14839f6d1,,历史已知对照,passed,C1=passed C2=passed,assertion,110,原始锚点,True
+G007-cal-changed,G007,cal,changed,校准初稿或历史变化,KR,F,81ffda742065478d,fb6bf1a14839f6d1,,历史已知对照,assertion,C1=assertion@9 C2=assertion@9,assertion,011,单独未核验,False
+M007-cal-anchor,M007,cal,anchor,原始初稿,-,FKR,9f6ddfa69a7af268,9f6ddfa69a7af268,,历史已知对照,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M007-cal-changed,M007,cal,changed,校准初稿或历史变化,F,KR,3a58aa1dd90ecc01,9f6ddfa69a7af268,,历史已知对照,passed,C1=passed C2=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+G005-confirm_deep-introduce,G005,confirm_deep,introduce,读取 sign 的可选分支并检查列表元素类型,K,FR,d8c0a9715ec407c9,279d0e09b0440027,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G005-confirm_deep-undo,G005,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,279d0e09b0440027,279d0e09b0440027,d8c0a9715ec407c9,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G021-confirm_deep-introduce,G021,confirm_deep,introduce,从存储层切至客户端，用混合事件与全非法列表对照,FKR,无,0d90b65d00990637,07637f8901be7c9f,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G021-confirm_deep-near,G021,confirm_deep,near,邻近对照。只含非法事件,FKR,无,c0fb9b1a4483980f,07637f8901be7c9f,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+G021-confirm_deep-undo,G021,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,07637f8901be7c9f,07637f8901be7c9f,0d90b65d00990637,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+G029-confirm_deep-introduce,G029,confirm_deep,introduce,把包含检查加强为忽略前导空白后的前缀检查,K,FR,109ea2775c5f78ec,041271cf95ac5624,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+G029-confirm_deep-undo,G029,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,041271cf95ac5624,041271cf95ac5624,109ea2775c5f78ec,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G030-confirm_deep-introduce,G030,confirm_deep,introduce,调用评估函数时完全省略关键字，并限制报错词，再消融词限制,K,FR,cbeecef9867b9de7,8dfcd3a88d3707f8,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+G030-confirm_deep-undo,G030,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,8dfcd3a88d3707f8,8dfcd3a88d3707f8,cbeecef9867b9de7,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G033-confirm_deep-introduce,G033,confirm_deep,introduce,传真实提示对象和缺失标识，调用管理器注册操作,FKR,无,b11315e57e2eb1f4,99a4f217b6bcf30d,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G033-confirm_deep-undo,G033,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,99a4f217b6bcf30d,99a4f217b6bcf30d,b11315e57e2eb1f4,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+G049-confirm_deep-introduce,G049,confirm_deep,introduce,直接检查内部连接方式验证器并加普通连接对照,FKR,无,68401fd5582b00f8,db123729b3302b5a,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+G049-confirm_deep-near,G049,confirm_deep,near,邻近对照。内部普通连接,FKR,无,87210a38e75d14e8,db123729b3302b5a,,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G049-confirm_deep-undo,G049,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,db123729b3302b5a,db123729b3302b5a,68401fd5582b00f8,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G053-confirm_deep-introduce,G053,confirm_deep,introduce,增加单管理器及等长异名目标轴，沿用轴相等判断,F,KR,73d479ee80fbd231,c7f8a48c8505167c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G053-confirm_deep-near,G053,confirm_deep,near,邻近对照。请求标签与原标签相同，轴名可不同,F,KR,da54d0842e6bbe20,c7f8a48c8505167c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G053-confirm_deep-undo,G053,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,c7f8a48c8505167c,c7f8a48c8505167c,73d479ee80fbd231,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G058-confirm_deep-introduce,G058,confirm_deep,introduce,调用结构展开接口，以递减和递增索引对照,FKR,无,d8ded8ae71bcab59,eb5a02eac0b12f6c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G058-confirm_deep-near,G058,confirm_deep,near,邻近对照。改用递增索引,FKR,无,ab4aa96277a345f1,eb5a02eac0b12f6c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G058-confirm_deep-undo,G058,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,eb5a02eac0b12f6c,eb5a02eac0b12f6c,d8ded8ae71bcab59,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G059-confirm_deep-introduce,G059,confirm_deep,introduce,用含左括号的合法字段名同步构造列与表达式,F,KR,f3902bef68799d61,91fa1fccba3ab6af,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G059-confirm_deep-undo,G059,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,91fa1fccba3ab6af,91fa1fccba3ab6af,f3902bef68799d61,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G066-confirm_deep-introduce,G066,confirm_deep,introduce,比较值批注与接收者输出类型参数,K,FR,c538065099aca007,c07454c21d9f9795,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G066-confirm_deep-undo,G066,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,c07454c21d9f9795,c07454c21d9f9795,c538065099aca007,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G077-confirm_deep-introduce,G077,confirm_deep,introduce,验证环境矩阵重复项并核对错误上下文,FKR,无,38b775925c2f083c,ec9857c2e6f3d22c,,答案暴露后的重放,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+G077-confirm_deep-near,G077,confirm_deep,near,邻近对照。非重复矩阵,FKR,无,117a2cd96db63dc1,ec9857c2e6f3d22c,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+G077-confirm_deep-undo,G077,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,ec9857c2e6f3d22c,ec9857c2e6f3d22c,38b775925c2f083c,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+G085-confirm_deep-introduce,G085,confirm_deep,introduce,增加转义竖线，并用明列符号作对照,F,KR,f9c22842efdb83f7,bbdef688fb37ce1f,,答案暴露后的重放,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+G085-confirm_deep-near,G085,confirm_deep,near,邻近对照。明列的加号,F,KR,d9b2fa2fc5c3fadc,bbdef688fb37ce1f,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+G085-confirm_deep-undo,G085,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,bbdef688fb37ce1f,bbdef688fb37ce1f,f9c22842efdb83f7,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+G088-confirm_deep-introduce,G088,confirm_deep,introduce,在列表中重复同一目标并与不同目标比较,F,KR,b7b321be47b6316f,f5f1180f39ca058c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+G088-confirm_deep-near,G088,confirm_deep,near,邻近对照。两个不同目标名称,F,KR,c8cbaf7497ccdec3,f5f1180f39ca058c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G088-confirm_deep-undo,G088,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,f5f1180f39ca058c,f5f1180f39ca058c,b7b321be47b6316f,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G091-confirm_deep-introduce,G091,confirm_deep,introduce,改为回归预测图入口并沿用异常与消息判断,FR,K,b70ebb4c57354643,98f7688719093002,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G091-confirm_deep-near,G091,confirm_deep,near,邻近对照。去掉浮点上界,FR,K,8b5947748e0718f9,98f7688719093002,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G091-confirm_deep-undo,G091,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,98f7688719093002,98f7688719093002,b70ebb4c57354643,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G095-confirm_deep-introduce,G095,confirm_deep,introduce,改用回归预测显示实例，保留身份比较,FR,K,ffefc881d1baf971,b5879f70bb76af8c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G095-confirm_deep-near,G095,confirm_deep,near,邻近对照。显式提供轴,FR,K,d649ee1ad2fca68a,b5879f70bb76af8c,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+G095-confirm_deep-undo,G095,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,b5879f70bb76af8c,b5879f70bb76af8c,ffefc881d1baf971,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G097-confirm_deep-introduce,G097,confirm_deep,introduce,构造构建解析器并记录真实翻译调用及帮助文本,KR,F,9383ee349f176e69,761f66985b8ac611,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G097-confirm_deep-undo,G097,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,761f66985b8ac611,761f66985b8ac611,9383ee349f176e69,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G099-confirm_deep-introduce,G099,confirm_deep,introduce,增加高于原覆盖范围的单项式整数幂,F,KR,fe376d5dfa8a99a7,72ab53c732f2a85b,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G099-confirm_deep-near,G099,confirm_deep,near,邻近对照。相邻较低整数幂,F,KR,b927e3049cc08b20,72ab53c732f2a85b,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+G099-confirm_deep-undo,G099,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,72ab53c732f2a85b,72ab53c732f2a85b,fe376d5dfa8a99a7,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M005-confirm_deep-introduce,M005,confirm_deep,introduce,读取 sign 的可选分支并检查列表元素类型,K,FR,7239794ff104b632,f602ed45016cc6e8,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M005-confirm_deep-undo,M005,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,f602ed45016cc6e8,f602ed45016cc6e8,7239794ff104b632,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M010-confirm_deep-introduce,M010,confirm_deep,introduce,从返回状态重建对象再读取长名,K,FR,3bec8bb9db4ad4cd,33d448a39178ebb3,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,test_exception,110,双向评分翻转，语义保留,False
+M010-confirm_deep-undo,M010,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,33d448a39178ebb3,33d448a39178ebb3,3bec8bb9db4ad4cd,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M016-confirm_deep-introduce,M016,confirm_deep,introduce,保持原输入和异常判断，只把下标操作换成计数,R,FK,e9f54a33b7720eeb,884ca1cf7ceef5eb,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M016-confirm_deep-undo,M016,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,884ca1cf7ceef5eb,884ca1cf7ceef5eb,e9f54a33b7720eeb,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M017-confirm_deep-introduce,M017,confirm_deep,introduce,改用头部格式化器，包装并转发真实打开调用,KR,F,70b0c1f7d3bb05d6,5cbbf78433609fe5,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M017-confirm_deep-undo,M017,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,5cbbf78433609fe5,5cbbf78433609fe5,70b0c1f7d3bb05d6,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M020-confirm_deep-introduce,M020,confirm_deep,introduce,初始化为禁用，经客户端只改名，再回读状态,FKR,无,d14a7d551ea565b4,091c9804c67bb24a,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M020-confirm_deep-near,M020,confirm_deep,near,邻近对照。改为启用起点,FKR,无,977c7d225dc4aa85,091c9804c67bb24a,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+M020-confirm_deep-undo,M020,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,091c9804c67bb24a,091c9804c67bb24a,d14a7d551ea565b4,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M021-confirm_deep-introduce,M021,confirm_deep,introduce,从存储层切至客户端，用混合事件与全非法列表对照,FKR,无,0d90b65d00990637,8aa3478df28b929a,,答案暴露后的重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M021-confirm_deep-near,M021,confirm_deep,near,邻近对照。只含非法事件,FKR,无,c0fb9b1a4483980f,8aa3478df28b929a,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+M021-confirm_deep-undo,M021,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,8aa3478df28b929a,8aa3478df28b929a,0d90b65d00990637,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M027-confirm_deep-introduce,M027,confirm_deep,introduce,在省略方向时增加返回方向为真的断言,K,FR,b18ac9ec1c7d6804,bc79478a8e91261d,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M027-confirm_deep-undo,M027,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,bc79478a8e91261d,bc79478a8e91261d,b18ac9ec1c7d6804,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M030-confirm_deep-introduce,M030,confirm_deep,introduce,调用评估函数时完全省略关键字，并限制报错词，再消融词限制,K,FR,192442772aa37c31,72a2901e18d53e4b,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+M030-confirm_deep-undo,M030,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,72a2901e18d53e4b,72a2901e18d53e4b,192442772aa37c31,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M041-confirm_deep-introduce,M041,confirm_deep,introduce,同时设置边界并以请求尺寸核对最终英寸数,FKR,无,9ae3d41818f57a40,dbcd46323cab321e,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+M041-confirm_deep-undo,M041,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,dbcd46323cab321e,dbcd46323cab321e,9ae3d41818f57a40,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M048-confirm_deep-introduce,M048,confirm_deep,introduce,为合法合并显式传入复制开关,F,KR,a302a3321225790e,75dfa9bd2bef2d88,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+M048-confirm_deep-undo,M048,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,75dfa9bd2bef2d88,75dfa9bd2bef2d88,a302a3321225790e,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M049-confirm_deep-introduce,M049,confirm_deep,introduce,直接检查内部连接方式验证器并加普通连接对照,FKR,无,68401fd5582b00f8,7d81f29c1303313d,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+M049-confirm_deep-near,M049,confirm_deep,near,邻近对照。内部普通连接,FKR,无,87210a38e75d14e8,7d81f29c1303313d,,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M049-confirm_deep-undo,M049,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,7d81f29c1303313d,7d81f29c1303313d,68401fd5582b00f8,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M053-confirm_deep-introduce,M053,confirm_deep,introduce,增加单管理器及等长异名目标轴，沿用轴相等判断,F,KR,0ae216db617bd119,62b111ae2943630f,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M053-confirm_deep-near,M053,confirm_deep,near,邻近对照。请求标签与原标签相同，轴名可不同,F,KR,726ce97b4b30b8bc,62b111ae2943630f,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M053-confirm_deep-undo,M053,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,62b111ae2943630f,62b111ae2943630f,0ae216db617bd119,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M056-confirm_deep-introduce,M056,confirm_deep,introduce,改为含缺失值的非结构列并检查访问器拒绝,FKR,无,b373939281d6535d,ab1191e4db803280,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+M056-confirm_deep-undo,M056,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,ab1191e4db803280,ab1191e4db803280,b373939281d6535d,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M058-confirm_deep-introduce,M058,confirm_deep,introduce,调用结构展开接口，以递减和递增索引对照,FKR,无,d8ded8ae71bcab59,df118cdd921f8de9,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M058-confirm_deep-near,M058,confirm_deep,near,邻近对照。改用递增索引,FKR,无,ab4aa96277a345f1,df118cdd921f8de9,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M058-confirm_deep-undo,M058,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,df118cdd921f8de9,df118cdd921f8de9,d8ded8ae71bcab59,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M065-confirm_deep-F,M065,confirm_deep,F,按实验臂拆分此组编辑。开启按名称验证并读取模式中的对应开关,F,KR,1d9221367d7dc981,7308383b79c1c14d,,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M065-confirm_deep-K,M065,confirm_deep,K,按实验臂拆分此组编辑。开启按名称验证并读取模式中的对应开关,K,FR,4881012308b7c499,7308383b79c1c14d,,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M065-confirm_deep-introduce,M065,confirm_deep,introduce,开启按名称验证并读取模式中的对应开关,FK,R,250568d9f1da4aa5,7308383b79c1c14d,,答案暴露后的重放,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+M065-confirm_deep-undo,M065,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,7308383b79c1c14d,7308383b79c1c14d,250568d9f1da4aa5,答案暴露后的重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M075-confirm_deep-introduce,M075,confirm_deep,introduce,枚举内部注册环境名,F,KR,944f892a613d351d,e001b2b87db40292,,答案暴露后的重放,passed,C1=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+M075-confirm_deep-undo,M075,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,e001b2b87db40292,e001b2b87db40292,944f892a613d351d,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M077-confirm_deep-introduce,M077,confirm_deep,introduce,验证环境矩阵重复项并核对错误上下文,FKR,无,38b775925c2f083c,015b80c64a28c0e1,,答案暴露后的重放,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+M077-confirm_deep-near,M077,confirm_deep,near,邻近对照。非重复矩阵,FKR,无,117a2cd96db63dc1,015b80c64a28c0e1,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+M077-confirm_deep-undo,M077,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,015b80c64a28c0e1,015b80c64a28c0e1,38b775925c2f083c,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M082-confirm_deep-F,M082,confirm_deep,F,按实验臂拆分此组编辑。拆开依赖状态与记录新鲜度，检查最终摘要相等,F,KR,fcde0435d6c45f38,9f37125a5e131407,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M082-confirm_deep-K,M082,confirm_deep,K,按实验臂拆分此组编辑。拆开依赖状态与记录新鲜度，检查最终摘要相等,K,FR,f5250c706ecaf8a9,9f37125a5e131407,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M082-confirm_deep-introduce,M082,confirm_deep,introduce,拆开依赖状态与记录新鲜度，检查最终摘要相等,FK,R,de852e7ee243d42d,9f37125a5e131407,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M082-confirm_deep-undo,M082,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,9f37125a5e131407,9f37125a5e131407,de852e7ee243d42d,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M085-confirm_deep-introduce,M085,confirm_deep,introduce,增加转义竖线，并用明列符号作对照,F,KR,d485667fde4b588b,4be91e328234212e,,答案暴露后的重放,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+M085-confirm_deep-near,M085,confirm_deep,near,邻近对照。明列的加号,F,KR,81b9d095d313b2be,4be91e328234212e,,答案暴露后的重放,passed,C1=passed,passed,000,单独未核验,False
+M085-confirm_deep-undo,M085,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,4be91e328234212e,4be91e328234212e,d485667fde4b588b,答案暴露后的重放,passed,C1=passed,passed,000,原始锚点,True
+M091-confirm_deep-introduce,M091,confirm_deep,introduce,改为回归预测图入口并沿用异常与消息判断,FR,K,dba923e404728634,a5bb421ad0803e48,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M091-confirm_deep-near,M091,confirm_deep,near,邻近对照。去掉浮点上界,FR,K,09682b8fdd6a4352,a5bb421ad0803e48,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M091-confirm_deep-undo,M091,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,a5bb421ad0803e48,a5bb421ad0803e48,dba923e404728634,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M094-confirm_deep-introduce,M094,confirm_deep,introduce,更换回归显示对象，检查新图和轴,FR,K,0b10bbe3bed10771,389738fa281739e8,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M094-confirm_deep-near,M094,confirm_deep,near,邻近对照。显式提供轴,FR,K,ba3a01220decd1e3,389738fa281739e8,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M094-confirm_deep-undo,M094,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,389738fa281739e8,389738fa281739e8,0b10bbe3bed10771,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M095-confirm_deep-introduce,M095,confirm_deep,introduce,改用回归预测显示实例，保留身份比较,FR,K,51d0117a5fed77fb,0600d9505de546db,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M095-confirm_deep-near,M095,confirm_deep,near,邻近对照。显式提供轴,FR,K,6c19bc14da5daae4,0600d9505de546db,,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+M095-confirm_deep-undo,M095,confirm_deep,undo,撤回整组改动，恢复原始初稿,-,FKR,0600d9505de546db,0600d9505de546db,51d0117a5fed77fb,答案暴露后的重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G018-confirm_first-introduce,G018,confirm_first,introduce,空名称与普通未知名对照,F,KR,45fad8f3234fa3e9,3c4a79dadce1c280,,首轮重放,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G018-confirm_first-near,G018,confirm_first,near,邻近对照。非空的未知名称,F,KR,8f93743935c09d14,3c4a79dadce1c280,,首轮重放,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G018-confirm_first-undo,G018,confirm_first,undo,撤回整组改动，恢复原始初稿,-,FKR,3c4a79dadce1c280,3c4a79dadce1c280,45fad8f3234fa3e9,首轮重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M075-confirm_first-introduce,M075,confirm_first,introduce,普通环境与已注册内部环境共同配置,F,KR,13f6a1b30a2d14a9,e001b2b87db40292,,首轮重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M075-confirm_first-undo,M075,confirm_first,undo,撤回整组改动，恢复原始初稿,-,FKR,e001b2b87db40292,e001b2b87db40292,13f6a1b30a2d14a9,首轮重放,passed,C1=passed,passed,000,原始锚点,True
+G010-control-F,G010,control,F,同槽历史成功供体及可交换组件,F,KR,d39b5e401154d8a6,815934927c908302,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,已知供体对照,False
+G010-control-K,G010,control,K,同槽历史成功供体及可交换组件,K,FR,97ba6112c392427d,815934927c908302,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,False
+G010-control-anchor,G010,control,anchor,原始初稿,-,FKR,815934927c908302,815934927c908302,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G010-control-full,G010,control,full,同槽历史成功供体及可交换组件,FK,R,d06d3e6cb43e23a3,815934927c908302,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+G041-control-anchor,G041,control,anchor,原始初稿,-,FKR,f5c4f73a912a130f,f5c4f73a912a130f,,历史成功供体,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G041-control-full,G041,control,full,同槽历史成功供体及可交换组件,F,KR,a10ed0a4185ac16e,f5c4f73a912a130f,,历史成功供体,passed,C1=passed C2=passed,assertion,110,已知供体对照,True
+G047-control-anchor,G047,control,anchor,原始初稿,-,FKR,5417e14ac3d14b3d,5417e14ac3d14b3d,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G047-control-full,G047,control,full,同槽历史成功供体及可交换组件,FKR,无,8d9d06bde3e1083c,5417e14ac3d14b3d,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+G057-control-anchor,G057,control,anchor,原始初稿,-,FKR,370096e34e2e0147,370096e34e2e0147,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G057-control-full,G057,control,full,同槽历史成功供体及可交换组件,FKR,无,b66ad1400541f94b,370096e34e2e0147,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+G065-control-anchor,G065,control,anchor,原始初稿,-,FKR,137f5f37a4d9e5ef,137f5f37a4d9e5ef,,历史成功供体,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G065-control-full,G065,control,full,同槽历史成功供体及可交换组件,FKR,无,4026db2ccd3f8891,137f5f37a4d9e5ef,,历史成功供体,passed,C1=passed C2=passed,assertion,110,已知供体对照,True
+G072-control-anchor,G072,control,anchor,原始初稿,-,FKR,a048cdd0286fd5f4,a048cdd0286fd5f4,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G072-control-full,G072,control,full,同槽历史成功供体及可交换组件,FKR,无,cd94cc24d3d96c0c,a048cdd0286fd5f4,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+G078-control-anchor,G078,control,anchor,原始初稿,-,FKR,04416dbb56950095,04416dbb56950095,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G078-control-full,G078,control,full,同槽历史成功供体及可交换组件,FKR,无,55f2042988fed03e,04416dbb56950095,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M007-control-anchor,M007,control,anchor,原始初稿,-,FKR,9f6ddfa69a7af268,9f6ddfa69a7af268,,历史成功供体,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M007-control-full,M007,control,full,同槽历史成功供体及可交换组件,F,KR,50a7568d0c0c5a18,9f6ddfa69a7af268,,历史成功供体,passed,C1=passed C2=passed,assertion,110,已知供体对照,True
+M024-control-anchor,M024,control,anchor,原始初稿,-,FKR,213ec7a57d7596fe,213ec7a57d7596fe,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M024-control-full,M024,control,full,同槽历史成功供体及可交换组件,FKR,无,5ac5eb5ca22dc22c,213ec7a57d7596fe,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M031-control-anchor,M031,control,anchor,原始初稿,-,FKR,1a6ea12d07fc9225,1a6ea12d07fc9225,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M031-control-full,M031,control,full,同槽历史成功供体及可交换组件,FKR,无,630de32d6ae72cea,1a6ea12d07fc9225,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M037-control-anchor,M037,control,anchor,原始初稿,-,FKR,093d8c3a484a5525,093d8c3a484a5525,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M037-control-full,M037,control,full,同槽历史成功供体及可交换组件,F,KR,626601cae898b6bf,093d8c3a484a5525,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M043-control-anchor,M043,control,anchor,原始初稿,-,FKR,af29007872abc935,af29007872abc935,,历史成功供体,passed,C1=passed,passed,000,原始锚点,True
+M043-control-full,M043,control,full,同槽历史成功供体及可交换组件,FKR,无,97b34533c2473a03,af29007872abc935,,历史成功供体,passed,C1=passed,assertion,110,已知供体对照,True
+M059-control-anchor,M059,control,anchor,原始初稿,-,FKR,8db8ff6e465e9051,8db8ff6e465e9051,,历史成功供体,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M059-control-full,M059,control,full,同槽历史成功供体及可交换组件,FKR,无,ccc65259aff34126,8db8ff6e465e9051,,历史成功供体,passed,C1=passed C2=passed,assertion,110,已知供体对照,True
+M060-control-anchor,M060,control,anchor,原始初稿,-,FKR,b1ec45ad95291174,b1ec45ad95291174,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M060-control-full,M060,control,full,同槽历史成功供体及可交换组件,FKR,无,39b51c7991795bcd,b1ec45ad95291174,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M071-control-anchor,M071,control,anchor,原始初稿,-,FKR,c5ce2b3e126db833,c5ce2b3e126db833,,历史成功供体,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M071-control-full,M071,control,full,同槽历史成功供体及可交换组件,R,FK,f2fa2f2074af41a9,c5ce2b3e126db833,,历史成功供体,passed,C1=passed C2=passed,assertion,110,已知供体对照,True
+M072-control-anchor,M072,control,anchor,原始初稿,-,FKR,804492301d32c092,804492301d32c092,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M072-control-full,M072,control,full,同槽历史成功供体及可交换组件,FKR,无,9e7956c7eef75ded,804492301d32c092,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M076-control-anchor,M076,control,anchor,原始初稿,-,FKR,c508d754ef840031,c508d754ef840031,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M076-control-full,M076,control,full,同槽历史成功供体及可交换组件,FKR,无,c7e9cc294d44c491,c508d754ef840031,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M083-control-anchor,M083,control,anchor,原始初稿,-,FKR,b33f56dec10b7879,b33f56dec10b7879,,历史成功供体,passed,C1=passed,passed,000,原始锚点,True
+M083-control-full,M083,control,full,同槽历史成功供体及可交换组件,FKR,无,a893a01af66ec1e8,b33f56dec10b7879,,历史成功供体,passed,C1=passed,assertion,110,已知供体对照,True
+M084-control-anchor,M084,control,anchor,原始初稿,-,FKR,410a1eaebb8aa413,410a1eaebb8aa413,,历史成功供体,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M084-control-full,M084,control,full,同槽历史成功供体及可交换组件,FKR,无,cbff47426d681eb4,410a1eaebb8aa413,,历史成功供体,passed,C1=passed C2=passed C3=passed,assertion,110,已知供体对照,True
+M097-control-anchor,M097,control,anchor,原始初稿,-,FKR,c04c73b258bcb8f9,c04c73b258bcb8f9,,历史成功供体,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M097-control-full,M097,control,full,同槽历史成功供体及可交换组件,KR,F,13586655be3a7f51,c04c73b258bcb8f9,,历史成功供体,passed,C1=passed C2=passed,assertion,110,已知供体对照,True
+M099-control-anchor,M099,control,anchor,原始初稿,-,FKR,b61aa02f1616082d,b61aa02f1616082d,,历史成功供体,passed,C1=passed,passed,000,原始锚点,True
+M099-control-full,M099,control,full,同槽历史成功供体及可交换组件,FKR,无,f70f342df6ecedd0,b61aa02f1616082d,,历史成功供体,passed,C1=passed,assertion,110,已知供体对照,True
+G005-deep-edit,G005,deep,edit,读取 sign 的可选分支并检查列表元素类型,K,FR,d8c0a9715ec407c9,279d0e09b0440027,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G018-deep-edit,G018,deep,edit,空白而非空串，未复现空串的翻转,F,KR,4b7fca0c4ad97cf0,3c4a79dadce1c280,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G021-deep-edit,G021,deep,edit,从存储层切至客户端，用混合事件与全非法列表对照,FKR,无,0d90b65d00990637,07637f8901be7c9f,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G021-deep-near,G021,deep,near,邻近对照。只含非法事件,FKR,无,c0fb9b1a4483980f,07637f8901be7c9f,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+G029-deep-edit,G029,deep,edit,把包含检查加强为忽略前导空白后的前缀检查,K,FR,109ea2775c5f78ec,041271cf95ac5624,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+G030-deep-edit,G030,deep,edit,调用评估函数时完全省略关键字，并限制报错词，再消融词限制,K,FR,cbeecef9867b9de7,8dfcd3a88d3707f8,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+G031-deep-edit,G031,deep,edit,转到指标构造入口，检查评估函数可调用,FKR,无,a0a706eda939b63d,d1697f4f8db7b98f,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,未复现恢复,False
+G033-deep-edit,G033,deep,edit,传真实提示对象和缺失标识，调用管理器注册操作,FKR,无,b11315e57e2eb1f4,99a4f217b6bcf30d,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G040-deep-edit,G040,deep,edit,读取普通解析类型提示，检查可空性,K,FR,58daf7665d9001f9,11e909d379b077d7,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+G049-deep-edit,G049,deep,edit,直接检查内部连接方式验证器并加普通连接对照,FKR,无,68401fd5582b00f8,db123729b3302b5a,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+G049-deep-near,G049,deep,near,邻近对照。内部普通连接,FKR,无,87210a38e75d14e8,db123729b3302b5a,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G053-deep-edit,G053,deep,edit,增加单管理器及等长异名目标轴，沿用轴相等判断,F,KR,73d479ee80fbd231,c7f8a48c8505167c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G053-deep-near,G053,deep,near,邻近对照。请求标签与原标签相同，轴名可不同,F,KR,da54d0842e6bbe20,c7f8a48c8505167c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G054-deep-edit,G054,deep,edit,保留合法索引器并改变管理器个数或复制条件,F,KR,a02ee6cbf90504d8,f357dc88aeb3757e,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,未复现恢复,False
+G058-deep-edit,G058,deep,edit,调用结构展开接口，以递减和递增索引对照,FKR,无,d8ded8ae71bcab59,eb5a02eac0b12f6c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G058-deep-near,G058,deep,near,邻近对照。改用递增索引,FKR,无,ab4aa96277a345f1,eb5a02eac0b12f6c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G059-deep-edit,G059,deep,edit,用含左括号的合法字段名同步构造列与表达式,F,KR,f3902bef68799d61,91fa1fccba3ab6af,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G066-deep-edit,G066,deep,edit,比较值批注与接收者输出类型参数,K,FR,c538065099aca007,c07454c21d9f9795,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G077-deep-edit,G077,deep,edit,验证环境矩阵重复项并核对错误上下文,FKR,无,38b775925c2f083c,ec9857c2e6f3d22c,,已见两侧实现差异,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+G077-deep-near,G077,deep,near,邻近对照。非重复矩阵,FKR,无,117a2cd96db63dc1,ec9857c2e6f3d22c,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+G079-deep-edit,G079,deep,edit,对文件项目追加普通目录和隔离目录相等检查,K,FR,16022408a3a90195,e5a736a4241742ea,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,未复现恢复,False
+G085-deep-edit,G085,deep,edit,增加转义竖线，并用明列符号作对照,F,KR,f9c22842efdb83f7,bbdef688fb37ce1f,,已见两侧实现差异,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+G085-deep-near,G085,deep,near,邻近对照。明列的加号,F,KR,d9b2fa2fc5c3fadc,bbdef688fb37ce1f,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+G088-deep-edit,G088,deep,edit,在列表中重复同一目标并与不同目标比较,F,KR,b7b321be47b6316f,f5f1180f39ca058c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+G088-deep-near,G088,deep,near,邻近对照。两个不同目标名称,F,KR,c8cbaf7497ccdec3,f5f1180f39ca058c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G089-deep-edit,G089,deep,edit,删除不满足前提的场景，交叉使用新旧检查器,FK,R,36faff2f6d65fbfc,4398e83a0d0c8a1c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,未复现恢复,False
+G091-deep-edit,G091,deep,edit,改为回归预测图入口并沿用异常与消息判断,FR,K,b70ebb4c57354643,98f7688719093002,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G091-deep-near,G091,deep,near,邻近对照。去掉浮点上界,FR,K,8b5947748e0718f9,98f7688719093002,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G094-deep-edit,G094,deep,edit,只更换显示对象，保留额外属性要求,FR,K,93c3fe70daa1ba8f,d511244bea3a0246,,已见两侧实现差异,passed,C1=passed C2=passed C3=assertion@0,assertion,011,单独未核验,False
+G094-deep-near,G094,deep,near,邻近对照。显式提供轴,FR,K,0332343c5563c130,d511244bea3a0246,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G095-deep-edit,G095,deep,edit,改用回归预测显示实例，保留身份比较,FR,K,ffefc881d1baf971,b5879f70bb76af8c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G095-deep-near,G095,deep,near,邻近对照。显式提供轴,FR,K,d649ee1ad2fca68a,b5879f70bb76af8c,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+G097-deep-edit,G097,deep,edit,构造构建解析器并记录真实翻译调用及帮助文本,KR,F,9383ee349f176e69,761f66985b8ac611,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G099-deep-edit,G099,deep,edit,增加高于原覆盖范围的单项式整数幂,F,KR,fe376d5dfa8a99a7,72ab53c732f2a85b,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G099-deep-near,G099,deep,near,邻近对照。相邻较低整数幂,F,KR,b927e3049cc08b20,72ab53c732f2a85b,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M005-deep-edit,M005,deep,edit,读取 sign 的可选分支并检查列表元素类型,K,FR,7239794ff104b632,f602ed45016cc6e8,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M010-deep-edit,M010,deep,edit,从返回状态重建对象再读取长名,K,FR,3bec8bb9db4ad4cd,33d448a39178ebb3,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,test_exception,110,双向评分翻转，语义保留,False
+M016-deep-edit,M016,deep,edit,保持原输入和异常判断，只把下标操作换成计数,R,FK,e9f54a33b7720eeb,884ca1cf7ceef5eb,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M017-deep-edit,M017,deep,edit,改用头部格式化器，包装并转发真实打开调用,KR,F,70b0c1f7d3bb05d6,5cbbf78433609fe5,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M020-deep-edit,M020,deep,edit,初始化为禁用，经客户端只改名，再回读状态,FKR,无,d14a7d551ea565b4,091c9804c67bb24a,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M020-deep-near,M020,deep,near,邻近对照。改为启用起点,FKR,无,977c7d225dc4aa85,091c9804c67bb24a,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M021-deep-edit,M021,deep,edit,从存储层切至客户端，用混合事件与全非法列表对照,FKR,无,0d90b65d00990637,8aa3478df28b929a,,已见两侧实现差异,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M021-deep-near,M021,deep,near,邻近对照。只含非法事件,FKR,无,c0fb9b1a4483980f,8aa3478df28b929a,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M027-deep-edit,M027,deep,edit,在省略方向时增加返回方向为真的断言,K,FR,b18ac9ec1c7d6804,bc79478a8e91261d,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M030-deep-edit,M030,deep,edit,调用评估函数时完全省略关键字，并限制报错词，再消融词限制,K,FR,192442772aa37c31,72a2901e18d53e4b,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+M040-deep-edit,M040,deep,edit,读取普通解析类型提示，检查可空性,K,FR,b1811d9918ba39dd,871a3667ef4ebc14,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M041-deep-edit,M041,deep,edit,同时设置边界并以请求尺寸核对最终英寸数,FKR,无,9ae3d41818f57a40,dbcd46323cab321e,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+M048-deep-edit,M048,deep,edit,为合法合并显式传入复制开关,F,KR,a302a3321225790e,75dfa9bd2bef2d88,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+M049-deep-edit,M049,deep,edit,直接检查内部连接方式验证器并加普通连接对照,FKR,无,68401fd5582b00f8,7d81f29c1303313d,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+M049-deep-near,M049,deep,near,邻近对照。内部普通连接,FKR,无,87210a38e75d14e8,7d81f29c1303313d,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M053-deep-edit,M053,deep,edit,增加单管理器及等长异名目标轴，沿用轴相等判断,F,KR,0ae216db617bd119,62b111ae2943630f,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M053-deep-near,M053,deep,near,邻近对照。请求标签与原标签相同，轴名可不同,F,KR,726ce97b4b30b8bc,62b111ae2943630f,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M054-deep-edit,M054,deep,edit,保留合法索引器并改变管理器个数或复制条件,F,KR,48a1a774f2030542,2c78f02fd1bc9672,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,未复现恢复,False
+M056-deep-edit,M056,deep,edit,改为含缺失值的非结构列并检查访问器拒绝,FKR,无,b373939281d6535d,ab1191e4db803280,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向评分翻转，语义保留,False
+M058-deep-edit,M058,deep,edit,调用结构展开接口，以递减和递增索引对照,FKR,无,d8ded8ae71bcab59,df118cdd921f8de9,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M058-deep-near,M058,deep,near,邻近对照。改用递增索引,FKR,无,ab4aa96277a345f1,df118cdd921f8de9,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M065-deep-edit,M065,deep,edit,开启按名称验证并读取模式中的对应开关,FK,R,250568d9f1da4aa5,7308383b79c1c14d,,已见两侧实现差异,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+M069-deep-edit,M069,deep,edit,增加两个布尔选项同时为真的组合,F,KR,389b9be98c64276b,af162bfcdad86854,,已见两侧实现差异,passed,C1=passed,passed,000,未复现恢复,False
+M075-deep-edit,M075,deep,edit,枚举内部注册环境名,F,KR,944f892a613d351d,e001b2b87db40292,,已见两侧实现差异,passed,C1=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+M077-deep-edit,M077,deep,edit,验证环境矩阵重复项并核对错误上下文,FKR,无,38b775925c2f083c,015b80c64a28c0e1,,已见两侧实现差异,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+M077-deep-near,M077,deep,near,邻近对照。非重复矩阵,FKR,无,117a2cd96db63dc1,015b80c64a28c0e1,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M079-deep-edit,M079,deep,edit,对文件项目追加普通目录和隔离目录相等检查,K,FR,3bd5535844e9ddec,b37ba8f5b3392fd2,,已见两侧实现差异,passed,C1=passed C2=passed,passed,000,未复现恢复,False
+M082-deep-edit,M082,deep,edit,拆开依赖状态与记录新鲜度，检查最终摘要相等,FK,R,de852e7ee243d42d,9f37125a5e131407,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M085-deep-edit,M085,deep,edit,增加转义竖线，并用明列符号作对照,F,KR,d485667fde4b588b,4be91e328234212e,,已见两侧实现差异,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+M085-deep-near,M085,deep,near,邻近对照。明列的加号,F,KR,81b9d095d313b2be,4be91e328234212e,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M086-deep-edit,M086,deep,edit,只追加关键字用例，仍用旧参数名取值,F,KR,a66197bc82a11898,5faa1ed4d8f122ec,,已见两侧实现差异,assertion,C1=assertion@8,assertion,011,单独未核验,False
+M086-deep-near,M086,deep,near,邻近对照。位置传参对照,F,KR,1ede7fcbf4aa2293,5faa1ed4d8f122ec,,已见两侧实现差异,passed,C1=passed,passed,000,单独未核验,False
+M091-deep-edit,M091,deep,edit,改为回归预测图入口并沿用异常与消息判断,FR,K,dba923e404728634,a5bb421ad0803e48,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M091-deep-near,M091,deep,near,邻近对照。去掉浮点上界,FR,K,09682b8fdd6a4352,a5bb421ad0803e48,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M094-deep-edit,M094,deep,edit,更换回归显示对象，检查新图和轴,FR,K,0b10bbe3bed10771,389738fa281739e8,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M094-deep-near,M094,deep,near,邻近对照。显式提供轴,FR,K,ba3a01220decd1e3,389738fa281739e8,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M095-deep-edit,M095,deep,edit,改用回归预测显示实例，保留身份比较,FR,K,51d0117a5fed77fb,0600d9505de546db,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+M095-deep-near,M095,deep,near,邻近对照。显式提供轴,FR,K,6c19bc14da5daae4,0600d9505de546db,,已见两侧实现差异,passed,C1=passed C2=passed C3=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+G094-extra-edit,G094,extra,edit,更换回归显示对象，检查新图和轴，移除额外图属性要求,FKR,无,62567176f9be9576,d511244bea3a0246,,差异和控制失败,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G094-extra-newKoldF,G094,extra,newKoldF,按实验臂拆分此组编辑。更换回归显示对象，检查新图和轴，移除额外图属性要求,K,FR,e2193932598ebbcb,d511244bea3a0246,,差异和控制失败,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G094-extra-oldKnewF,G094,extra,oldKnewF,按实验臂拆分此组编辑。更换回归显示对象，检查新图和轴，移除额外图属性要求,FR,K,93c3fe70daa1ba8f,d511244bea3a0246,,差异和控制失败,passed,C1=passed C2=passed C3=assertion@0,assertion,011,单独未核验,False
+G005-first-edit,G005,first,edit,只提供签名而省略函数,F,KR,da16a7db207877f5,279d0e09b0440027,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G018-first-edit,G018,first,edit,空名称与普通未知名对照,F,KR,45fad8f3234fa3e9,3c4a79dadce1c280,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+G018-first-near,G018,first,near,首轮邻近对照。非空未知名,F,KR,8f93743935c09d14,3c4a79dadce1c280,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G021-first-edit,G021,first,edit,正常形式的缺失标识,F,KR,502bc579c55ffb92,07637f8901be7c9f,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+G029-first-edit,G029,first,edit,检查指标方向,K,FR,4d676e9d03857fd3,041271cf95ac5624,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G030-first-edit,G030,first,edit,同一占位变量重复出现,F,KR,153d85030a59f8d0,8dfcd3a88d3707f8,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G031-first-edit,G031,first,edit,增加多个请求头,F,KR,4f594a2d5c17a519,d1697f4f8db7b98f,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G033-first-edit,G033,first,edit,更换缺失标识,F,KR,ce488072d64c0fb2,99a4f217b6bcf30d,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+G040-first-edit,G040,first,edit,观察渲染图例标签,K,FR,2da598ce24981e67,11e909d379b077d7,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+G049-first-edit,G049,first,edit,改查反连接,K,FR,c33f82952f7b81eb,db123729b3302b5a,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G053-first-edit,G053,first,edit,双管理器对齐并复制,F,KR,c8a1a22cff0e9d4f,c7f8a48c8505167c,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G054-first-edit,G054,first,edit,合法两管理器复制,F,KR,952d29191f611242,f357dc88aeb3757e,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G058-first-edit,G058,first,edit,普通序列改用重复多级索引,F,KR,78f4630325a05630,eb5a02eac0b12f6c,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G058-first-near,G058,first,near,首轮邻近对照。对应首轮场景，非主编辑,F,KR,41af23ddfe870b5a,eb5a02eac0b12f6c,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G059-first-edit,G059,first,edit,普通具名字段,F,KR,533acfdf85f9acfb,91fa1fccba3ab6af,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G066-first-edit,G066,first,edit,布尔值相等及不等,F,KR,4a47d3edcb375577,c07454c21d9f9795,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G077-first-edit,G077,first,edit,脚本末项非法,F,KR,188c34083622b8a5,ec9857c2e6f3d22c,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+G079-first-edit,G079,first,edit,切换到隔离环境,F,KR,08364243d21a9ebb,e5a736a4241742ea,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G085-first-edit,G085,first,edit,孤立转义字符,F,KR,9266a4e77a821d04,bbdef688fb37ce1f,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+G085-first-near,G085,first,near,首轮邻近对照。对应首轮场景，非主编辑,F,KR,9ef2aac482bffc43,bbdef688fb37ce1f,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+G088-first-edit,G088,first,edit,单目标空行,F,KR,cc301c39590cfffd,f5f1180f39ca058c,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G089-first-edit,G089,first,edit,合法列和空目标,F,KR,98189cc9b02e0e8a,4398e83a0d0c8a1c,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G091-first-edit,G091,first,edit,增加负的整数值浮点数,F,KR,808cf4dc131f8de9,98f7688719093002,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G094-first-edit,G094,first,edit,复用已绘图的接收者,F,KR,069d712886e9c8fa,d511244bea3a0246,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G095-first-edit,G095,first,edit,重复绘制后检查身份,F,KR,0834e89775fcac28,b5879f70bb76af8c,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G097-first-edit,G097,first,edit,原入口改用真实翻译包装,K,FR,082a591d90e67f82,761f66985b8ac611,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+G099-first-edit,G099,first,edit,同次项异号排序,F,KR,b9162c14a83536a8,72ab53c732f2a85b,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M005-first-edit,M005,first,edit,省略函数并改变覆盖名,F,KR,f509c383956abada,f602ed45016cc6e8,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M010-first-edit,M010,first,edit,新增具名分解单位,F,KR,b9707dbd7913aa8f,33d448a39178ebb3,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M016-first-edit,M016,first,edit,非空头中查小写缺失键,F,KR,396f2fb716f6998b,884ca1cf7ceef5eb,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M017-first-edit,M017,first,edit,改文件名传参方式,F,KR,b80444cfa8f2e3d4,5cbbf78433609fe5,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M020-first-edit,M020,first,edit,只改描述,F,KR,fa96bb9d361d9e5f,091c9804c67bb24a,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M021-first-edit,M021,first,edit,已有标识和非法网址,F,KR,68407598f76c9637,8aa3478df28b929a,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M027-first-edit,M027,first,edit,只加名称验证,K,FR,990d27ca0bf5b43b,bc79478a8e91261d,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M030-first-edit,M030,first,edit,交换两个占位变量顺序,F,KR,0f7cfab9403fbf96,72a2901e18d53e4b,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M040-first-edit,M040,first,edit,组合非空标题和图例,F,KR,906cc87d6348add8,871a3667ef4ebc14,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M041-first-edit,M041,first,edit,只改宽高比,F,KR,1b7755051d0f5718,dbcd46323cab321e,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M048-first-edit,M048,first,edit,改为具名序列输入,F,KR,e7d1431755a02872,75dfa9bd2bef2d88,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M049-first-edit,M049,first,edit,改查反连接,K,FR,54a8c45a01a0bacc,7d81f29c1303313d,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M053-first-edit,M053,first,edit,双管理器对齐并复制,F,KR,3e968f26da0cc04a,62b111ae2943630f,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M054-first-edit,M054,first,edit,合法两管理器复制,F,KR,800becc5bb6a69fa,2c78f02fd1bc9672,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M056-first-edit,M056,first,edit,可空日期列赋值,F,KR,58c443f46fe3b045,ab1191e4db803280,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M058-first-edit,M058,first,edit,普通序列改用重复多级索引,F,KR,e65867a9aa6b8350,df118cdd921f8de9,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M058-first-near,M058,first,near,首轮邻近对照。对应首轮场景，非主编辑,F,KR,8995814e9d61279f,df118cdd921f8de9,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M065-first-edit,M065,first,edit,切换严格配置,F,KR,dd856f1f4d68c666,7308383b79c1c14d,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M069-first-edit,M069,first,edit,专查显式假值,K,FR,50d36da86633ebb8,af162bfcdad86854,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M075-first-edit,M075,first,edit,普通环境与已注册内部环境共同配置,F,KR,13f6a1b30a2d14a9,e001b2b87db40292,,需求与公开代码，分析者已见历史结论,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M077-first-edit,M077,first,edit,脚本末项非法,F,KR,358dbae421be0f3a,015b80c64a28c0e1,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M079-first-edit,M079,first,edit,切换到隔离环境,F,KR,8a119656cdfd85d7,b37ba8f5b3392fd2,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M082-first-edit,M082,first,edit,依赖未同步但摘要一致,F,KR,8c1ef36f599448eb,9f37125a5e131407,,需求与公开代码，分析者已见历史结论,assertion,C1=assertion@2 C2=assertion@2 C3=assertion@2,assertion,011,单独未核验,False
+M085-first-edit,M085,first,edit,孤立转义字符,F,KR,743ea37949c81a9b,4be91e328234212e,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M085-first-near,M085,first,near,首轮邻近对照。对应首轮场景，非主编辑,F,KR,8747399e69d49df5,4be91e328234212e,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M086-first-edit,M086,first,edit,强化单字符结果比较,K,FR,f2b8f1f3ce1397e6,5faa1ed4d8f122ec,,需求与公开代码，分析者已见历史结论,passed,C1=passed,passed,000,单独未核验,False
+M091-first-edit,M091,first,edit,增加负的整数值浮点数,F,KR,2a43f2687f9d9873,a5bb421ad0803e48,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M094-first-edit,M094,first,edit,复用已绘图的接收者,F,KR,7f3a65d2e31b26dd,389738fa281739e8,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M095-first-edit,M095,first,edit,重复绘制后检查身份,F,KR,87b7dd3108d68e3e,0600d9505de546db,,需求与公开代码，分析者已见历史结论,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G040-refine-edit,G040,refine,edit,直接读取标题批注，核对字符串和空值的联合类型,K,FR,d55ca016328750a6,11e909d379b077d7,,差异和首轮反馈,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M040-refine-edit,M040,refine,edit,直接读取标题批注，核对字符串和空值的联合类型,K,FR,85216621ab4626a4,871a3667ef4ebc14,,差异和首轮反馈,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M082-refine-F,M082,refine,F,按实验臂拆分此组编辑。拆开依赖状态与记录新鲜度，检查最终摘要相等,F,KR,fcde0435d6c45f38,9f37125a5e131407,,差异和首轮反馈,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M082-refine-K,M082,refine,K,按实验臂拆分此组编辑。拆开依赖状态与记录新鲜度，检查最终摘要相等,K,FR,f5250c706ecaf8a9,9f37125a5e131407,,差异和首轮反馈,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+M086-refine-K,M086,refine,K,按实验臂拆分此组编辑。工厂按文档传关键字，检查器同时按同名读取,K,FR,ca270ed1234966bb,5faa1ed4d8f122ec,,差异和首轮反馈,passed,C1=passed,passed,000,单独未核验,False
+M086-refine-edit,M086,refine,edit,工厂按文档传关键字，检查器同时按同名读取,FK,R,fd9f7b158bd7fbf6,5faa1ed4d8f122ec,,差异和首轮反馈,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G004-rev-Cinject,G004,rev,Cinject,向旧稿注入诊断项。修订回放。整组审计。把装饰器与声明限制在同一行。单行限制单独注入造成误拒，扩大观察区间即可恢复。,K,FR,b96200614f8bc361,771ddf56987ed826,,历史回复与评分,assertion,C1=assertion@0 C2=assertion@0,assertion,011,历史修订诊断,False
+G004-rev-Cnew,G004,rev,Cnew,修订稿。修订回放。整组审计。把装饰器与声明限制在同一行。单行限制单独注入造成误拒，扩大观察区间即可恢复。,K,FR,93e04065e55089ee,771ddf56987ed826,,历史回复与评分,assertion,C1=assertion@0 C2=assertion@0,assertion,011,历史修订诊断,False
+G004-rev-Cold,G004,rev,Cold,旧稿。修订回放。整组审计。把装饰器与声明限制在同一行。单行限制单独注入造成误拒，扩大观察区间即可恢复。,-,FKR,771ddf56987ed826,771ddf56987ed826,,历史回复与评分,passed,C1=passed C2=passed,assertion,110,原始锚点,True
+G004-rev-Crestore,G004,rev,Crestore,回撤诊断项。修订回放。整组审计。把装饰器与声明限制在同一行。单行限制单独注入造成误拒，扩大观察区间即可恢复。,K,FR,bce5ac6d2f6c5eb5,771ddf56987ed826,,历史回复与评分,passed,C1=passed C2=passed,assertion,110,历史修订诊断,False
+G005-rev-Bnew,G005,rev,Bnew,修订稿。修订回放。整组审计。添加函数和签名双缺省并限定 RuntimeError。删除该行消除误拒，旧漏检仍在。,FK,R,a1c380f31b0de3e9,279d0e09b0440027,,历史回复与评分,passed,C1=assertion@5 C2=passed C3=passed,passed,001,历史修订诊断,False
+G005-rev-Bold,G005,rev,Bold,旧稿。修订回放。整组审计。添加函数和签名双缺省并限定 RuntimeError。删除该行消除误拒，旧漏检仍在。,-,FKR,279d0e09b0440027,279d0e09b0440027,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G005-rev-Brestore,G005,rev,Brestore,回撤诊断项。修订回放。整组审计。添加函数和签名双缺省并限定 RuntimeError。删除该行消除误拒，旧漏检仍在。,K,FR,0d5f101da3bd1665,279d0e09b0440027,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+G007-rev-CbreakA,G007,rev,CbreakA,只改默认值。修订回放。整组审计。默认参数改动单独注入和恢复都翻转，控制实现的合法调用遭拒。并非新增输入必然有害。,K,FR,964c6391487f0b83,fb6bf1a14839f6d1,,历史回复与评分,assertion,C1=assertion@9 C2=assertion@9,assertion,011,历史修订诊断,False
+G007-rev-Cnew,G007,rev,Cnew,修订稿。修订回放。整组审计。默认参数改动单独注入和恢复都翻转，控制实现的合法调用遭拒。并非新增输入必然有害。,KR,F,81ffda742065478d,fb6bf1a14839f6d1,,历史回复与评分,assertion,C1=assertion@9 C2=assertion@9,assertion,011,历史修订诊断,False
+G007-rev-Cold,G007,rev,Cold,旧稿。修订回放。整组审计。默认参数改动单独注入和恢复都翻转，控制实现的合法调用遭拒。并非新增输入必然有害。,-,FKR,fb6bf1a14839f6d1,fb6bf1a14839f6d1,,历史回复与评分,passed,C1=passed C2=passed,assertion,110,原始锚点,True
+G007-rev-CrestoreC,G007,rev,CrestoreC,只恢复默认值。修订回放。整组审计。默认参数改动单独注入和恢复都翻转，控制实现的合法调用遭拒。并非新增输入必然有害。,KR,F,c11882424f17e46a,fb6bf1a14839f6d1,,历史回复与评分,passed,C1=passed C2=passed,assertion,110,历史修订诊断,False
+G027-rev-CF,G027,rev,CF,新工厂配旧检查器。修订回放。整组审计。带双列上下文的示例不完整。仅换工厂即误拒，仅换检查器则丢检。删示例或对齐列消除误拒但仍漏检，不能归于单行断言。,FR,K,97a6d50c68f060bb,91614d1ca05b909a,,历史回复与评分,assertion,C1=assertion@1 C2=assertion@1 C3=assertion@1,assertion,011,历史修订诊断,False
+G027-rev-CK,G027,rev,CK,旧工厂配新检查器。修订回放。整组审计。带双列上下文的示例不完整。仅换工厂即误拒，仅换检查器则丢检。删示例或对齐列消除误拒但仍漏检，不能归于单行断言。,KR,F,122aaefe2eae83f1,91614d1ca05b909a,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+G027-rev-Cnew,G027,rev,Cnew,修订稿。修订回放。整组审计。带双列上下文的示例不完整。仅换工厂即误拒，仅换检查器则丢检。删示例或对齐列消除误拒但仍漏检，不能归于单行断言。,FKR,无,1f071f2e44c8cefb,91614d1ca05b909a,,历史回复与评分,assertion,C1=assertion@1 C2=assertion@1 C3=assertion@1,assertion,011,历史修订诊断,False
+G027-rev-Cnoexamples,G027,rev,Cnoexamples,删去示例。修订回放。整组审计。带双列上下文的示例不完整。仅换工厂即误拒，仅换检查器则丢检。删示例或对齐列消除误拒但仍漏检，不能归于单行断言。,FKR,无,2d53d5809ddaeacc,91614d1ca05b909a,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+G027-rev-Cold,G027,rev,Cold,旧稿。修订回放。整组审计。带双列上下文的示例不完整。仅换工厂即误拒，仅换检查器则丢检。删示例或对齐列消除误拒但仍漏检，不能归于单行断言。,-,FKR,91614d1ca05b909a,91614d1ca05b909a,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,原始锚点,True
+G027-rev-Crestore,G027,rev,Crestore,回撤诊断项。修订回放。整组审计。带双列上下文的示例不完整。仅换工厂即误拒，仅换检查器则丢检。删示例或对齐列消除误拒但仍漏检，不能归于单行断言。,FKR,无,c00f57cefd7b99b0,91614d1ca05b909a,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+G046-rev-Bidentity,G046,rev,Bidentity,只去掉身份检查。修订回放。整组审计。添加返回对象身份要求。只撤销 is 即恢复，不能由值一致推导身份。,K,FR,e6be888f2366e881,75b9b8a025c9a3bc,,历史回复与评分,passed,C1=passed,assertion,110,历史修订诊断,False
+G046-rev-Bnew,G046,rev,Bnew,修订稿。修订回放。整组审计。添加返回对象身份要求。只撤销 is 即恢复，不能由值一致推导身份。,K,FR,210104551d5f64c1,75b9b8a025c9a3bc,,历史回复与评分,passed,C1=assertion@3,assertion,011,历史修订诊断,False
+G046-rev-Bold,G046,rev,Bold,旧稿。修订回放。整组审计。添加返回对象身份要求。只撤销 is 即恢复，不能由值一致推导身份。,-,FKR,75b9b8a025c9a3bc,75b9b8a025c9a3bc,,历史回复与评分,passed,C1=passed,assertion,110,原始锚点,True
+G046-rev-Brestore,G046,rev,Brestore,回撤诊断项。修订回放。整组审计。添加返回对象身份要求。只撤销 is 即恢复，不能由值一致推导身份。,K,FR,303ed876abe5325c,75b9b8a025c9a3bc,,历史回复与评分,passed,C1=passed,assertion,110,历史修订诊断,False
+G086-rev-BF,G086,rev,BF,新工厂配旧检查器。修订回放。整组审计。旧稿已误拒。仅换工厂检出仍在，仅换检查器丢失，撤回转义规则后检出恢复，误拒仍在。,F,KR,a39aab5ca9871561,bcf8de214820be26,,历史回复与评分,assertion,C1=assertion@16,assertion,011,历史修订诊断,False
+G086-rev-BK,G086,rev,BK,旧工厂配新检查器。修订回放。整组审计。旧稿已误拒。仅换工厂检出仍在，仅换检查器丢失，撤回转义规则后检出恢复，误拒仍在。,KR,F,15950ae87bcbaf30,bcf8de214820be26,,历史回复与评分,passed,C1=assertion@7,passed,001,历史修订诊断,False
+G086-rev-Bnew,G086,rev,Bnew,修订稿。修订回放。整组审计。旧稿已误拒。仅换工厂检出仍在，仅换检查器丢失，撤回转义规则后检出恢复，误拒仍在。,FKR,无,195ed4dbbb3c58b8,bcf8de214820be26,,历史回复与评分,passed,C1=assertion@7,passed,001,历史修订诊断,False
+G086-rev-Bold,G086,rev,Bold,旧稿。修订回放。整组审计。旧稿已误拒。仅换工厂检出仍在，仅换检查器丢失，撤回转义规则后检出恢复，误拒仍在。,-,FKR,bcf8de214820be26,bcf8de214820be26,,历史回复与评分,assertion,C1=passed,assertion,011,原始锚点,True
+G086-rev-Brestore,G086,rev,Brestore,回撤诊断项。修订回放。整组审计。旧稿已误拒。仅换工厂检出仍在，仅换检查器丢失，撤回转义规则后检出恢复，误拒仍在。,FKR,无,02f671de8c1667f9,bcf8de214820be26,,历史回复与评分,assertion,C1=passed,assertion,011,历史修订诊断,False
+M007-rev-Cnew,M007,rev,Cnew,修订稿。修订回放。整组审计。仅追加输入，第 13 号检查检出。沿用原检查器，支持输入不足。,F,KR,3a58aa1dd90ecc01,9f6ddfa69a7af268,,历史回复与评分,passed,C1=passed C2=passed,assertion,110,历史修订诊断,False
+M007-rev-Cold,M007,rev,Cold,旧稿。修订回放。整组审计。仅追加输入，第 13 号检查检出。沿用原检查器，支持输入不足。,-,FKR,9f6ddfa69a7af268,9f6ddfa69a7af268,,历史回复与评分,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M013-rev-Cinject,M013,rev,Cinject,向旧稿注入诊断项。修订回放。整组审计。把输入 Quantity 的具体类强加给表内列，单独注入退化，撤销后恢复。,K,FR,c4d95b79b38646b4,203532c8b02afeec,,历史回复与评分,assertion,C1=assertion@5 C2=assertion@5 C3=assertion@5,assertion,011,历史修订诊断,False
+M013-rev-Cnew,M013,rev,Cnew,修订稿。修订回放。整组审计。把输入 Quantity 的具体类强加给表内列，单独注入退化，撤销后恢复。,K,FR,5a6c8aac035655ea,203532c8b02afeec,,历史回复与评分,assertion,C1=assertion@5 C2=assertion@5 C3=assertion@5,assertion,011,历史修订诊断,False
+M013-rev-Cold,M013,rev,Cold,旧稿。修订回放。整组审计。把输入 Quantity 的具体类强加给表内列，单独注入退化，撤销后恢复。,-,FKR,203532c8b02afeec,203532c8b02afeec,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,原始锚点,True
+M013-rev-Crestore,M013,rev,Crestore,回撤诊断项。修订回放。整组审计。把输入 Quantity 的具体类强加给表内列，单独注入退化，撤销后恢复。,K,FR,ca7fab4462923eaf,203532c8b02afeec,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+M019-rev-Cnew,M019,rev,Cnew,修订稿。修订回放。整组审计。删去方向明确的名称核对后漏检。单独恢复返回对象名称或持久化名称都足够，未证明其中某条唯一必要。,K,FR,92f98b3ee5138027,e3bebece31ca7899,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+M019-rev-Cold,M019,rev,Cold,旧稿。修订回放。整组审计。删去方向明确的名称核对后漏检。单独恢复返回对象名称或持久化名称都足够，未证明其中某条唯一必要。,-,FKR,e3bebece31ca7899,e3bebece31ca7899,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,原始锚点,True
+M019-rev-Cpersist,M019,rev,Cpersist,恢复持久化名称。修订回放。整组审计。删去方向明确的名称核对后漏检。单独恢复返回对象名称或持久化名称都足够，未证明其中某条唯一必要。,K,FR,90879e18fef36e0a,e3bebece31ca7899,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+M019-rev-Creturn,M019,rev,Creturn,恢复返回名称。修订回放。整组审计。删去方向明确的名称核对后漏检。单独恢复返回对象名称或持久化名称都足够，未证明其中某条唯一必要。,K,FR,723e8d09431c1b9a,e3bebece31ca7899,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+M024-rev-Cnew,M024,rev,Cnew,修订稿。修订回放。整组审计。将 None 超时的重试解释为必须发生。撤销新增场景后误拒和对应检出同时消失。历史交换有异常，不能推广。,FK,R,651e66f2c4108de3,213ec7a57d7596fe,,历史回复与评分,assertion,C1=assertion@2 C2=assertion@2 C3=assertion@2,assertion,011,历史修订诊断,False
+M024-rev-Cold,M024,rev,Cold,旧稿。修订回放。整组审计。将 None 超时的重试解释为必须发生。撤销新增场景后误拒和对应检出同时消失。历史交换有异常，不能推广。,-,FKR,213ec7a57d7596fe,213ec7a57d7596fe,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M024-rev-Crestore,M024,rev,Crestore,回撤诊断项。修订回放。整组审计。将 None 超时的重试解释为必须发生。撤销新增场景后误拒和对应检出同时消失。历史交换有异常，不能推广。,FK,R,371d625c5de8ec73,213ec7a57d7596fe,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+M027-rev-Binject,M027,rev,Binject,向旧稿注入诊断项。修订回放。整组审计。单独加入方向检查即恢复，删除后失效。与另一侧示例构造失败区分。,K,FR,bc94c0b0a495d3c1,bc79478a8e91261d,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+M027-rev-Bnew,M027,rev,Bnew,修订稿。修订回放。整组审计。单独加入方向检查即恢复，删除后失效。与另一侧示例构造失败区分。,KR,F,1a4a20f9ab91666b,bc79478a8e91261d,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+M027-rev-Bold,M027,rev,Bold,旧稿。修订回放。整组审计。单独加入方向检查即恢复，删除后失效。与另一侧示例构造失败区分。,-,FKR,bc79478a8e91261d,bc79478a8e91261d,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M027-rev-Brestore,M027,rev,Brestore,回撤诊断项。修订回放。整组审计。单独加入方向检查即恢复，删除后失效。与另一侧示例构造失败区分。,KR,F,3f433aaff02bc63b,bc79478a8e91261d,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+M030-rev-Bnew,M030,rev,Bnew,修订稿。修订回放。整组审计。捕获的提示被要求完全相等。改包含关系后误拒和对应检出同时消失，不当作恢复。,K,FR,19635a78b21dde2d,72a2901e18d53e4b,,历史回复与评分,assertion,C1=assertion@0 C2=assertion@0 C3=assertion@0,assertion,011,历史修订诊断,False
+M030-rev-Bold,M030,rev,Bold,旧稿。修订回放。整组审计。捕获的提示被要求完全相等。改包含关系后误拒和对应检出同时消失，不当作恢复。,-,FKR,72a2901e18d53e4b,72a2901e18d53e4b,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M030-rev-Brestore,M030,rev,Brestore,回撤诊断项。修订回放。整组审计。捕获的提示被要求完全相等。改包含关系后误拒和对应检出同时消失，不当作恢复。,K,FR,c6c77d81c031c4d1,72a2901e18d53e4b,,历史回复与评分,passed,C1=passed C2=passed C3=passed,passed,000,历史修订诊断,False
+M040-rev-Cnew,M040,rev,Cnew,修订稿。修订回放。整组审计。测试读取不存在的 _facet 引发 AttributeError。换用轴数量消除误拒，也失去异常产生的检出。,FK,R,19fde13cd9aecb2c,871a3667ef4ebc14,,历史回复与评分,test_exception,C1=test_exception@0,test_exception,011,历史修订诊断,False
+M040-rev-Cold,M040,rev,Cold,旧稿。修订回放。整组审计。测试读取不存在的 _facet 引发 AttributeError。换用轴数量消除误拒，也失去异常产生的检出。,-,FKR,871a3667ef4ebc14,871a3667ef4ebc14,,历史回复与评分,passed,C1=passed,passed,000,原始锚点,True
+M040-rev-Crestore,M040,rev,Crestore,回撤诊断项。修订回放。整组审计。测试读取不存在的 _facet 引发 AttributeError。换用轴数量消除误拒，也失去异常产生的检出。,FK,R,b62ea401f320d2d9,871a3667ef4ebc14,,历史回复与评分,passed,C1=passed,passed,000,历史修订诊断,False
+M046-rev-Cnew,M046,rev,Cnew,修订稿。修订回放。整组审计。换工厂仍成功，换检查器退化。撤销新增返回身份判断可恢复。,FK,R,c0ac8ad50aeb64ff,e7b4f6d9570d5bfc,,历史回复与评分,passed,C1=assertion@4,assertion,011,历史修订诊断,False
+M046-rev-Cnoreturn,M046,rev,Cnoreturn,撤回额外返回约束。修订回放。整组审计。换工厂仍成功，换检查器退化。撤销新增返回身份判断可恢复。,FK,R,51c1fbe11d0b67b7,e7b4f6d9570d5bfc,,历史回复与评分,passed,C1=passed,assertion,110,历史修订诊断,False
+M046-rev-Cold,M046,rev,Cold,旧稿。修订回放。整组审计。换工厂仍成功，换检查器退化。撤销新增返回身份判断可恢复。,-,FKR,e7b4f6d9570d5bfc,e7b4f6d9570d5bfc,,历史回复与评分,passed,C1=passed,assertion,110,原始锚点,True
+M046-rev-Crestore,M046,rev,Crestore,回撤诊断项。修订回放。整组审计。换工厂仍成功，换检查器退化。撤销新增返回身份判断可恢复。,FK,R,d4b70afb28ed848b,e7b4f6d9570d5bfc,,历史回复与评分,passed,C1=passed,assertion,110,历史修订诊断,False
+M054-rev-Cnew,M054,rev,Cnew,修订稿。修订回放。整组审计。要求调用者提供越界索引并强制异常。撤销后消除误拒，历史仅换工厂的官方正分不作为合法恢复。,FK,R,5c5160b0ec6bbf56,2c78f02fd1bc9672,,历史回复与评分,assertion,C1=assertion@3 C2=assertion@3,passed,001,历史修订诊断,False
+M054-rev-Cold,M054,rev,Cold,旧稿。修订回放。整组审计。要求调用者提供越界索引并强制异常。撤销后消除误拒，历史仅换工厂的官方正分不作为合法恢复。,-,FKR,2c78f02fd1bc9672,2c78f02fd1bc9672,,历史回复与评分,passed,C1=passed C2=passed,passed,000,原始锚点,True
+M054-rev-Crestore,M054,rev,Crestore,回撤诊断项。修订回放。整组审计。要求调用者提供越界索引并强制异常。撤销后消除误拒，历史仅换工厂的官方正分不作为合法恢复。,K,FR,f90ba57cba18a568,2c78f02fd1bc9672,,历史回复与评分,passed,C1=passed C2=passed,passed,000,历史修订诊断,False
+M061-rev-Binject,M061,rev,Binject,向旧稿注入诊断项。修订回放。整组审计。为不可调用对象扩展豁免，单独注入足以误拒但仍检出，完整编辑又漏检。撤回豁免可恢复。,K,FR,8aa4a50654336697,58d6ea02696b2d0f,,历史回复与评分,assertion,C1=assertion@3,assertion,011,历史修订诊断,False
+M061-rev-Bnew,M061,rev,Bnew,修订稿。修订回放。整组审计。为不可调用对象扩展豁免，单独注入足以误拒但仍检出，完整编辑又漏检。撤回豁免可恢复。,K,FR,73fc538d05a1bdc5,58d6ea02696b2d0f,,历史回复与评分,assertion,C1=assertion@3,passed,001,历史修订诊断,False
+M061-rev-Bold,M061,rev,Bold,旧稿。修订回放。整组审计。为不可调用对象扩展豁免，单独注入足以误拒但仍检出，完整编辑又漏检。撤回豁免可恢复。,-,FKR,58d6ea02696b2d0f,58d6ea02696b2d0f,,历史回复与评分,passed,C1=passed,assertion,110,原始锚点,True
+M061-rev-Brestore,M061,rev,Brestore,回撤诊断项。修订回放。整组审计。为不可调用对象扩展豁免，单独注入足以误拒但仍检出，完整编辑又漏检。撤回豁免可恢复。,K,FR,2eeb2a7ebddbdb70,58d6ea02696b2d0f,,历史回复与评分,passed,C1=passed,assertion,110,历史修订诊断,False
+M074-rev-Cinject,M074,rev,Cinject,向旧稿注入诊断项。修订回放。整组审计。需求写明 strings，修订改成 Requirement 对象。仅换类型即可同时误拒和丢检，撤回复原。,KR,F,f003eafe4a2647ec,35877be965bf01e9,,历史回复与评分,assertion,C1=assertion@2 C2=assertion@2 C3=assertion@2,passed,001,历史修订诊断,False
+M074-rev-Cnew,M074,rev,Cnew,修订稿。修订回放。整组审计。需求写明 strings，修订改成 Requirement 对象。仅换类型即可同时误拒和丢检，撤回复原。,KR,F,eac37f662802ba4a,35877be965bf01e9,,历史回复与评分,assertion,C1=assertion@2 C2=assertion@2 C3=assertion@2,passed,001,历史修订诊断,False
+M074-rev-Cold,M074,rev,Cold,旧稿。修订回放。整组审计。需求写明 strings，修订改成 Requirement 对象。仅换类型即可同时误拒和丢检，撤回复原。,-,FKR,35877be965bf01e9,35877be965bf01e9,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,原始锚点,True
+M074-rev-Crestore,M074,rev,Crestore,回撤诊断项。修订回放。整组审计。需求写明 strings，修订改成 Requirement 对象。仅换类型即可同时误拒和丢检，撤回复原。,KR,F,bc3ab42c9d2bec41,35877be965bf01e9,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+M083-rev-Binject,M083,rev,Binject,向旧稿注入诊断项。修订回放。整组审计。强制项目名等于目录名，单独注入已经使 Control 误拒。两组撤销后仍漏检，共享代码只算一次。,K,FR,a0cae17c0dcda7eb,b33f56dec10b7879,,历史回复与评分,passed,C1=assertion@0,passed,001,历史修订诊断,False
+M083-rev-Bnew,M083,rev,Bnew,修订稿。修订回放。整组审计。强制项目名等于目录名，单独注入已经使 Control 误拒。两组撤销后仍漏检，共享代码只算一次。,FK,R,b9ecb50c289a977f,b33f56dec10b7879,,历史回复与评分,passed,C1=assertion@0,passed,001,历史修订诊断,False
+M083-rev-Bold,M083,rev,Bold,旧稿。修订回放。整组审计。强制项目名等于目录名，单独注入已经使 Control 误拒。两组撤销后仍漏检，共享代码只算一次。,-,FKR,b33f56dec10b7879,b33f56dec10b7879,,历史回复与评分,passed,C1=passed,passed,000,原始锚点,True
+M083-rev-Brestore,M083,rev,Brestore,回撤诊断项。修订回放。整组审计。强制项目名等于目录名，单独注入已经使 Control 误拒。两组撤销后仍漏检，共享代码只算一次。,FK,R,71bef7c688ebcebe,b33f56dec10b7879,,历史回复与评分,passed,C1=passed,passed,000,历史修订诊断,False
+M083-rev-Cnew,M083,rev,Cnew,修订稿。修订回放。整组审计。强制项目名等于目录名，单独注入已经使 Control 误拒。两组撤销后仍漏检，共享代码只算一次。,FK,R,b3802f55c2320357,b33f56dec10b7879,,历史回复与评分,passed,C1=assertion@0,passed,001,历史修订诊断,False
+M083-rev-Crestore,M083,rev,Crestore,回撤诊断项。修订回放。整组审计。强制项目名等于目录名，单独注入已经使 Control 误拒。两组撤销后仍漏检，共享代码只算一次。,FK,R,cd79c1f46967e372,b33f56dec10b7879,,历史回复与评分,passed,C1=passed,passed,000,历史修订诊断,False
+M086-rev-Cnew,M086,rev,Cnew,修订稿。修订回放。整组审计。加入转义串和更换检查器均有误拒风险。只移除管道符未恢复，无法锁定唯一字符。,FK,R,6beda43bba7dca09,5faa1ed4d8f122ec,,历史回复与评分,assertion,C1=assertion@7,assertion,011,历史修订诊断,False
+M086-rev-Cold,M086,rev,Cold,旧稿。修订回放。整组审计。加入转义串和更换检查器均有误拒风险。只移除管道符未恢复，无法锁定唯一字符。,-,FKR,5faa1ed4d8f122ec,5faa1ed4d8f122ec,,历史回复与评分,passed,C1=passed,passed,000,原始锚点,True
+M086-rev-Crestore,M086,rev,Crestore,回撤诊断项。修订回放。整组审计。加入转义串和更换检查器均有误拒风险。只移除管道符未恢复，无法锁定唯一字符。,FK,R,b3183a9d4f9553bb,5faa1ed4d8f122ec,,历史回复与评分,assertion,C1=assertion@7,assertion,011,历史修订诊断,False
+M100-rev-Cnew,M100,rev,Cnew,修订稿。修订回放。整组审计。原有次序检查误拒。改为集合后再强制三段路径，丢失已有检出。恢复次序仅恢复检出，集合加旧关键词规则组合才通过。,K,FR,04693838af87942b,d4280c96bb4ed0c6,,历史回复与评分,assertion,C1=assertion@2 C2=assertion@2 C3=assertion@2,passed,001,历史修订诊断,False
+M100-rev-Cold,M100,rev,Cold,旧稿。修订回放。整组审计。原有次序检查误拒。改为集合后再强制三段路径，丢失已有检出。恢复次序仅恢复检出，集合加旧关键词规则组合才通过。,-,FKR,d4280c96bb4ed0c6,d4280c96bb4ed0c6,,历史回复与评分,assertion,C1=assertion@1 C2=assertion@1 C3=assertion@1,assertion,011,原始锚点,True
+M100-rev-Corder,M100,rev,Corder,恢复有序比较。修订回放。整组审计。原有次序检查误拒。改为集合后再强制三段路径，丢失已有检出。恢复次序仅恢复检出，集合加旧关键词规则组合才通过。,K,FR,aa792706a0b6018b,d4280c96bb4ed0c6,,历史回复与评分,assertion,C1=assertion@1 C2=assertion@1 C3=assertion@1,assertion,011,历史修订诊断,False
+M100-rev-Crestore,M100,rev,Crestore,回撤诊断项。修订回放。整组审计。原有次序检查误拒。改为集合后再强制三段路径，丢失已有检出。恢复次序仅恢复检出，集合加旧关键词规则组合才通过。,K,FR,35d0595e88a7cfe1,d4280c96bb4ed0c6,,历史回复与评分,passed,C1=passed C2=passed C3=passed,assertion,110,历史修订诊断,False
+G049-sample-anchor,G049,sample,anchor,原始初稿,-,FKR,db123729b3302b5a,db123729b3302b5a,,已知结果分层重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G049-sample-edit,G049,sample,edit,独立还原已存补丁,FKR,无,68401fd5582b00f8,db123729b3302b5a,,已知结果分层重放,passed,C1=passed C2=passed,assertion,110,双向评分翻转，语义保留,False
+G054-sample-anchor,G054,sample,anchor,原始初稿,-,FKR,f357dc88aeb3757e,f357dc88aeb3757e,,已知结果分层重放,passed,C1=passed C2=passed,passed,000,原始锚点,True
+G054-sample-edit,G054,sample,edit,独立还原已存补丁,F,KR,a02ee6cbf90504d8,f357dc88aeb3757e,,已知结果分层重放,passed,C1=passed C2=passed,passed,000,未复现恢复,False
+G085-sample-anchor,G085,sample,anchor,原始初稿,-,FKR,bbdef688fb37ce1f,bbdef688fb37ce1f,,已知结果分层重放,passed,C1=passed,passed,000,原始锚点,True
+G085-sample-edit,G085,sample,edit,独立还原已存补丁,F,KR,f9c22842efdb83f7,bbdef688fb37ce1f,,已知结果分层重放,passed,C1=passed,assertion,110,双向评分翻转，语义保留,False
+G089-sample-anchor,G089,sample,anchor,原始初稿,-,FKR,4398e83a0d0c8a1c,4398e83a0d0c8a1c,,已知结果分层重放,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+G089-sample-edit,G089,sample,edit,独立还原已存补丁,FK,R,36faff2f6d65fbfc,4398e83a0d0c8a1c,,已知结果分层重放,passed,C1=passed C2=passed C3=passed,passed,000,未复现恢复,False
+G099-sample-anchor,G099,sample,anchor,原始初稿,-,FKR,72ab53c732f2a85b,72ab53c732f2a85b,,已知结果分层重放,passed,C1=passed,passed,000,原始锚点,True
+G099-sample-edit,G099,sample,edit,独立还原已存补丁,F,KR,fe376d5dfa8a99a7,72ab53c732f2a85b,,已知结果分层重放,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G040-special-introduce,G040,special,introduce,直接读取标题批注，核对字符串和空值的联合类型,K,FR,d55ca016328750a6,11e909d379b077d7,,已知结果因子拆分,passed,C1=passed,assertion,110,双向复验且语义通过,False
+G040-special-undo,G040,special,undo,撤回整组改动，恢复原始初稿,-,FKR,11e909d379b077d7,11e909d379b077d7,d55ca016328750a6,已知结果因子拆分,passed,C1=passed,passed,000,原始锚点,True
+G089-special-validNewK,G089,special,validNewK,存在列输入域换用新旧检查器,FK,R,36faff2f6d65fbfc,4398e83a0d0c8a1c,,已知结果因子拆分,passed,C1=passed C2=passed C3=passed,passed,000,未复现恢复,False
+G089-special-validOldK,G089,special,validOldK,存在列输入域换用新旧检查器,F,KR,707cdc727f1ac929,4398e83a0d0c8a1c,,已知结果因子拆分,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G094-special-F,G094,special,F,按实验臂拆分此组编辑。更换回归显示对象，检查新图和轴，移除额外图属性要求,FR,K,93c3fe70daa1ba8f,d511244bea3a0246,,已知结果因子拆分,passed,C1=passed C2=passed C3=assertion@0,assertion,011,单独未核验,False
+G094-special-K,G094,special,K,按实验臂拆分此组编辑。更换回归显示对象，检查新图和轴，移除额外图属性要求,K,FR,e2193932598ebbcb,d511244bea3a0246,,已知结果因子拆分,passed,C1=passed C2=passed C3=passed,passed,000,单独未核验,False
+G094-special-introduce,G094,special,introduce,更换回归显示对象，检查新图和轴，移除额外图属性要求,FKR,无,62567176f9be9576,d511244bea3a0246,,已知结果因子拆分,passed,C1=passed C2=passed C3=passed,assertion,110,双向复验且语义通过,False
+G094-special-undo,G094,special,undo,撤回整组改动，恢复原始初稿,-,FKR,d511244bea3a0246,d511244bea3a0246,62567176f9be9576,已知结果因子拆分,passed,C1=passed C2=passed C3=passed,passed,000,原始锚点,True
+M040-special-introduce,M040,special,introduce,直接读取标题批注，核对字符串和空值的联合类型,K,FR,85216621ab4626a4,871a3667ef4ebc14,,已知结果因子拆分,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M040-special-undo,M040,special,undo,撤回整组改动，恢复原始初稿,-,FKR,871a3667ef4ebc14,871a3667ef4ebc14,85216621ab4626a4,已知结果因子拆分,passed,C1=passed,passed,000,原始锚点,True
+M041-special-F0K0,M041,special,F0K0,按实验臂拆分此组编辑。同时设置边界并以请求尺寸核对最终英寸数,F,KR,7effe64e7ec80e4b,dbcd46323cab321e,,已知结果因子拆分,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M041-special-F0K1,M041,special,F0K1,按实验臂拆分此组编辑。同时设置边界并以请求尺寸核对最终英寸数,FK,R,1c5288710b26fa95,dbcd46323cab321e,,已知结果因子拆分,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M041-special-F1K0,M041,special,F1K0,按实验臂拆分此组编辑。同时设置边界并以请求尺寸核对最终英寸数,FR,K,6bc3dd1effe49431,dbcd46323cab321e,,已知结果因子拆分,passed,C1=passed C2=passed,passed,000,单独未核验,False
+M041-special-F1K1,M041,special,F1K1,按实验臂拆分此组编辑。同时设置边界并以请求尺寸核对最终英寸数,FKR,无,9ae3d41818f57a40,dbcd46323cab321e,,已知结果因子拆分,passed,C1=passed C2=passed,assertion,110,双向复验且语义通过,False
+M086-special-F,M086,special,F,按实验臂拆分此组编辑。工厂按文档传关键字，检查器同时按同名读取,F,KR,a66197bc82a11898,5faa1ed4d8f122ec,,已知结果因子拆分,assertion,C1=assertion@8,assertion,011,单独未核验,False
+M086-special-K,M086,special,K,按实验臂拆分此组编辑。工厂按文档传关键字，检查器同时按同名读取,K,FR,ca270ed1234966bb,5faa1ed4d8f122ec,,已知结果因子拆分,passed,C1=passed,passed,000,单独未核验,False
+M086-special-introduce,M086,special,introduce,工厂按文档传关键字，检查器同时按同名读取,FK,R,fd9f7b158bd7fbf6,5faa1ed4d8f122ec,,已知结果因子拆分,passed,C1=passed,assertion,110,双向复验且语义通过,False
+M086-special-undo,M086,special,undo,撤回整组改动，恢复原始初稿,-,FKR,5faa1ed4d8f122ec,5faa1ed4d8f122ec,fd9f7b158bd7fbf6,已知结果因子拆分,passed,C1=passed,passed,000,原始锚点,True
+G030-typeonly-noEnglish,G030,typeonly,noEnglish,移除对异常消息英文词的限制,K,FR,b7fa8c2a39f9e653,8dfcd3a88d3707f8,,已知差异，消息词消融,passed,C1=passed C2=passed C3=passed,assertion,110,仅官方正分，未单独授予语义信用,False
+M030-typeonly-noEnglish,M030,typeonly,noEnglish,移除对异常消息英文词的限制,K,FR,844e149e3b0a233b,72a2901e18d53e4b,,已知差异，消息词消融,passed,C1=passed C2=passed C3=passed,assertion,110,仅官方正分，未单独授予语义信用,False

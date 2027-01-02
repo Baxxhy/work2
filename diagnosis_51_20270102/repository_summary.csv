@@ -1,0 +1,13 @@
+仓库,槽位,独立需求,G,M,严格,仅官方,未恢复,未决
+Netflix/metaflow,2,1,1,1,2,0,0,0
+astropy/astropy,3,3,0,3,2,1,0,1
+matplotlib/matplotlib,1,1,1,0,1,0,0,0
+mlflow/mlflow,9,7,5,4,5,3,1,4
+mwaskom/seaborn,3,2,1,2,3,0,0,0
+pandas-dev/pandas,11,7,5,6,6,3,2,5
+pydantic/pydantic,3,3,1,2,1,1,1,2
+pypa/hatch,6,4,2,4,2,2,2,4
+pytest-dev/pytest,3,2,1,2,1,2,0,2
+scikit-learn/scikit-learn,8,5,5,3,6,1,1,2
+sphinx-doc/sphinx,1,1,1,0,1,0,0,0
+sympy/sympy,1,1,1,0,1,0,0,0
