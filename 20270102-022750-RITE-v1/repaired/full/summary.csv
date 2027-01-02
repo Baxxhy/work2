@@ -1,0 +1,5 @@
+group,n,faith,detect,gold,cross,broken,missing,allowed_reject,forbidden_miss,coverage,accepted,recovery,regression,net,elapsed,steps,tools,allowed,forbidden,unknown,unmatched,construction_errors,infra
+A,200,97,127,28,36,0,1,NA,NA,NA,245/245,8/100,11/100,10845699,43489.65,3693,3718,NA,NA,NA,NA,NA,NA
+B,200,87,118,27,35,0,2,2/94,7/37,93/554,199/199,6/112,7/88,10094964,43429.17,3482,3500,101,38,219,8,38,0
+C,200,89,117,30,31,0,5,14/110,6/28,92/553,0/179,0/111,0/89,10288068,50171.96,3714,3736,115,29,224,6,22,1
+D,200,89,117,30,31,0,5,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA

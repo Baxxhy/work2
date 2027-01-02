@@ -1,0 +1,379 @@
+key,arm,round,accepted,before,candidate,retained,fixed,regressed,gate_reasons
+G001,B,1,True,True,True,True,0,0,unsupported c1 | no verified gain
+G001,B,2,True,True,True,True,0,0,no verified gain
+G001,C,1,False,True,True,True,0,0,no verified gain
+G001,C,2,False,True,True,True,0,0,no verified gain
+G003,C,1,False,True,True,True,0,0,no verified gain
+G004,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G004,B,2,True,True,True,True,0,0,unsupported c0 | no verified gain
+G005,B,1,True,False,False,False,0,0,no verified gain
+G005,B,2,True,False,False,False,0,0,no verified gain
+G005,C,1,False,False,False,False,0,0,no verified gain
+G005,C,2,False,False,False,False,0,0,no verified gain
+G006,B,1,True,False,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G007,B,1,True,True,True,True,0,0,execution | no verified gain
+G007,C,1,False,True,True,True,0,0,execution | no verified gain
+G007,C,2,False,True,True,True,0,0,execution | no verified gain
+G008,C,1,False,True,True,True,0,0,no verified gain
+G009,C,1,False,False,True,False,0,0,no verified gain
+G010,B,1,True,True,True,True,0,0,no verified gain
+G011,B,1,True,True,True,True,0,0,witness 606a0c79e984 | witness d02c394eae0e | no verified gain
+G012,B,1,True,True,True,True,0,0,no verified gain
+G013,B,1,True,True,True,True,0,0,no verified gain
+G013,B,2,True,True,True,True,0,0,no verified gain
+G013,C,1,False,True,True,True,0,0,no verified gain
+G013,C,2,False,True,True,True,0,0,unsupported c0 | no verified gain
+G014,C,1,False,True,True,True,0,0,no verified gain
+G015,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+G015,B,2,True,True,True,True,0,0,no verified gain
+G015,C,1,False,False,False,False,0,0,no verified gain
+G015,C,2,False,False,False,False,0,0,no verified gain
+G016,B,1,True,False,False,False,0,0,no verified gain
+G016,B,2,True,False,False,False,0,0,no verified gain
+G017,B,1,True,True,True,True,0,0,no verified gain
+G017,C,1,False,False,False,False,0,0,no verified gain
+G017,C,2,False,False,False,False,0,0,no verified gain
+G018,B,1,True,False,False,False,0,0,execution | no verified gain
+G018,B,2,True,False,False,False,0,0,no verified gain
+G019,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+G019,B,2,True,True,True,True,0,0,no verified gain
+G021,B,1,True,False,False,False,0,0,no verified gain
+G021,B,2,True,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+G021,C,1,False,False,False,False,0,0,no verified gain
+G021,C,2,False,False,False,False,0,0,no verified gain
+G022,B,1,True,True,True,True,0,0,witness 009896393f29 | no verified gain
+G022,C,1,False,True,True,True,0,0,no verified gain
+G024,C,1,False,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G025,B,1,True,True,True,True,0,0,no verified gain
+G026,B,1,True,False,False,False,0,0,no verified gain
+G026,C,1,False,False,False,False,0,0,no verified gain
+G027,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | unsupported c4 | unsupported c5 | unsupported c6 | unsupported c7 | unsupported c8 | no verified gain
+G027,B,2,True,True,True,True,0,0,no verified gain
+G027,C,1,False,False,False,False,0,0,no verified gain
+G028,B,1,True,False,False,False,0,0,execution | no verified gain
+G028,C,1,False,False,False,False,0,0,execution | no verified gain
+G028,C,2,False,False,False,False,0,0,execution | no verified gain
+G029,B,1,True,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+G029,B,2,True,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+G029,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+G029,C,2,False,False,False,False,0,0,no verified gain
+G030,C,1,False,False,False,False,0,0,no verified gain
+G030,C,2,False,False,False,False,0,0,no verified gain
+G031,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+G031,B,2,True,False,False,False,0,0,unsupported c0 | no verified gain
+G032,B,1,True,True,True,True,0,0,no verified gain
+G032,B,2,True,True,True,True,0,0,no verified gain
+G032,C,1,False,True,True,True,0,0,no verified gain
+G033,C,1,False,False,False,False,0,0,no verified gain
+G034,B,1,True,True,True,True,0,0,no verified gain
+G035,B,1,True,True,True,True,0,0,no verified gain
+G035,B,2,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G036,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+G036,B,2,True,True,True,True,0,0,no verified gain
+G038,B,1,True,False,False,False,0,0,no verified gain
+G038,C,1,False,False,False,False,0,0,no verified gain
+G039,B,1,True,True,True,True,0,0,unsupported c0 | witness 2ae97e791815 | no verified gain
+G039,B,2,True,True,True,True,0,0,witness 2ae97e791815 | no verified gain
+G039,C,1,False,True,True,True,0,0,no verified gain
+G040,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+G040,B,2,True,False,False,False,0,0,no verified gain
+G040,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+G041,B,1,True,False,False,False,0,0,no verified gain
+G042,B,1,True,True,False,False,0,0,unsupported c0 | no verified gain
+G042,B,2,True,False,False,False,0,0,no verified gain
+G042,C,1,False,True,True,True,0,0,no verified gain
+G043,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+G043,B,2,True,True,True,True,0,0,no verified gain
+G043,C,1,False,False,True,False,0,0,no verified gain
+G043,C,2,False,False,False,False,0,0,no verified gain
+G044,C,1,False,True,True,True,0,0,no verified gain
+G046,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+G046,C,2,False,True,True,True,0,0,no verified gain
+G047,B,1,True,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+G047,B,2,True,False,True,True,0,0,unsupported c0 | no verified gain
+G047,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+G047,C,2,False,False,False,False,0,0,no verified gain
+G049,B,1,True,False,False,False,0,0,no verified gain
+G049,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c2 | unsupported c3 | unsupported c4 | unsupported c5 | unsupported c6 | unsupported c7 | unsupported c8 | no verified gain
+G049,C,2,False,False,False,False,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+G050,C,1,False,True,True,True,0,0,no verified gain
+G051,B,1,True,True,True,True,0,0,execution | no verified gain
+G051,B,2,True,True,False,False,0,0,execution | no verified gain
+G051,C,1,False,True,True,True,0,0,no verified gain
+G052,B,1,True,False,False,False,0,0,no verified gain
+G053,B,1,True,False,False,False,0,0,no verified gain
+G053,B,2,True,False,False,False,0,0,no verified gain
+G055,B,1,True,False,False,False,0,0,no verified gain
+G055,B,2,True,False,False,False,0,0,no verified gain
+G055,C,1,False,True,False,True,0,0,no verified gain
+G056,B,1,True,False,False,False,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+G056,B,2,True,False,False,False,0,0,no verified gain
+G056,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | no verified gain
+G058,B,1,True,False,False,False,0,0,no verified gain
+G058,C,1,False,False,False,False,0,0,no verified gain
+G059,B,1,True,False,False,False,0,0,unsupported c1 | witness 499e9e71ee7d | no verified gain
+G059,B,2,True,False,False,False,0,0,unsupported c0 | witness 499e9e71ee7d | no verified gain
+G059,C,1,False,False,False,False,0,0,no verified gain
+G059,C,2,False,False,False,False,0,0,no verified gain
+G060,B,1,True,True,True,True,0,0,witness 28cdd81b59e1 | no verified gain
+G060,C,1,False,False,False,False,0,0,witness d31f9a95cca0 | no verified gain
+G061,C,1,False,False,False,False,0,0,no verified gain
+G063,B,1,True,True,True,True,0,0,no verified gain
+G063,B,2,True,True,True,True,0,0,no verified gain
+G063,C,1,False,True,True,True,0,0,no verified gain
+G063,C,2,False,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G064,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G064,C,1,False,True,True,True,0,0,no verified gain
+G065,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G065,B,2,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G065,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+G065,C,2,False,False,False,False,0,0,no verified gain
+G066,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+G066,B,2,True,False,False,False,0,0,no verified gain
+G068,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+G068,B,2,True,False,False,False,0,0,unsupported c1 | no verified gain
+G068,C,1,False,False,True,False,0,0,execution | unsupported c0 | unsupported c1 | no verified gain
+G070,C,1,False,True,True,True,0,0,no verified gain
+G071,B,1,True,True,True,True,0,0,no verified gain
+G071,B,2,True,True,True,True,0,0,no verified gain
+G072,B,1,True,False,True,True,0,0,no verified gain
+G072,C,1,False,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G073,C,1,False,False,False,False,0,0,no verified gain
+G075,B,1,True,True,True,True,0,0,no verified gain
+G075,B,2,True,True,True,True,0,0,no verified gain
+G075,C,1,False,True,True,True,0,0,no verified gain
+G076,B,1,True,True,True,True,0,0,no verified gain
+G077,B,1,True,False,False,False,0,0,no verified gain
+G077,B,2,True,False,False,False,0,0,no verified gain
+G077,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+G077,C,2,False,False,False,False,0,0,unsupported c0 | no verified gain
+G079,B,1,True,False,False,False,0,0,no verified gain
+G081,B,1,True,True,True,True,0,0,no verified gain
+G081,B,2,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+G081,C,1,False,True,True,True,0,0,no verified gain
+G081,C,2,False,True,True,True,0,0,no verified gain
+G082,B,1,True,True,False,False,0,0,no verified gain
+G082,B,2,True,False,True,True,0,0,no verified gain
+G083,B,1,True,False,False,False,0,0,no verified gain
+G083,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+G083,C,2,False,True,True,True,0,0,no verified gain
+G084,B,1,True,True,True,True,0,0,unsupported c1 | unsupported c2 | no verified gain
+G084,B,2,True,True,True,True,0,0,no verified gain
+G084,C,1,False,True,True,True,0,0,no verified gain
+G085,B,1,True,False,False,False,0,1,unsupported c0 | unsupported c1 | witness b9f49990692e | no verified gain
+G085,B,2,True,False,False,False,0,0,unsupported c0 | witness b9f49990692e | no verified gain
+G085,C,1,False,False,False,False,0,0,no verified gain
+G086,B,1,True,False,False,False,0,0,no verified gain
+G086,B,2,True,False,False,False,0,0,no verified gain
+G086,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+G086,C,2,False,False,False,False,0,0,unsupported c2 | unsupported c3 | no verified gain
+G087,B,1,True,True,True,True,0,0,no verified gain
+G087,C,1,False,True,True,True,0,0,no verified gain
+G088,C,1,False,False,False,False,0,0,no verified gain
+G089,B,1,True,False,False,False,0,0,no verified gain
+G090,B,1,True,True,True,True,0,0,no verified gain
+G090,B,2,True,True,True,True,0,0,no verified gain
+G090,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+G091,C,1,False,False,False,False,0,0,witness 46c38983dea2 | no verified gain
+G092,C,1,False,True,False,True,0,0,no verified gain
+G094,B,1,True,False,False,False,0,0,no verified gain
+G094,B,2,True,False,False,False,0,0,no verified gain
+G094,C,1,False,False,False,False,0,0,no verified gain
+G095,B,1,True,False,False,False,0,0,no verified gain
+G095,C,1,False,False,False,False,0,0,no verified gain
+G096,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+G098,B,1,True,False,False,False,0,0,no verified gain
+G098,B,2,True,False,False,False,0,0,no verified gain
+G098,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+G099,B,1,True,False,False,False,0,0,witness 056e9923530f | no verified gain
+G100,B,1,True,False,False,False,0,0,witness 8805603e462c | no verified gain
+G100,B,2,True,False,False,False,0,0,witness 8805603e462c | no verified gain
+M001,C,1,False,True,True,True,0,0,no verified gain
+M001,C,2,False,True,True,True,0,0,unsupported c0 | no verified gain
+M003,C,1,False,True,True,True,0,0,witness 0e43ed9bafa4 | no verified gain
+M004,C,1,False,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | unsupported c4 | no verified gain
+M004,C,2,False,True,True,True,0,0,unsupported c1 | unsupported c2 | unsupported c3 | no verified gain
+M005,C,1,False,False,False,False,0,0,no verified gain
+M007,B,1,True,False,True,True,0,0,execution | no verified gain
+M007,C,1,False,False,True,False,0,0,execution | no verified gain
+M007,C,2,False,False,False,False,0,0,execution | no verified gain
+M008,B,1,True,False,False,False,0,0,no verified gain
+M008,B,2,True,False,False,False,0,0,no verified gain
+M008,C,1,False,False,False,False,0,0,no verified gain
+M009,B,1,True,False,False,False,0,0,unsupported c3 | unsupported c5 | unsupported c6 | unsupported c7 | unsupported c8 | unsupported c9 | no verified gain
+M012,B,1,True,True,True,True,0,0,no verified gain
+M013,B,1,True,True,True,True,0,0,no verified gain
+M013,B,2,True,True,True,True,0,0,unsupported c0 | unsupported c2 | no verified gain
+M013,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+M014,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+M014,B,2,True,True,True,True,0,0,unsupported c0 | no verified gain
+M015,B,1,True,True,False,False,0,0,unsupported c0 | no verified gain
+M015,B,2,True,False,True,True,0,0,no verified gain
+M016,C,1,False,False,False,False,0,0,no verified gain
+M016,C,2,False,False,False,False,0,0,no verified gain
+M017,B,1,True,False,False,False,0,0,no verified gain
+M017,B,2,True,False,False,False,0,0,no verified gain
+M018,B,1,True,False,True,True,0,0,no verified gain
+M019,C,1,False,False,True,False,0,0,unsupported c0 | no verified gain
+M019,C,2,False,False,True,False,0,0,unsupported c0 | no verified gain
+M021,B,1,True,False,False,False,0,2,unsupported c0 | unsupported c1 | witness 5f64b22e1c56 | witness cf3d0868b339 | no verified gain
+M021,B,2,True,False,False,False,0,0,witness 5f64b22e1c56 | witness cf3d0868b339 | no verified gain
+M021,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M021,C,2,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M022,C,1,False,True,True,True,0,0,witness 41c91cd516df | no verified gain
+M022,C,2,False,True,False,True,0,0,no verified gain
+M023,C,1,False,False,False,False,0,0,no verified gain
+M023,C,2,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M025,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+M026,B,1,True,False,False,False,0,0,no verified gain
+M026,C,1,False,False,False,False,0,0,no verified gain
+M027,C,1,False,False,False,False,0,0,no verified gain
+M028,B,1,True,False,False,False,0,0,execution | no verified gain
+M028,B,2,True,False,False,False,0,0,execution | no verified gain
+M028,C,1,False,False,False,False,0,0,execution | no verified gain
+M029,B,1,True,True,True,True,0,0,no verified gain
+M029,B,2,True,True,True,True,0,0,no verified gain
+M030,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+M030,C,2,False,False,False,False,0,0,unsupported c0 | unsupported c1 | unsupported c3 | unsupported c4 | no verified gain
+M031,B,1,True,False,False,False,0,0,no verified gain
+M031,B,2,True,False,False,False,0,0,no verified gain
+M031,C,1,False,True,True,True,0,0,no verified gain
+M032,B,1,True,True,True,True,0,0,no verified gain
+M032,B,2,True,True,True,True,0,0,unsupported c0 | no verified gain
+M032,C,1,False,True,True,True,0,0,no verified gain
+M035,C,1,False,False,False,False,0,0,no verified gain
+M036,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+M036,B,2,True,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | no verified gain
+M036,C,1,False,True,True,True,0,0,no verified gain
+M039,C,1,False,True,True,True,0,0,witness 468d4d65b362 | no verified gain
+M039,C,2,False,True,True,True,0,0,unsupported c1 | witness 468d4d65b362 | no verified gain
+M040,B,1,True,False,False,False,0,0,no verified gain
+M040,C,1,False,False,False,False,0,0,no verified gain
+M041,B,1,True,False,False,False,0,0,no verified gain
+M042,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+M042,B,2,True,True,False,False,0,0,no verified gain
+M043,B,1,True,True,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M043,B,2,True,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M043,C,1,False,True,False,True,0,0,no verified gain
+M044,B,1,True,False,False,False,0,0,no verified gain
+M044,C,1,False,False,False,False,0,0,no verified gain
+M044,C,2,False,False,False,False,0,0,no verified gain
+M045,C,1,False,True,True,True,0,0,witness 231b8d0b946a | no verified gain
+M045,C,2,False,True,True,True,0,0,witness 231b8d0b946a | no verified gain
+M046,B,1,True,True,True,True,0,0,no verified gain
+M046,B,2,True,True,True,True,0,0,unsupported c0 | no verified gain
+M046,C,1,False,True,True,True,0,0,no verified gain
+M046,C,2,False,True,True,True,0,0,no verified gain
+M047,B,1,True,False,True,True,0,0,unsupported c0 | no verified gain
+M047,B,2,True,True,False,False,0,0,no verified gain
+M048,B,1,True,False,False,False,0,0,no verified gain
+M048,B,2,True,False,False,False,0,0,no verified gain
+M048,C,1,False,False,False,False,0,0,unsupported c0 | unsupported c1 | no verified gain
+M049,B,1,True,False,False,False,0,0,no verified gain
+M049,B,2,True,False,False,False,0,0,no verified gain
+M049,C,1,False,False,False,False,0,0,no verified gain
+M050,B,1,True,True,True,True,0,0,no verified gain
+M050,B,2,True,True,True,True,0,0,no verified gain
+M051,B,1,True,True,True,True,0,0,no verified gain
+M051,C,1,False,True,True,True,0,0,no verified gain
+M051,C,2,False,True,True,True,0,0,no verified gain
+M052,B,1,True,False,False,False,0,0,no verified gain
+M052,B,2,True,False,False,False,0,0,unsupported c0 | no verified gain
+M052,C,1,False,True,True,True,0,0,no verified gain
+M053,B,1,True,False,False,False,0,0,no verified gain
+M053,B,2,True,False,False,False,0,0,no verified gain
+M053,C,1,False,False,False,False,0,0,no verified gain
+M053,C,2,False,False,False,False,0,0,no verified gain
+M054,B,1,True,False,False,False,0,0,no verified gain
+M054,C,1,False,False,False,False,0,0,no verified gain
+M054,C,2,False,False,False,False,0,0,no verified gain
+M055,B,1,True,True,True,True,0,0,no verified gain
+M055,B,2,True,True,True,True,0,0,no verified gain
+M055,C,1,False,False,False,False,0,0,no verified gain
+M056,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+M056,B,2,True,False,False,False,0,0,no verified gain
+M057,B,1,True,False,False,False,0,0,no verified gain
+M057,C,1,False,False,False,False,0,0,no verified gain
+M058,B,1,True,False,False,False,0,0,no verified gain
+M058,B,2,True,False,False,False,0,0,no verified gain
+M058,C,1,False,False,False,False,0,0,no verified gain
+M059,C,1,False,False,True,False,0,0,no verified gain
+M060,B,1,True,True,True,True,0,0,witness 17b414578add | no verified gain
+M060,C,1,False,False,False,False,0,0,witness ab4963658c34 | witness 188549545fd3 | no verified gain
+M061,B,1,True,False,False,False,0,0,no verified gain
+M061,C,1,False,True,True,True,0,0,no verified gain
+M062,C,1,False,True,True,True,0,0,no verified gain
+M063,C,1,False,True,True,True,0,0,no verified gain
+M063,C,2,False,True,True,True,0,0,no verified gain
+M064,B,1,True,True,True,True,0,0,no verified gain
+M064,B,2,True,True,True,True,0,0,no verified gain
+M064,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+M065,C,1,False,False,False,False,0,0,no verified gain
+M066,C,1,False,True,True,True,0,0,unsupported c0 | unsupported c1 | no verified gain
+M066,C,2,False,True,True,True,0,0,unsupported c0 | no verified gain
+M067,C,1,False,False,False,False,0,0,unsupported c0 | no verified gain
+M068,C,1,False,True,True,True,0,0,no verified gain
+M069,B,1,True,False,False,False,0,0,unsupported c0 | witness 569a4e9562e3 | no verified gain
+M069,C,1,False,False,False,False,0,0,no verified gain
+M070,C,1,False,True,True,True,0,0,no verified gain
+M071,B,1,True,True,True,True,0,0,no verified gain
+M071,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+M071,C,2,False,True,True,True,0,0,unsupported c0 | no verified gain
+M072,C,1,False,True,True,True,0,0,no verified gain
+M072,C,2,False,True,True,True,0,0,no verified gain
+M073,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+M073,B,2,True,True,False,False,0,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | unsupported c4 | no verified gain
+M073,C,1,False,True,True,True,0,0,unsupported c0 | unsupported c1 | witness 72a9dd7d48cc | witness 26325fb6d84a | no verified gain
+M073,C,2,False,True,False,True,2,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | unsupported c4 | unsupported c5
+M074,B,1,True,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+M075,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+M075,C,1,False,False,False,False,0,0,no verified gain
+M075,C,2,False,False,False,False,0,0,unsupported c0 | no verified gain
+M076,B,1,True,False,False,False,0,0,unsupported c0 | no verified gain
+M076,B,2,True,False,False,False,0,0,no verified gain
+M077,B,1,True,False,False,False,0,0,no verified gain
+M077,B,2,True,False,False,False,0,0,no verified gain
+M077,C,1,False,False,False,False,0,0,no verified gain
+M079,B,1,True,False,False,False,0,0,no verified gain
+M079,C,1,False,False,False,False,0,0,no verified gain
+M080,B,1,True,True,True,True,0,0,execution | no verified gain
+M080,B,2,True,True,True,True,0,0,execution | no verified gain
+M081,C,1,False,True,True,True,0,0,no verified gain
+M081,C,2,False,True,True,True,0,0,no verified gain
+M082,B,1,True,False,False,False,0,0,no verified gain
+M082,C,1,False,False,False,False,0,0,no verified gain
+M082,C,2,False,False,False,False,0,0,no verified gain
+M083,B,1,True,True,True,True,0,0,unsupported c1 | unsupported c2 | no verified gain
+M083,B,2,True,True,True,True,0,0,no verified gain
+M083,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+M083,C,2,False,True,True,True,0,0,no verified gain
+M084,B,1,True,True,True,True,0,0,no verified gain
+M086,B,1,True,False,False,False,0,0,no verified gain
+M086,C,1,False,False,False,False,0,0,no verified gain
+M087,B,1,True,True,False,False,0,0,unsupported c0 | no verified gain
+M088,C,1,False,False,True,False,0,0,no verified gain
+M089,B,1,True,True,True,True,0,0,no verified gain
+M089,B,2,True,True,False,False,0,0,unsupported c0 | no verified gain
+M089,C,1,False,True,True,True,0,0,no verified gain
+M090,B,1,True,True,True,True,0,0,unsupported c0 | no verified gain
+M090,B,2,True,True,True,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | unsupported c3 | no verified gain
+M090,C,1,False,True,True,True,0,0,no verified gain
+M091,C,1,False,False,False,False,0,0,no verified gain
+M092,B,1,True,False,True,True,0,0,no verified gain
+M092,B,2,True,True,True,True,0,0,no verified gain
+M094,C,1,False,False,False,False,0,0,no verified gain
+M094,C,2,False,False,False,False,0,0,no verified gain
+M095,B,1,True,False,False,False,0,0,no verified gain
+M095,C,1,False,False,False,False,0,0,no verified gain
+M096,B,1,True,False,False,False,0,0,no verified gain
+M096,C,1,False,False,False,False,0,0,no verified gain
+M097,B,1,True,False,False,False,0,0,no verified gain
+M097,C,1,False,False,True,False,0,0,no verified gain
+M097,C,2,False,False,False,False,0,0,no verified gain
+M098,B,1,True,False,False,False,0,0,no verified gain
+M098,C,1,False,True,True,True,0,0,no verified gain
+M099,B,1,True,False,False,False,0,0,no verified gain
+M099,C,1,False,True,True,True,0,0,unsupported c0 | no verified gain
+M099,C,2,False,True,False,True,0,0,unsupported c0 | unsupported c1 | unsupported c2 | no verified gain
+M100,C,1,False,True,True,True,0,1,unsupported c0 | unsupported c1 | witness 9dde56b17b29 | no verified gain
+M100,C,2,False,True,True,True,0,1,unsupported c1 | unsupported c2 | witness 9dde56b17b29 | no verified gain
