@@ -1,0 +1,121 @@
+key,arm,edits,case
+G013,B,K,single or identical
+G013,C,K,single or identical
+M013,B,-,single or identical
+M013,C,K,single or identical
+G054,B,-,single or identical
+G054,C,-,single or identical
+M054,B,-,single or identical
+M054,C,GK,isolated
+G083,B,K,single or identical
+G083,C,GKR,shared edits
+M083,B,GK,isolated
+M083,C,GK,isolated
+G034,B,-,single or identical
+G034,C,-,single or identical
+M034,B,-,single or identical
+M034,C,-,single or identical
+G024,B,GR,shared edits
+G024,C,K,single or identical
+M024,B,-,single or identical
+M024,C,GK,isolated
+G057,B,K,single or identical
+G057,C,K,single or identical
+M057,B,-,single or identical
+M057,C,K,single or identical
+G063,B,GKR,shared edits
+G063,C,GK,isolated
+M063,B,-,single or identical
+M063,C,-,single or identical
+G091,B,-,single or identical
+G091,C,-,single or identical
+M091,B,-,single or identical
+M091,C,-,single or identical
+G074,B,-,single or identical
+G074,C,-,single or identical
+M074,B,-,single or identical
+M074,C,KR,shared edits
+G030,B,-,single or identical
+G030,C,K,single or identical
+M030,B,K,single or identical
+M030,C,-,single or identical
+G043,B,K,single or identical
+G043,C,-,single or identical
+M043,B,-,single or identical
+M043,C,G,single or identical
+G007,B,-,single or identical
+G007,C,KR,shared edits
+M007,B,-,single or identical
+M007,C,G,single or identical
+G036,B,KR,shared edits
+G036,C,KR,shared edits
+M036,B,K,single or identical
+M036,C,K,single or identical
+G011,B,-,single or identical
+G011,C,-,single or identical
+M011,B,-,single or identical
+M011,C,-,single or identical
+G056,B,-,absent
+G056,C,-,absent
+M056,B,K,single or identical
+M056,C,K,single or identical
+G078,B,-,single or identical
+G078,C,K,single or identical
+M078,B,-,single or identical
+M078,C,K,single or identical
+G019,B,K,single or identical
+G019,C,GK,isolated
+M019,B,-,single or identical
+M019,C,K,single or identical
+G092,B,-,single or identical
+G092,C,-,single or identical
+M092,B,K,single or identical
+M092,C,-,single or identical
+G046,B,K,single or identical
+G046,C,K,single or identical
+M046,B,-,single or identical
+M046,C,GK,isolated
+G100,B,KR,shared edits
+G100,C,-,single or identical
+M100,B,K,single or identical
+M100,C,K,single or identical
+G002,B,-,single or identical
+G002,C,K,single or identical
+M002,B,K,single or identical
+M002,C,K,single or identical
+G065,B,-,single or identical
+G065,C,KR,shared edits
+M065,B,K,single or identical
+M065,C,-,single or identical
+G097,B,K,single or identical
+G097,C,K,single or identical
+M097,B,-,single or identical
+M097,C,K,single or identical
+G027,B,-,single or identical
+G027,C,GKR,shared edits
+M027,B,KR,shared edits
+M027,C,GKR,shared edits
+G047,B,-,single or identical
+G047,C,KR,shared edits
+M047,B,K,single or identical
+M047,C,K,single or identical
+G086,B,GKR,shared edits
+G086,C,KR,shared edits
+M086,B,KR,shared edits
+M086,C,GK,isolated
+G004,B,KR,shared edits
+G004,C,K,single or identical
+M004,B,K,single or identical
+M004,C,-,single or identical
+G061,B,-,single or identical
+G061,C,-,single or identical
+M061,B,K,single or identical
+M061,C,K,single or identical
+G040,B,-,single or identical
+G040,C,GK,isolated
+M040,B,-,single or identical
+M040,C,GK,isolated
+G005,B,GK,isolated
+G005,C,K,single or identical
+M005,B,-,single or identical
+M005,C,K,single or identical

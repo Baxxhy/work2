@@ -1,0 +1,57 @@
+B Counter({'input': 499471, 'cached': 191488, 'output': 29077, 'reasoning': 8896, 'seconds': 1426.5587046146393, 'calls': 59}) 337060
+C Counter({'input': 506383, 'cached': 139264, 'output': 34470, 'reasoning': 7029, 'seconds': 1434.7916402816772, 'calls': 59}) 401589
+model 4x3090 50 22 302795
+model qmx 39 11 268122
+model local 29 11 167732
+eval 1 60 60
+4x3090 22 12 3903 0
+qmx 21 12 3083 0
+local 6 6 4494 0
+A {'faith': 29, 'detect': 35, 'gold': 5, 'cross': 5, 'fa': 6, 'valid': 30, 'broken': 0, 'missing': 1, 'error': 1, 'goldpass': 54} persistent 0 18
+G/M Counter({'G': 15, 'M': 14}) changes Counter()
+T2 {'faith': 29, 'detect': 37, 'gold': 6, 'cross': 6, 'fa': 8, 'valid': 31, 'broken': 0, 'missing': 1, 'error': 4, 'goldpass': 53} persistent 0 18
+G/M Counter({'G': 15, 'M': 14}) changes Counter({('', False, -1): 2, ('', False, 1): 2})
+B {'faith': 28, 'detect': 35, 'gold': 6, 'cross': 11, 'fa': 11, 'valid': 30, 'broken': 0, 'missing': 1, 'error': 1, 'goldpass': 53} persistent 1 18
+G/M Counter({'G': 14, 'M': 14}) changes Counter({('K', False, -1): 2, ('KR', False, 1): 1})
+C {'faith': 23, 'detect': 36, 'gold': 14, 'cross': 17, 'fa': 17, 'valid': 25, 'broken': 0, 'missing': 1, 'error': 2, 'goldpass': 45} persistent 0 18
+G/M Counter({'G': 12, 'M': 11}) changes Counter({('K', False, -1): 3, ('KR', False, -1): 2, ('GKR', False, -1): 1, ('G', False, 1): 1, ('GK', False, -1): 1})
+C B 3 8 -8.33 -18.33 0.0 0.1875 ['M007', 'G046', 'M061'] ['M013', 'M074', 'G007', 'M019', 'M046', 'G027', 'M027', 'G004']
+C A 1 7 -10.0 -18.33 -3.33 0.0312 ['M007'] ['M013', 'M074', 'G007', 'M019', 'M046', 'G027', 'G004']
+B A 1 2 -1.67 -8.33 3.33 1.0 ['M027'] ['G046', 'M061']
+C T2 2 8 -10.0 -18.33 -3.33 0.0312 ['M007', 'M061'] ['M013', 'M074', 'M043', 'G007', 'M019', 'M046', 'G027', 'G061']
+pool 31
+eval 2 10 10
+4x3090 4 4 240 0
+qmx 3 3 570 0
+local 3 3 1442 0
+factor Counter({(False, '0000'): 4, (True, '0000'): 3, (False, '1111'): 1, (False, '1011'): 1, (False, '1100'): 1, (False, '0100'): 1})
+replay Counter({(True, False): 32, (True, True): 5, (False, False): 5})
+keep Counter({'C': 32, 'A': 28}) {'faith': 25, 'detect': 32, 'gold': 8, 'cross': 10, 'valid': 27} 11
+keep C 3 1 3.33 0.0 8.33 0.5 ['M013', 'G007', 'G004'] ['M007']
+keep A 0 4 -6.67 -13.33 -1.67 0.125 [] ['M074', 'M019', 'M046', 'G027']
+keep B 2 5 -5.0 -13.33 3.33 0.5 ['G046', 'M061'] ['M074', 'M019', 'M046', 'G027', 'M027']
+control Counter({'A': 34, 'C': 26}) {'faith': 27, 'detect': 32, 'gold': 7, 'cross': 8, 'valid': 28} 9
+control C 5 1 6.67 1.67 13.33 0.125 ['M013', 'G007', 'M046', 'G027', 'G004'] ['M007']
+control A 0 2 -3.33 -8.33 0.0 0.5 [] ['M074', 'M019']
+control B 2 3 -1.67 -8.33 5.0 1.0 ['G046', 'M061'] ['M074', 'M019', 'M027']
+keep control 0 2 -3.33 -8.33 0.0 0.5 [] ['M046', 'G027']
+AC pool 30
+eval 3 1 1
+4x3090 1 1 88 0
+default {'G007': {'breakA': {'broken': False, 'controls': ['assertion', 'assertion'], 'cross': True, 'detect': True, 'faith': False, 'gold': True, 'gold_kind': 'assertion', 'missing': False, 'mutant_kind': 'assertion', 'valid': False}, 'restoreC': {'broken': False, 'controls': ['passed', 'passed'], 'cross': False, 'detect': True, 'faith': True, 'gold': False, 'gold_kind': 'passed', 'missing': False, 'mutant_kind': 'assertion', 'valid': True}}}
+new scores 1 71
+new scores 2 22
+new scores 3 2
+binding sensitivity 2 26
+relaxed keep 1 0 1.67 0.0 5.0 1.0 ['M007'] []
+detail A fa 6 clean miss 24 new outside originals 0
+detail T2 fa 8 clean miss 22 new outside originals 0
+detail B fa 11 clean miss 20 new outside originals 1
+detail C fa 17 clean miss 19 new outside originals 1
+detail keep fa 11 clean miss 23 new outside originals 0
+detail control fa 9 clean miss 23 new outside originals 0
+detail relaxed fa 12 clean miss 21 new outside originals 1
+edit outcomes B Counter({('-', 0): 33, ('K', 0): 15, ('KR', 0): 4, ('GK', 0): 2, ('GKR', 0): 2, ('K', -1): 2, ('GR', 0): 1, ('KR', 1): 1})
+by side B Counter({('G', 0): 29, ('M', 0): 28, ('G', -1): 1, ('M', 1): 1, ('M', -1): 1})
+edit outcomes C Counter({('K', 0): 19, ('-', 0): 18, ('GK', 0): 8, ('KR', 0): 4, ('K', -1): 3, ('GKR', 0): 2, ('KR', -1): 2, ('G', 0): 1, ('G', 1): 1, ('GK', -1): 1, ('GKR', -1): 1})
+by side C Counter({('G', 0): 27, ('M', 0): 25, ('M', -1): 4, ('G', -1): 3, ('M', 1): 1})

@@ -1,0 +1,8 @@
+connection-only retries ['BG027', 'CM011', 'CG063', 'BM011', 'CM078']
+Warning: remote port forwarding failed for listen port 18088
+Warning: remote port forwarding failed for listen port 7890
+2027-01-02 05:56:06 UTC 4x3090 BG027 done
+2027-01-02 05:56:06 UTC 4x3090 BM011 done
+2027-01-02 05:56:07 UTC qmx CM011 done
+2027-01-02 05:56:10 UTC qmx CM078 done
+2027-01-02 05:56:22 UTC local CG063 done

@@ -1,0 +1,13 @@
+Warning: remote port forwarding failed for listen port 7890
+qmx 0 {'ok': True}
+{"input": 5469, "output": 15, "cached": 0, "reasoning": 0, "fresh": true, "switched": true, "role": "test", "text_only": true, "model": "gpt-6-luna", "effort": "medium", "seconds": 5.13}
+ Logged in using ChatGPT
+
+local 0 {'ok': True}
+{"input": 5469, "output": 15, "cached": 0, "reasoning": 0, "fresh": true, "switched": true, "role": "test", "text_only": true, "model": "gpt-6-luna", "effort": "medium", "seconds": 1.88}
+ Logged in using ChatGPT
+
+4x3090 0 {'ok': True}
+{"input": 5470, "output": 15, "cached": 5248, "reasoning": 0, "fresh": true, "switched": true, "role": "test", "text_only": true, "model": "gpt-6-luna", "effort": "medium", "seconds": 1.25}
+ Logged in using ChatGPT
+

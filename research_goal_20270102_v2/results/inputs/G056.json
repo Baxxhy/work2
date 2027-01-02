@@ -1,0 +1,1 @@
+{"analysis":{"executed_check_lines":[],"other_unmatched_terms":["appropriately","handle","missing","type","validation","values"],"possible_dependencies":[],"requirement_terms_in_source_but_not_slice":[],"unreached_assertions":[]},"execution":[],"original":"","phase":"review","requirement":"Handle missing values and type validation appropriately","source":""}

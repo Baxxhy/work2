@@ -1,0 +1,74 @@
+{
+  "query": "checked coverage oracle assertion generation dynamic slicing",
+  "source": "openalex",
+  "sort": "relevance",
+  "url": "https://api.openalex.org/works?search=checked+coverage+oracle+assertion+generation+dynamic+slicing&per-page=7",
+  "final_url": "https://api.openalex.org/works?search=checked+coverage+oracle+assertion+generation+dynamic+slicing&per-page=7",
+  "total": 765,
+  "papers": [
+    {
+      "title": "State Field Coverage: A Metric for Oracle Quality",
+      "doi": "https://doi.org/10.1109/ase63991.2025.00222",
+      "url": "https://doi.org/10.1109/ase63991.2025.00222",
+      "published": "2025-11-16",
+      "type": "conference-paper",
+      "venue": "IEEE/ACM International Conference on Automated Software Engineering (ASE)",
+      "abstract": "The effectiveness of testing in uncovering software defects depends not only on the characteristics of the test inputs and how thoroughly they exercise the software, but also on the quality of the oracles used to determine whether the software behaves as expected. Therefore, assessing the quality of oracles is crucial to improve the overall effectiveness of the testing process. Existing metrics have been used for this purpose, but they either fail to provide a comprehensive basis for guiding oracle improvement, or they are tailored to specific types of oracles, thus limiting their generality. In this paper, we introduce state field coverage, a novel metric for assessing oracle quality. This metric measures the proportion of an object’s state, as statically defined by its class fields, that an oracle may access during test execution. The main intuition of our metric is that oracles with a higher state field coverage are more likely to detect faults in the software under analysis, as they inspect a larger portion of the object states to determine whether tests pass or not. We implement a mechanism to statically compute the state field coverage metric. Being statically computed, the metric is efficient and provides direct guidance for improving test oracles by identifying state fields that remain unexamined. We evaluate state field coverage through experiments involving 273 representation invariants and 249,027 test assertions. The results show that state field coverage is a wel"
+    },
+    {
+      "title": "The Oracle Problem in Software Testing: A Survey",
+      "doi": "https://doi.org/10.1109/tse.2014.2372785",
+      "url": "https://doi.org/10.1109/tse.2014.2372785",
+      "published": "2014-11-20",
+      "type": "article",
+      "venue": "IEEE Transactions on Software Engineering",
+      "abstract": "Testing involves examining the behaviour of a system in order to discover potential faults. Given an input for a system, the challenge of distinguishing the corresponding desired, correct behaviour from potentially incorrect behavior is called the “test oracle problem”. Test oracle automation is important to remove a current bottleneck that inhibits greater overall test automation. Without test oracle automation, the human has to determine whether observed behaviour is correct. The literature on test oracles has introduced techniques for oracle automation, including modelling, specifications, contract-driven development and metamorphic testing. When none of these is completely adequate, the final source of test oracle information remains the human, who may be aware of informal specifications, expectations, norms and domain specific information that provide informal oracle guidance. All forms of test oracles, even the humble human, involve challenges of reducing cost and increasing benefit. This paper provides a comprehensive survey of current approaches to the test oracle problem and an analysis of trends in this important area of software testing research and practice."
+    },
+    {
+      "title": "Test oracle assessment and improvement",
+      "doi": "https://doi.org/10.1145/2931037.2931062",
+      "url": "https://doi.org/10.1145/2931037.2931062",
+      "published": "2016-07-18",
+      "type": "conference-paper",
+      "venue": "International Symposium on Software Testing and Analysis",
+      "abstract": "We introduce a technique for assessing and improving test oracles by reducing the incidence of both false positives and false negatives. We prove that our approach can always result in an increase in the mutual information between the actual and perfect oracles. Our technique combines test case generation to reveal false positives and mutation testing to reveal false negatives. We applied the decision support tool that implements our oracle improvement technique to five real-world subjects. The experimental results show that the fault detection rate of the oracles after improvement increases, on average, by 48.6% (86% over the implicit oracle). Three actual, exposed faults in the studied systems were subsequently confirmed and fixed by the developers."
+    },
+    {
+      "title": "Checked coverage for test suite reduction: is it worth the effort?",
+      "doi": "https://doi.org/10.1145/3524481.3527216",
+      "url": "https://doi.org/10.1145/3524481.3527216",
+      "published": "2022-05-17",
+      "type": "conference-paper",
+      "venue": null,
+      "abstract": "As the size of software projects increases, their test suites usually grow accordingly. Test suite size, however, has a direct impact on the efficiency of software testing. Hence, test suite reduction (TSR) procedures aim at removing redundant test cases while maintaining the suites fault detection capabilities (FDC). This paper explores checked coverage as a coverage metric for TSR; checked coverage not only investigates if a part of code was executed but also if it was checked by a test oracle. Previously, this metric has been applied successfully as an indicator for oracle quality. To assess how suitable checked coverage is in comparison to traditional metrics, such as line or method coverage, we developed a TSR tool for Java programs. In an empirical evaluation, we performed TSR based on different reduction algorithms, coverage metrics, and open-source Java projects. Our study investigates both the efficiency of the TSR as well as effectiveness in regard to the FDC and size of the reduced test suites."
+    },
+    {
+      "title": "A Hybrid Dependency-Aware Framework for Task Decomposition and Dynamic Agent Generation in Oracle-to-PostgreSQL Migration",
+      "doi": "https://doi.org/10.48550/arxiv.2609.14413",
+      "url": "https://arxiv.org/abs/2609.14413",
+      "published": "2026-09-13",
+      "type": "preprint",
+      "venue": "arXiv",
+      "abstract": "Large language model (LLM)-based database migration is often treated as direct code transformation, although enterprise Oracle systems contain heterogeneous SQL and PL/SQL artifacts with different dependencies, execution order, complexity, and validation needs. This paper proposes a hybrid dependency-aware framework that identifies migration tasks, builds a cross-file dependency graph, condenses cyclic dependencies, and uses task specifications to generate specialized migration agents at runtime. The deterministic path combines ANTLR-based parsing with typed dependency extraction, while an LLM fallback is invoked only for units that cannot be parsed reliably. On a corpus of 116 Oracle files, the pipeline produced 1,037 units with zero coverage gaps and 1,271 AST-derived dependencies. The fallback processed 165 parse-error units, recovered 496 additional validated dependencies, eliminated unresolved-dependency units, and increased resolved internal edges from 446 to 527. The graph contained four dependency-respecting phases, while cycle handling was validated separately using Tarjan SCC condensation. A complementary experiment on 1,006 PL/SQL files regenerated 623 scripts (~62%), of which 380 (~61%) executed successfully in PostgreSQL 16. Tables achieved about 85% regeneration success, whereas no query regenerations succeeded under the evaluated specification-mediated baseline, and procedural objects remained strongly dependent on schema context. These results motivate depende"
+    },
+    {
+      "title": "Test Generation and Test Prioritization for Simulink Models with Dynamic Behavior",
+      "doi": "https://doi.org/10.1109/tse.2018.2811489",
+      "url": "https://doi.org/10.1109/tse.2018.2811489",
+      "published": "2018-03-01",
+      "type": "article",
+      "venue": "IEEE Transactions on Software Engineering",
+      "abstract": "All engineering disciplines are founded and rely on models, although they may differ on purposes and usages of modeling. Among the different disciplines, the engineering of Cyber Physical Systems (CPSs) particularly relies on models with dynamic behaviors (i.e., models that exhibit time-varying changes). The Simulink modeling platform greatly appeals to CPS engineers since it captures dynamic behavior models. It further provides seamless support for two indispensable engineering activities: (1) automated verification of abstract system models via model simulation, and (2) automated generation of system implementation via code generation. We identify three main challenges in the verification and testing of Simulink models with dynamic behavior, namely incompatibility, oracle and scalability challenges. We propose a Simulink testing approach that attempts to address these challenges. Specifically, we propose a black-box test generation approach, implemented based on meta-heuristic search, that aims to maximize diversity in test output signals generated by Simulink models. We argue that in the CPS domain test oracles are likely to be manual and therefore the main cost driver of testing. In order to lower the cost of manual test oracles, we propose a test prioritization algorithm to automatically rank test cases generated by our test generation algorithm according to their likelihood to reveal a fault. Engineers can then select, according to their test budget, a subset of the mos"
+    },
+    {
+      "title": "Investigating the Relationships Between Mutants, Oracles and Pseudo-Testedness",
+      "doi": null,
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/39289/",
+      "published": "2026-03-01",
+      "type": "dissertation",
+      "venue": "White Rose eTheses Online (University of Leeds, The University of Sheffield, University of York)",
+      "abstract": "Test suites are critical in developing high-quality software, yet are commonly measured using code coverage. Code coverage measures the quantity of test suite-executed code, without requiring code behaviours be checked by an oracle (e.g., an assertion), leaving code vulnerable to pseudo-testedness. Pseudo-tested code is executed by the test suite, yet can be deleted without triggering test failures. Intuitively, pseudo-testedness can be detected using deletion operators, but has not been explored at the statement level. The relationship between pseudo-tested statement identification (PTSI) and other oracle- based adequacy metrics, i.e., checked coverage, remains unclear, leaving open questions about each technique’s role. Because PTSI relies on rule-based deletion mutation, it only highlights the absence of a check. To move beyond identifying where checks are missing, mutants must produce semantically incorrect behaviours that reveal the context requiring the check. While large language models (LLMs) enable context-aware mutation testing, current LLM-based tools are constrained to small code changes, such as lines or AST nodes. To utilise the LLM’s capabilities, tools must move towards algorithm- level approaches that guide the LLM to produce non-trivial, productive mutants. This thesis aims to characterise these relationships and utilise them to refine the techniques. First, this thesis explores pseudo-testedness across 23 projects, identifying that pseudo- tested methods mi"
+    }
+  ],
+  "limitation": "Index search, not exhaustive; read the abstract or full text of each candidate before judging overlap."
+}

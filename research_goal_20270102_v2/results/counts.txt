@@ -1,0 +1,4 @@
+none 65 43 12 Counter({'miss': 51, 'FA': 13, 'missing': 1}) Counter({('M', 'miss'): 18, ('G', 'miss'): 14, ('G', 'FA'): 8, ('M', 'FA'): 2}) Counter({'True': 64, 'False': 1})
+sample 60 30 11 Counter({'ok': 29, 'miss': 24, 'FA': 6, 'missing': 1}) Counter({('G', 'ok'): 12, ('M', 'ok'): 11, ('M', 'miss'): 8, ('G', 'miss'): 6, ('G', 'FA'): 3, ('M', 'FA'): 2}) Counter({'True': 59, 'False': 1})
+Counter({'terms': 397, 'parseable_terms': 294, 'absent_after_clean': 199, 'clues': 43, 'parsed_with_clues': 36, 'unreached': 9, 'all_absent': 8, 'syntax': 8})
+Counter({('C', 'generated'): 43, ('B', 'keep'): 31, ('B', 'generated'): 29, ('C', 'keep'): 17})
